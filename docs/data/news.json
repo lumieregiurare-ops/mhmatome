@@ -1,18 +1,18 @@
 {
-  "updatedAt": "2026-11-29T14:30:15.059Z",
+  "updatedAt": "2026-11-29T15:00:17.582Z",
   "site": {
     "title": "モンハン速報",
     "tagline": "モンスターハンター関連のニュースを、あちこちから集めてまとめています。",
     "url": "https://mhmatome.gamelab.website/",
     "contactUrl": "https://docs.google.com/forms/d/e/1FAIpQLSesWyhmZ6sRS_ve-c3X2KqF_wC5PK2TgwgQbTKmnQltSlg5Jw/viewform"
   },
-  "total": 68,
-  "todayCount": 32,
+  "total": 72,
+  "todayCount": 0,
   "categories": [
     {
       "id": "new",
       "label": "新作・発表",
-      "count": 3
+      "count": 4
     },
     {
       "id": "update",
@@ -42,7 +42,7 @@
     {
       "id": "guide",
       "label": "攻略・データ",
-      "count": 29
+      "count": 28
     },
     {
       "id": "sale",
@@ -62,14 +62,14 @@
     {
       "id": "other",
       "label": "その他",
-      "count": 32
+      "count": 36
     }
   ],
   "series": [
     {
       "id": "wilds",
       "label": "ワイルズ",
-      "count": 20
+      "count": 22
     },
     {
       "id": "rise",
@@ -89,12 +89,12 @@
     {
       "id": "stories",
       "label": "ストーリーズ",
-      "count": 0
+      "count": 2
     },
     {
       "id": "outlanders",
       "label": "アウトランダーズ",
-      "count": 31
+      "count": 30
     }
   ],
   "sources": [
@@ -103,8 +103,16 @@
       "count": 46
     },
     {
+      "name": "AppMedia",
+      "count": 3
+    },
+    {
       "name": "Yahoo!ニュース",
       "count": 3
+    },
+    {
+      "name": "Howl.Link",
+      "count": 2
     },
     {
       "name": "Infoseek",
@@ -160,10 +168,6 @@
     },
     {
       "name": "CGWORLD.jp",
-      "count": 1
-    },
-    {
-      "name": "AppMedia",
       "count": 1
     },
     {
@@ -353,6 +357,13 @@
           "isPR": false
         },
         {
+          "title": "【アウトランダーズ】ヘイズの評価とおすすめ最強装備・編成【モンハンアウトランダーズ】",
+          "url": "https://gamewith.jp/mhoutlanders/583505",
+          "source": "GameWith",
+          "publishedAt": "2026-11-29T11:41:13.000Z",
+          "isPR": false
+        },
+        {
           "title": "【アウトランダーズ】リュウノスケの評価とおすすめ最強装備・編成【モンハンアウトランダーズ】",
           "url": "https://gamewith.jp/mhoutlanders/577455",
           "source": "GameWith",
@@ -364,13 +375,6 @@
           "url": "https://gamewith.jp/mhoutlanders/577467",
           "source": "GameWith",
           "publishedAt": "2026-11-29T11:37:07.000Z",
-          "isPR": false
-        },
-        {
-          "title": "【アウトランダーズ】ヘビィボウガンの最強装備【モンハンアウトランダーズ】",
-          "url": "https://gamewith.jp/mhoutlanders/584348",
-          "source": "GameWith",
-          "publishedAt": "2026-11-29T11:26:10.000Z",
           "isPR": false
         }
       ]
@@ -405,12 +409,12 @@
     }
   ],
   "churn": {
-    "previousAt": "2026-11-29T14:00:14.864Z",
-    "previousCount": 69,
-    "newCount": 2
+    "previousAt": "2026-11-29T14:30:15.059Z",
+    "previousCount": 68,
+    "newCount": 6
   },
   "updateGapMin": 30,
-  "nextUpdateAt": "2026-11-29T15:00:15.059Z",
+  "nextUpdateAt": "2026-11-29T15:30:17.582Z",
   "items": [
     {
       "id": "2a17573b9861",
@@ -539,6 +543,27 @@
       "isNew": false
     },
     {
+      "id": "1ac02bb76c10",
+      "title": "【参加型】サイドクエ進めるリハビリ配信 盾封印縛り モンハンワイルズ Monster Hunter Wilds【 #モンハンワイルズ",
+      "url": "https://t.co/wpQ9HfhRC5",
+      "host": "t.co",
+      "source": "Howl.Link",
+      "summary": "",
+      "publishedAt": "2026-11-29T11:57:45.000Z",
+      "image": "",
+      "categories": [
+        "other"
+      ],
+      "series": [
+        "wilds"
+      ],
+      "isOfficial": false,
+      "isPR": false,
+      "viaGoogle": false,
+      "sourceKind": "news",
+      "isNew": true
+    },
+    {
       "id": "b14d0542f19f",
       "title": "モンハンワイルズSwitch2版は買うべき？PS5版との画質差とクロスプレイ",
       "url": "https://penguingames.hatenablog.com/entry/2026/11/29/204203",
@@ -552,6 +577,27 @@
       ],
       "series": [
         "wilds"
+      ],
+      "isOfficial": false,
+      "isPR": false,
+      "viaGoogle": false,
+      "sourceKind": "news",
+      "isNew": false
+    },
+    {
+      "id": "b7e7b3e1b618",
+      "title": "【アウトランダーズ】ヘイズの評価とおすすめ最強装備・編成【モンハンアウトランダーズ】",
+      "url": "https://gamewith.jp/mhoutlanders/583505",
+      "host": "gamewith.jp",
+      "source": "GameWith",
+      "summary": "",
+      "publishedAt": "2026-11-29T11:41:13.000Z",
+      "image": "https://img.gamewith.jp/article/thumbnail/rectangle/583505.png?date=1792581250",
+      "categories": [
+        "guide"
+      ],
+      "series": [
+        "outlanders"
       ],
       "isOfficial": false,
       "isPR": false,
@@ -623,6 +669,27 @@
       "isNew": false
     },
     {
+      "id": "ba708ad1ce88",
+      "title": "【モンハンワイルズ】序盤体験版のはどこまで遊べる？引き継ぎ方法【モンスターハンターワイルズ】",
+      "url": "https://gamewith.jp/mhwilds/571203",
+      "host": "gamewith.jp",
+      "source": "GameWith",
+      "summary": "",
+      "publishedAt": "2026-11-29T11:20:13.000Z",
+      "image": "https://img.gamewith.jp/article/thumbnail/rectangle/571203.png?date=1794182530",
+      "categories": [
+        "new"
+      ],
+      "series": [
+        "wilds"
+      ],
+      "isOfficial": false,
+      "isPR": false,
+      "viaGoogle": false,
+      "sourceKind": "news",
+      "isNew": true
+    },
+    {
       "id": "4d8236f8bea1",
       "title": "【アウトランダーズ】リセマラ当たりランキング【モンハンアウトランダーズ】",
       "url": "https://gamewith.jp/mhoutlanders/531925",
@@ -663,6 +730,27 @@
       "viaGoogle": false,
       "sourceKind": "news",
       "isNew": false
+    },
+    {
+      "id": "4cd467a24cc4",
+      "title": "【アセンダンス】双剣の操作と新要素・ブーストアクション【モンハンワイルズ】",
+      "url": "https://gamewith.jp/mhwilds/577734",
+      "host": "gamewith.jp",
+      "source": "GameWith",
+      "summary": "",
+      "publishedAt": "2026-11-29T10:51:10.000Z",
+      "image": "https://img.gamewith.jp/article/thumbnail/rectangle/577734.png?date=1789765976",
+      "categories": [
+        "other"
+      ],
+      "series": [
+        "wilds"
+      ],
+      "isOfficial": false,
+      "isPR": false,
+      "viaGoogle": false,
+      "sourceKind": "news",
+      "isNew": true
     },
     {
       "id": "c5a9ba790304",
@@ -724,6 +812,27 @@
       "viaGoogle": false,
       "sourceKind": "news",
       "isNew": false
+    },
+    {
+      "id": "2e5ea39c2126",
+      "title": "【モンハンストーリーズ2】全モンスター一覧｜3すくみ傾向早見表【MHST2】",
+      "url": "https://appmedia.jp/mhst2/6693154",
+      "host": "appmedia.jp",
+      "source": "AppMedia",
+      "summary": "",
+      "publishedAt": "2026-11-29T08:21:29.000Z",
+      "image": "https://appmedia.jp/wp-content/uploads/2021/07/9e567b4a68a8262ee21f91b6900ea440.jpg",
+      "categories": [
+        "other"
+      ],
+      "series": [
+        "stories"
+      ],
+      "isOfficial": false,
+      "isPR": false,
+      "viaGoogle": false,
+      "sourceKind": "news",
+      "isNew": true
     },
     {
       "id": "820def1a7209",
@@ -797,27 +906,6 @@
       "summary": "",
       "publishedAt": "2026-11-29T07:48:33.000Z",
       "image": "https://img.gamewith.jp/article/thumbnail/rectangle/531924.png?date=1793225649",
-      "categories": [
-        "guide"
-      ],
-      "series": [
-        "outlanders"
-      ],
-      "isOfficial": false,
-      "isPR": false,
-      "viaGoogle": false,
-      "sourceKind": "news",
-      "isNew": false
-    },
-    {
-      "id": "b7e7b3e1b618",
-      "title": "【アウトランダーズ】ヘイズの評価とおすすめ最強装備・編成【モンハンアウトランダーズ】",
-      "url": "https://gamewith.jp/mhoutlanders/583505",
-      "host": "gamewith.jp",
-      "source": "GameWith",
-      "summary": "",
-      "publishedAt": "2026-11-29T06:30:12.000Z",
-      "image": "https://img.gamewith.jp/article/thumbnail/rectangle/583505.png?date=1792581250",
       "categories": [
         "guide"
       ],
@@ -1060,6 +1148,27 @@
       "isNew": false
     },
     {
+      "id": "ec70473e034f",
+      "title": "【モンハンストーリーズ2】オトモン図鑑｜タマゴの模様・生息地・所持ライドアクションまとめ【MHST2】",
+      "url": "https://appmedia.jp/mhst2/6641686",
+      "host": "appmedia.jp",
+      "source": "AppMedia",
+      "summary": "",
+      "publishedAt": "2026-11-28T19:51:28.000Z",
+      "image": "https://appmedia.jp/wp-content/uploads/2021/07/1cd1c35694840f07e9755e483178ce69.jpg",
+      "categories": [
+        "other"
+      ],
+      "series": [
+        "stories"
+      ],
+      "isOfficial": false,
+      "isPR": false,
+      "viaGoogle": false,
+      "sourceKind": "news",
+      "isNew": true
+    },
+    {
       "id": "1822a68ef9e9",
       "title": "【アウトランダーズ】SSRキャラのおすすめ凸数と心得一覧【モンハンアウトランダーズ】",
       "url": "https://gamewith.jp/mhoutlanders/589366",
@@ -1079,6 +1188,25 @@
       "viaGoogle": false,
       "sourceKind": "news",
       "isNew": false
+    },
+    {
+      "id": "4c01b1afdf45",
+      "title": "参加型 モンスターハンターダブルクロス お気軽にご参加ください。",
+      "url": "https://t.co/1ySTzbAk4E",
+      "host": "t.co",
+      "source": "Howl.Link",
+      "summary": "",
+      "publishedAt": "2026-11-28T15:01:50.000Z",
+      "image": "",
+      "categories": [
+        "other"
+      ],
+      "series": [],
+      "isOfficial": false,
+      "isPR": false,
+      "viaGoogle": false,
+      "sourceKind": "news",
+      "isNew": true
     },
     {
       "id": "f4f222ac2e2d",
@@ -1262,27 +1390,6 @@
       "isNew": false
     },
     {
-      "id": "cb703a4be3d4",
-      "title": "【モンハンワイルズ】モンスター一覧と弱点早見表（全34体）【モンスターハンターワイルズ】",
-      "url": "https://gamewith.jp/mhwilds/452222",
-      "host": "gamewith.jp",
-      "source": "GameWith",
-      "summary": "",
-      "publishedAt": "2026-11-28T05:33:13.000Z",
-      "image": "https://img.gamewith.jp/article/thumbnail/rectangle/452222.png?date=1717659746",
-      "categories": [
-        "other"
-      ],
-      "series": [
-        "wilds"
-      ],
-      "isOfficial": false,
-      "isPR": false,
-      "viaGoogle": false,
-      "sourceKind": "news",
-      "isNew": false
-    },
-    {
       "id": "8538da1deffa",
       "title": "【アウトランダーズ】匿名依頼クエストの報酬と進め方【モンハンアウトランダーズ】",
       "url": "https://gamewith.jp/mhoutlanders/587111",
@@ -1365,27 +1472,6 @@
       "isNew": false
     },
     {
-      "id": "aa1dc6ca3b52",
-      "title": "【アウトランダーズ】イベント攻略一覧と開催スケジュール【モンハンアウトランダーズ】",
-      "url": "https://gamewith.jp/mhoutlanders/531923",
-      "host": "gamewith.jp",
-      "source": "GameWith",
-      "summary": "",
-      "publishedAt": "2026-11-28T03:19:46.000Z",
-      "image": "https://img.gamewith.jp/article/thumbnail/rectangle/531923.png?date=1793236348",
-      "categories": [
-        "guide"
-      ],
-      "series": [
-        "outlanders"
-      ],
-      "isOfficial": false,
-      "isPR": false,
-      "viaGoogle": false,
-      "sourceKind": "news",
-      "isNew": true
-    },
-    {
       "id": "24484d2a1bbd",
       "title": "【アウトランダーズ】ロードの評価とおすすめ最強装備・編成【モンハンアウトランダーズ】",
       "url": "https://gamewith.jp/mhoutlanders/583506",
@@ -1404,7 +1490,7 @@
       "isPR": false,
       "viaGoogle": false,
       "sourceKind": "news",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "ebe0a77e5b92",
