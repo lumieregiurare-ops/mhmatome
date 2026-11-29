@@ -1,13 +1,13 @@
 {
-  "updatedAt": "2026-11-29T10:00:16.437Z",
+  "updatedAt": "2026-11-29T10:30:15.539Z",
   "site": {
     "title": "モンハン速報",
     "tagline": "モンスターハンター関連のニュースを、あちこちから集めてまとめています。",
     "url": "https://mhmatome.gamelab.website/",
     "contactUrl": "https://docs.google.com/forms/d/e/1FAIpQLSesWyhmZ6sRS_ve-c3X2KqF_wC5PK2TgwgQbTKmnQltSlg5Jw/viewform"
   },
-  "total": 67,
-  "todayCount": 27,
+  "total": 69,
+  "todayCount": 28,
   "categories": [
     {
       "id": "new",
@@ -62,7 +62,7 @@
     {
       "id": "other",
       "label": "その他",
-      "count": 29
+      "count": 31
     }
   ],
   "series": [
@@ -84,7 +84,7 @@
     {
       "id": "now",
       "label": "Now",
-      "count": 2
+      "count": 3
     },
     {
       "id": "stories",
@@ -100,7 +100,7 @@
   "sources": [
     {
       "name": "GameWith",
-      "count": 46
+      "count": 47
     },
     {
       "name": "Yahoo!ニュース",
@@ -119,11 +119,19 @@
       "count": 2
     },
     {
+      "name": "PR TIMES",
+      "count": 1
+    },
+    {
       "name": "Game*Spark",
       "count": 1
     },
     {
       "name": "Dtimes",
+      "count": 1
+    },
+    {
+      "name": "ライブドアニュース",
       "count": 1
     },
     {
@@ -151,10 +159,6 @@
       "count": 1
     },
     {
-      "name": "ニコニコニュース",
-      "count": 1
-    },
-    {
       "name": "AppMedia",
       "count": 1
     },
@@ -175,7 +179,7 @@
       "url": "https://www.appbank.net/2026/11/28/game/3180070.php",
       "image": "https://www.appbank.net/wp-content/uploads/2026/11/20261127_122216_357_01.webp",
       "leadSource": "AppBank",
-      "publishedAt": "2026-11-28T06:53:25.000Z",
+      "publishedAt": "2026-11-29T04:11:50.000Z",
       "sourceCount": 4,
       "articleCount": 4,
       "categories": [
@@ -189,6 +193,13 @@
       ],
       "articles": [
         {
+          "title": "『モンスターハンターNow』の世界観を渋谷で体験",
+          "url": "https://prtimes.jp/main/html/rd/p/000000169.000117325.html",
+          "source": "PR TIMES",
+          "publishedAt": "2026-11-29T04:11:50.000Z",
+          "isPR": true
+        },
+        {
           "title": "『モンハンNow』特別展示が渋谷で開催！ 先着でコード配布も",
           "url": "https://dengekionline.com/article/202611/95406",
           "source": "電撃オンライン",
@@ -200,13 +211,6 @@
           "url": "https://gamewith.jp/monsterhunternow/article/show/414964",
           "source": "GameWith",
           "publishedAt": "2026-11-27T11:39:12.000Z",
-          "isPR": false
-        },
-        {
-          "title": "『モンスターハンターNow』の世界観を渋谷で体験",
-          "url": "https://news.nicovideo.jp/watch/nw20038995?from",
-          "source": "ニコニコニュース",
-          "publishedAt": "2026-11-27T05:51:28.000Z",
           "isPR": false
         }
       ]
@@ -270,14 +274,14 @@
       "keywords": [
         "now",
         "カーニバル",
-        "ハンター"
+        "大阪"
       ],
       "articles": [
         {
-          "title": "「モンスターハンターNowカーニバル 2026：グローバル」が開催！古龍アマツマガツチへの直接迎撃や次元変異ナルガクルガの狩猟に挑戦しよう",
-          "url": "https://www.gamer.ne.jp/news/202611280008/",
-          "source": "Gamer",
-          "publishedAt": "2026-11-28T03:57:00.000Z",
+          "title": "【画像】アマツマガツチに速射砲で挑んだ2日間！大阪市なんば周辺“モンスターハンターNowカーニバル 2026：大阪” 1/15",
+          "url": "https://news.livedoor.com/article/image_detail/32927035/?img_id",
+          "source": "ライブドアニュース",
+          "publishedAt": "2026-11-28T11:02:39.000Z",
           "isPR": false
         },
         {
@@ -320,13 +324,76 @@
     }
   ],
   "churn": {
-    "previousAt": "2026-11-29T09:30:16.918Z",
+    "previousAt": "2026-11-29T10:00:16.437Z",
     "previousCount": 67,
-    "newCount": 3
+    "newCount": 5
   },
   "updateGapMin": 30,
-  "nextUpdateAt": "2026-11-29T10:30:16.437Z",
+  "nextUpdateAt": "2026-11-29T11:00:15.539Z",
   "items": [
+    {
+      "id": "3c93af39972d",
+      "title": "【アウトランダーズ】ミドリの評価とおすすめ最強装備・編成【モンハンアウトランダーズ】",
+      "url": "https://gamewith.jp/mhoutlanders/577465",
+      "host": "gamewith.jp",
+      "source": "GameWith",
+      "summary": "",
+      "publishedAt": "2026-11-29T09:40:15.000Z",
+      "image": "https://img.gamewith.jp/article/thumbnail/rectangle/577465.png?date=1790214699",
+      "categories": [
+        "guide"
+      ],
+      "series": [
+        "outlanders"
+      ],
+      "isOfficial": false,
+      "isPR": false,
+      "viaGoogle": false,
+      "sourceKind": "news",
+      "isNew": false
+    },
+    {
+      "id": "27c9fc4d4dbe",
+      "title": "【アウトランダーズ】フィーヤの評価とおすすめ最強装備・編成【モンハンアウトランダーズ】",
+      "url": "https://gamewith.jp/mhoutlanders/586524",
+      "host": "gamewith.jp",
+      "source": "GameWith",
+      "summary": "",
+      "publishedAt": "2026-11-29T07:51:11.000Z",
+      "image": "https://img.gamewith.jp/article/thumbnail/rectangle/586524.png?date=1795762138",
+      "categories": [
+        "guide"
+      ],
+      "series": [
+        "outlanders"
+      ],
+      "isOfficial": false,
+      "isPR": false,
+      "viaGoogle": false,
+      "sourceKind": "news",
+      "isNew": false
+    },
+    {
+      "id": "188cd518008b",
+      "title": "【アウトランダーズ】ガチャおすすめと一覧│引くべきガチャ【モンハンアウトランダーズ】",
+      "url": "https://gamewith.jp/mhoutlanders/531924",
+      "host": "gamewith.jp",
+      "source": "GameWith",
+      "summary": "",
+      "publishedAt": "2026-11-29T07:48:33.000Z",
+      "image": "https://img.gamewith.jp/article/thumbnail/rectangle/531924.png?date=1793225649",
+      "categories": [
+        "guide"
+      ],
+      "series": [
+        "outlanders"
+      ],
+      "isOfficial": false,
+      "isPR": false,
+      "viaGoogle": false,
+      "sourceKind": "news",
+      "isNew": false
+    },
     {
       "id": "2a17573b9861",
       "title": "【アウトランダーズ】ペペの評価とおすすめ最強装備・編成【モンハンアウトランダーズ】",
@@ -357,27 +424,6 @@
       "summary": "",
       "publishedAt": "2026-11-29T07:33:13.000Z",
       "image": "https://img.gamewith.jp/article/thumbnail/rectangle/575851.png?date=1789454673",
-      "categories": [
-        "guide"
-      ],
-      "series": [
-        "outlanders"
-      ],
-      "isOfficial": false,
-      "isPR": false,
-      "viaGoogle": false,
-      "sourceKind": "news",
-      "isNew": false
-    },
-    {
-      "id": "ebe0f30bc1c3",
-      "title": "【アウトランダーズ】ルカの評価とおすすめ最強装備・編成【モンハンアウトランダーズ】",
-      "url": "https://gamewith.jp/mhoutlanders/577461",
-      "host": "gamewith.jp",
-      "source": "GameWith",
-      "summary": "",
-      "publishedAt": "2026-11-29T07:09:28.000Z",
-      "image": "https://img.gamewith.jp/article/thumbnail/rectangle/577461.png?date=1790214525",
       "categories": [
         "guide"
       ],
@@ -580,6 +626,27 @@
       "isNew": false
     },
     {
+      "id": "ebe0f30bc1c3",
+      "title": "【アウトランダーズ】ルカの評価とおすすめ最強装備・編成【モンハンアウトランダーズ】",
+      "url": "https://gamewith.jp/mhoutlanders/577461",
+      "host": "gamewith.jp",
+      "source": "GameWith",
+      "summary": "",
+      "publishedAt": "2026-11-29T05:18:29.000Z",
+      "image": "https://img.gamewith.jp/article/thumbnail/rectangle/577461.png?date=1790214525",
+      "categories": [
+        "guide"
+      ],
+      "series": [
+        "outlanders"
+      ],
+      "isOfficial": false,
+      "isPR": false,
+      "viaGoogle": false,
+      "sourceKind": "news",
+      "isNew": false
+    },
+    {
       "id": "4d8236f8bea1",
       "title": "【アウトランダーズ】リセマラ当たりランキング【モンハンアウトランダーズ】",
       "url": "https://gamewith.jp/mhoutlanders/531925",
@@ -643,22 +710,20 @@
       "isNew": false
     },
     {
-      "id": "3c93af39972d",
-      "title": "【アウトランダーズ】ミドリの評価とおすすめ最強装備・編成【モンハンアウトランダーズ】",
-      "url": "https://gamewith.jp/mhoutlanders/577465",
-      "host": "gamewith.jp",
-      "source": "GameWith",
+      "id": "f3e985fdd3f3",
+      "title": "『モンスターハンターNow』の世界観を渋谷で体験",
+      "url": "https://prtimes.jp/main/html/rd/p/000000169.000117325.html",
+      "host": "prtimes.jp",
+      "source": "PR TIMES",
       "summary": "",
-      "publishedAt": "2026-11-29T03:28:24.000Z",
-      "image": "https://img.gamewith.jp/article/thumbnail/rectangle/577465.png?date=1790214699",
+      "publishedAt": "2026-11-29T04:11:50.000Z",
+      "image": "https://prcdn.freetls.fastly.net/release_image/117325/169/117325-169-0fe6e432685cb1c2888730d7b6d71244-1920x1080.jpg?format=jpeg&auto=webp&fit=bounds&width=2400&height=1260",
       "categories": [
-        "guide"
+        "other"
       ],
-      "series": [
-        "outlanders"
-      ],
+      "series": [],
       "isOfficial": false,
-      "isPR": false,
+      "isPR": true,
       "viaGoogle": false,
       "sourceKind": "news",
       "isNew": false
@@ -727,27 +792,6 @@
       "isNew": false
     },
     {
-      "id": "27c9fc4d4dbe",
-      "title": "【アウトランダーズ】フィーヤの評価とおすすめ最強装備・編成【モンハンアウトランダーズ】",
-      "url": "https://gamewith.jp/mhoutlanders/586524",
-      "host": "gamewith.jp",
-      "source": "GameWith",
-      "summary": "",
-      "publishedAt": "2026-11-29T00:29:18.000Z",
-      "image": "https://img.gamewith.jp/article/thumbnail/rectangle/586524.png?date=1795762138",
-      "categories": [
-        "guide"
-      ],
-      "series": [
-        "outlanders"
-      ],
-      "isOfficial": false,
-      "isPR": false,
-      "viaGoogle": false,
-      "sourceKind": "news",
-      "isNew": false
-    },
-    {
       "id": "7551a2f7376b",
       "title": "今週発売の新作ゲーム『モンスターハンターワイルズ』『ドラゴンクエストモンスターズ4 枯れ木の国のビアンカ・フローラ』『Xenoblade3（ゼノブレイド3）Nintendo Switch 2 Edition』他",
       "url": "http://www.gamespark.jp/article/2026/11/29/175426.html",
@@ -761,27 +805,6 @@
       ],
       "series": [
         "wilds"
-      ],
-      "isOfficial": false,
-      "isPR": false,
-      "viaGoogle": false,
-      "sourceKind": "news",
-      "isNew": false
-    },
-    {
-      "id": "188cd518008b",
-      "title": "【アウトランダーズ】ガチャおすすめと一覧│引くべきガチャ【モンハンアウトランダーズ】",
-      "url": "https://gamewith.jp/mhoutlanders/531924",
-      "host": "gamewith.jp",
-      "source": "GameWith",
-      "summary": "",
-      "publishedAt": "2026-11-28T23:58:49.000Z",
-      "image": "https://img.gamewith.jp/article/thumbnail/rectangle/531924.png?date=1793225649",
-      "categories": [
-        "guide"
-      ],
-      "series": [
-        "outlanders"
       ],
       "isOfficial": false,
       "isPR": false,
@@ -954,6 +977,25 @@
       "isNew": false
     },
     {
+      "id": "0c07d7d9b77c",
+      "title": "【画像】アマツマガツチに速射砲で挑んだ2日間！大阪市なんば周辺“モンスターハンターNowカーニバル 2026：大阪” 1/15",
+      "url": "https://news.livedoor.com/article/image_detail/32927035/?img_id",
+      "host": "news.livedoor.com",
+      "source": "ライブドアニュース",
+      "summary": "",
+      "publishedAt": "2026-11-28T11:02:39.000Z",
+      "image": "https://image.news.livedoor.com/newsimage/stf/e/0/e0fc0_1604_e84cad0e_791a4ae9.jpeg",
+      "categories": [
+        "other"
+      ],
+      "series": [],
+      "isOfficial": false,
+      "isPR": false,
+      "viaGoogle": false,
+      "sourceKind": "news",
+      "isNew": true
+    },
+    {
       "id": "b191fa11e249",
       "title": "Switch 2版『モンハンワイルズ』が来週発売、事前購入で14%OFF",
       "url": "https://www.lifehacker.jp/article/2611-switch2-mh-wilds-sale/",
@@ -1038,27 +1080,6 @@
       "isNew": false
     },
     {
-      "id": "979ad3a87c4b",
-      "title": "【アウトランダーズ】マスター闘技場第2期の攻略｜おすすめ編成【モンハンアウトランダーズ】",
-      "url": "https://gamewith.jp/mhoutlanders/587010",
-      "host": "gamewith.jp",
-      "source": "GameWith",
-      "summary": "",
-      "publishedAt": "2026-11-28T08:28:11.000Z",
-      "image": "https://img.gamewith.jp/article/thumbnail/rectangle/587010.png?date=1794213273",
-      "categories": [
-        "guide"
-      ],
-      "series": [
-        "outlanders"
-      ],
-      "isOfficial": false,
-      "isPR": false,
-      "viaGoogle": false,
-      "sourceKind": "news",
-      "isNew": false
-    },
-    {
       "id": "9ac4ffde6662",
       "title": "『モンスターハンターNow』特別展示が渋谷で開催！ キンコーズ・渋谷サクラステージ店で11月28日から12月6日まで",
       "url": "https://www.appbank.net/2026/11/28/game/3180070.php",
@@ -1076,6 +1097,25 @@
       "viaGoogle": false,
       "sourceKind": "news",
       "isNew": false
+    },
+    {
+      "id": "dc899db67c52",
+      "title": "【アークナイツ】 「モンハンコラボ第2弾」ガチャシミュレーター｜焔狐竜オーキッドガチャ",
+      "url": "https://kamigame.jp/arknights/page/424951565141436154.html",
+      "host": "kamigame.jp",
+      "source": "神ゲー攻略",
+      "summary": "",
+      "publishedAt": "2026-11-28T05:50:26.000Z",
+      "image": "https://lh3.googleusercontent.com/l_7pJO-JFoCy8szcPTegjXB944ttTq8lIoCRCIVHYjI7XOHA4E3-VZNITd8LZtbpenY7Az0t9ccBvjK4CZsEYrR-x18rO0TNc-QIri7vHJMD=s0-s0",
+      "categories": [
+        "collab"
+      ],
+      "series": [],
+      "isOfficial": false,
+      "isPR": false,
+      "viaGoogle": false,
+      "sourceKind": "news",
+      "isNew": true
     },
     {
       "id": "78078e467bcf",
@@ -1120,46 +1160,6 @@
       "isNew": false
     },
     {
-      "id": "613ca3161d89",
-      "title": "【アウトランダーズ】ネルギガンテの弱点と攻略｜開催期間と事前準備【モンハンアウトランダーズ】",
-      "url": "https://gamewith.jp/mhoutlanders/588204",
-      "host": "gamewith.jp",
-      "source": "GameWith",
-      "summary": "",
-      "publishedAt": "2026-11-28T05:29:06.000Z",
-      "image": "https://img.gamewith.jp/article/thumbnail/rectangle/588204.png?date=1794992723",
-      "categories": [
-        "guide"
-      ],
-      "series": [
-        "outlanders"
-      ],
-      "isOfficial": false,
-      "isPR": false,
-      "viaGoogle": false,
-      "sourceKind": "news",
-      "isNew": false
-    },
-    {
-      "id": "8d2e81080e9a",
-      "title": "【アークナイツ】 「モンハンコラボ」ガチャシミュレーター｜キリンRヤトウガチャ",
-      "url": "https://kamigame.jp/arknights/page/450975165296161308.html",
-      "host": "kamigame.jp",
-      "source": "神ゲー攻略",
-      "summary": "",
-      "publishedAt": "2026-11-28T05:13:26.000Z",
-      "image": "https://lh3.googleusercontent.com/-YRUtj3uz_ty6E2JifjaweG7ylYDFdPOcl3M0wxOsue8RZpsbV5V_rGMIvy4Lrg6h8EvsHTQByN_D4xaU6Nph3H2IQIYVFiIbhOA-Jfqy0GP=s0-s0",
-      "categories": [
-        "collab"
-      ],
-      "series": [],
-      "isOfficial": false,
-      "isPR": false,
-      "viaGoogle": false,
-      "sourceKind": "news",
-      "isNew": true
-    },
-    {
       "id": "8538da1deffa",
       "title": "【アウトランダーズ】匿名依頼クエストの報酬と進め方【モンハンアウトランダーズ】",
       "url": "https://gamewith.jp/mhoutlanders/587111",
@@ -1178,7 +1178,7 @@
       "isPR": false,
       "viaGoogle": false,
       "sourceKind": "news",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "c6e8f71f9257",
@@ -1240,6 +1240,48 @@
       "viaGoogle": false,
       "sourceKind": "news",
       "isNew": false
+    },
+    {
+      "id": "aa1dc6ca3b52",
+      "title": "【アウトランダーズ】イベント攻略一覧と開催スケジュール【モンハンアウトランダーズ】",
+      "url": "https://gamewith.jp/mhoutlanders/531923",
+      "host": "gamewith.jp",
+      "source": "GameWith",
+      "summary": "",
+      "publishedAt": "2026-11-28T03:19:46.000Z",
+      "image": "https://img.gamewith.jp/article/thumbnail/rectangle/531923.png?date=1793236348",
+      "categories": [
+        "guide"
+      ],
+      "series": [
+        "outlanders"
+      ],
+      "isOfficial": false,
+      "isPR": false,
+      "viaGoogle": false,
+      "sourceKind": "news",
+      "isNew": true
+    },
+    {
+      "id": "24484d2a1bbd",
+      "title": "【アウトランダーズ】ロードの評価とおすすめ最強装備・編成【モンハンアウトランダーズ】",
+      "url": "https://gamewith.jp/mhoutlanders/583506",
+      "host": "gamewith.jp",
+      "source": "GameWith",
+      "summary": "",
+      "publishedAt": "2026-11-28T02:00:15.000Z",
+      "image": "https://img.gamewith.jp/article/thumbnail/rectangle/583506.png?date=1792581205",
+      "categories": [
+        "guide"
+      ],
+      "series": [
+        "outlanders"
+      ],
+      "isOfficial": false,
+      "isPR": false,
+      "viaGoogle": false,
+      "sourceKind": "news",
+      "isNew": true
     },
     {
       "id": "ebe0a77e5b92",
@@ -1507,25 +1549,6 @@
       "isNew": false
     },
     {
-      "id": "f3e985fdd3f3",
-      "title": "『モンスターハンターNow』の世界観を渋谷で体験",
-      "url": "https://news.nicovideo.jp/watch/nw20038995?from",
-      "host": "news.nicovideo.jp",
-      "source": "ニコニコニュース",
-      "summary": "",
-      "publishedAt": "2026-11-27T05:51:28.000Z",
-      "image": "",
-      "categories": [
-        "other"
-      ],
-      "series": [],
-      "isOfficial": false,
-      "isPR": false,
-      "viaGoogle": false,
-      "sourceKind": "news",
-      "isNew": false
-    },
-    {
       "id": "96b4d1361268",
       "title": "アセンダンス攻略｜モンハンアセンダンス発売日・最新情報",
       "url": "https://appmedia.jp/mhwilds/80539066",
@@ -1544,6 +1567,27 @@
       "viaGoogle": false,
       "sourceKind": "news",
       "isNew": false
+    },
+    {
+      "id": "2a0aeb37dc6c",
+      "title": "【モンハンナウ】プロモーションコード一覧と入力方法【モンハンNow】",
+      "url": "https://gamewith.jp/monsterhunternow/article/show/418926",
+      "host": "gamewith.jp",
+      "source": "GameWith",
+      "summary": "",
+      "publishedAt": "2026-11-27T02:35:27.000Z",
+      "image": "https://img.gamewith.jp/article/thumbnail/rectangle/418926.png?date=1695261135",
+      "categories": [
+        "other"
+      ],
+      "series": [
+        "now"
+      ],
+      "isOfficial": false,
+      "isPR": false,
+      "viaGoogle": false,
+      "sourceKind": "news",
+      "isNew": true
     },
     {
       "id": "95e6b7f2ece6",
@@ -1585,7 +1629,7 @@
       "isPR": false,
       "viaGoogle": false,
       "sourceKind": "news",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "6800a7b9298a",
