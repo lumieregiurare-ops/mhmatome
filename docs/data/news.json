@@ -1,12 +1,12 @@
 {
-  "updatedAt": "2026-11-29T18:00:13.160Z",
+  "updatedAt": "2026-11-29T18:30:14.469Z",
   "site": {
     "title": "モンハン速報",
     "tagline": "モンスターハンター関連のニュースを、あちこちから集めてまとめています。",
     "url": "https://mhmatome.gamelab.website/",
     "contactUrl": "https://docs.google.com/forms/d/e/1FAIpQLSesWyhmZ6sRS_ve-c3X2KqF_wC5PK2TgwgQbTKmnQltSlg5Jw/viewform"
   },
-  "total": 71,
+  "total": 70,
   "todayCount": 2,
   "categories": [
     {
@@ -62,7 +62,7 @@
     {
       "id": "other",
       "label": "その他",
-      "count": 34
+      "count": 33
     }
   ],
   "series": [
@@ -89,29 +89,25 @@
     {
       "id": "stories",
       "label": "ストーリーズ",
-      "count": 1
+      "count": 0
     },
     {
       "id": "outlanders",
       "label": "アウトランダーズ",
-      "count": 28
+      "count": 30
     }
   ],
   "sources": [
     {
       "name": "GameWith",
-      "count": 45
+      "count": 47
     },
     {
       "name": "Yahoo!ニュース",
       "count": 3
     },
     {
-      "name": "AppMedia",
-      "count": 2
-    },
-    {
-      "name": "Howl.Link",
+      "name": "PR TIMES",
       "count": 2
     },
     {
@@ -119,19 +115,15 @@
       "count": 2
     },
     {
-      "name": "ウォーカープラス",
-      "count": 2
-    },
-    {
       "name": "AUTOMATON",
       "count": 2
     },
     {
-      "name": "はてなブログ",
+      "name": "Howl.Link",
       "count": 1
     },
     {
-      "name": "PR TIMES",
+      "name": "はてなブログ",
       "count": 1
     },
     {
@@ -167,11 +159,15 @@
       "count": 1
     },
     {
-      "name": "Infoseek",
+      "name": "CGWORLD.jp",
       "count": 1
     },
     {
-      "name": "CGWORLD.jp",
+      "name": "ウォーカープラス",
+      "count": 1
+    },
+    {
+      "name": "AppMedia",
       "count": 1
     },
     {
@@ -267,7 +263,7 @@
       "leadSource": "GameWith",
       "publishedAt": "2026-11-29T15:33:37.000Z",
       "sourceCount": 2,
-      "articleCount": 27,
+      "articleCount": 28,
       "categories": [
         "guide",
         "other"
@@ -300,6 +296,13 @@
           "isPR": false
         },
         {
+          "title": "【アウトランダーズ】主人公(ヘビィボウガン)の評価とおすすめ最強装備・編成【モンハンアウトランダーズ】",
+          "url": "https://gamewith.jp/mhoutlanders/577467",
+          "source": "GameWith",
+          "publishedAt": "2026-11-29T14:08:12.000Z",
+          "isPR": false
+        },
+        {
           "title": "【アウトランダーズ】マドレの評価とおすすめ最強装備・編成【モンハンアウトランダーズ】",
           "url": "https://gamewith.jp/mhoutlanders/577464",
           "source": "GameWith",
@@ -325,13 +328,6 @@
           "url": "https://gamewith.jp/mhoutlanders/577466",
           "source": "GameWith",
           "publishedAt": "2026-11-29T13:48:35.000Z",
-          "isPR": false
-        },
-        {
-          "title": "【アウトランダーズ】双剣の最強装備【モンハンアウトランダーズ】",
-          "url": "https://gamewith.jp/mhoutlanders/584255",
-          "source": "GameWith",
-          "publishedAt": "2026-11-29T13:48:32.000Z",
           "isPR": false
         }
       ]
@@ -395,12 +391,12 @@
     }
   ],
   "churn": {
-    "previousAt": "2026-11-29T17:30:15.721Z",
-    "previousCount": 68,
+    "previousAt": "2026-11-29T18:00:13.160Z",
+    "previousCount": 71,
     "newCount": 3
   },
   "updateGapMin": 30,
-  "nextUpdateAt": "2026-11-29T18:30:13.160Z",
+  "nextUpdateAt": "2026-11-29T19:00:14.469Z",
   "items": [
     {
       "id": "c5a9ba790304",
@@ -487,25 +483,25 @@
       "isNew": false
     },
     {
-      "id": "2e5ea39c2126",
-      "title": "【モンハンストーリーズ2】全モンスター一覧｜3すくみ傾向早見表【MHST2】",
-      "url": "https://appmedia.jp/mhst2/6693154",
-      "host": "appmedia.jp",
-      "source": "AppMedia",
+      "id": "b0b9c4fb9f93",
+      "title": "【アウトランダーズ】主人公(ヘビィボウガン)の評価とおすすめ最強装備・編成【モンハンアウトランダーズ】",
+      "url": "https://gamewith.jp/mhoutlanders/577467",
+      "host": "gamewith.jp",
+      "source": "GameWith",
       "summary": "",
-      "publishedAt": "2026-11-29T14:08:11.000Z",
-      "image": "https://appmedia.jp/wp-content/uploads/2021/07/9e567b4a68a8262ee21f91b6900ea440.jpg",
+      "publishedAt": "2026-11-29T14:08:12.000Z",
+      "image": "https://img.gamewith.jp/article/thumbnail/rectangle/577467.png?date=1790214807",
       "categories": [
-        "other"
+        "guide"
       ],
       "series": [
-        "stories"
+        "outlanders"
       ],
       "isOfficial": false,
       "isPR": false,
       "viaGoogle": false,
       "sourceKind": "news",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "27a4249eeeed",
@@ -844,27 +840,6 @@
       "isNew": false
     },
     {
-      "id": "b0b9c4fb9f93",
-      "title": "【アウトランダーズ】主人公(ヘビィボウガン)の評価とおすすめ最強装備・編成【モンハンアウトランダーズ】",
-      "url": "https://gamewith.jp/mhoutlanders/577467",
-      "host": "gamewith.jp",
-      "source": "GameWith",
-      "summary": "",
-      "publishedAt": "2026-11-29T11:37:07.000Z",
-      "image": "https://img.gamewith.jp/article/thumbnail/rectangle/577467.png?date=1790214807",
-      "categories": [
-        "guide"
-      ],
-      "series": [
-        "outlanders"
-      ],
-      "isOfficial": false,
-      "isPR": false,
-      "viaGoogle": false,
-      "sourceKind": "news",
-      "isNew": false
-    },
-    {
       "id": "0b22c1244f6f",
       "title": "【アウトランダーズ】ヘビィボウガンの最強装備【モンハンアウトランダーズ】",
       "url": "https://gamewith.jp/mhoutlanders/584348",
@@ -1176,25 +1151,6 @@
       "isNew": false
     },
     {
-      "id": "4c01b1afdf45",
-      "title": "参加型 モンスターハンターダブルクロス お気軽にご参加ください。",
-      "url": "https://t.co/1ySTzbAk4E",
-      "host": "t.co",
-      "source": "Howl.Link",
-      "summary": "",
-      "publishedAt": "2026-11-28T15:01:50.000Z",
-      "image": "",
-      "categories": [
-        "other"
-      ],
-      "series": [],
-      "isOfficial": false,
-      "isPR": false,
-      "viaGoogle": false,
-      "sourceKind": "news",
-      "isNew": true
-    },
-    {
       "id": "f4f222ac2e2d",
       "title": "【アセンダンス】グンドラージャの最新情報まとめ【モンハンワイルズ】",
       "url": "https://gamewith.jp/mhwilds/575036",
@@ -1359,27 +1315,6 @@
       "isNew": false
     },
     {
-      "id": "979ad3a87c4b",
-      "title": "【アウトランダーズ】マスター闘技場第2期の攻略｜おすすめ編成【モンハンアウトランダーズ】",
-      "url": "https://gamewith.jp/mhoutlanders/587010",
-      "host": "gamewith.jp",
-      "source": "GameWith",
-      "summary": "",
-      "publishedAt": "2026-11-28T08:28:11.000Z",
-      "image": "https://img.gamewith.jp/article/thumbnail/rectangle/587010.png?date=1794213273",
-      "categories": [
-        "guide"
-      ],
-      "series": [
-        "outlanders"
-      ],
-      "isOfficial": false,
-      "isPR": false,
-      "viaGoogle": false,
-      "sourceKind": "news",
-      "isNew": false
-    },
-    {
       "id": "9ac4ffde6662",
       "title": "『モンスターハンターNow』特別展示が渋谷で開催！ キンコーズ・渋谷サクラステージ店で11月28日から12月6日まで",
       "url": "https://www.appbank.net/2026/11/28/game/3180070.php",
@@ -1416,6 +1351,27 @@
       "viaGoogle": false,
       "sourceKind": "news",
       "isNew": false
+    },
+    {
+      "id": "8538da1deffa",
+      "title": "【アウトランダーズ】匿名依頼クエストの報酬と進め方【モンハンアウトランダーズ】",
+      "url": "https://gamewith.jp/mhoutlanders/587111",
+      "host": "gamewith.jp",
+      "source": "GameWith",
+      "summary": "",
+      "publishedAt": "2026-11-28T04:13:36.000Z",
+      "image": "https://img.gamewith.jp/article/thumbnail/rectangle/587111.png?date=1794025592",
+      "categories": [
+        "other"
+      ],
+      "series": [
+        "outlanders"
+      ],
+      "isOfficial": false,
+      "isPR": false,
+      "viaGoogle": false,
+      "sourceKind": "news",
+      "isNew": true
     },
     {
       "id": "c6e8f71f9257",
@@ -1468,6 +1424,27 @@
       "image": "https://img.gamewith.jp/article/thumbnail/rectangle/590256.png?date=1795750506",
       "categories": [
         "other"
+      ],
+      "series": [
+        "outlanders"
+      ],
+      "isOfficial": false,
+      "isPR": false,
+      "viaGoogle": false,
+      "sourceKind": "news",
+      "isNew": false
+    },
+    {
+      "id": "24484d2a1bbd",
+      "title": "【アウトランダーズ】ロードの評価とおすすめ最強装備・編成【モンハンアウトランダーズ】",
+      "url": "https://gamewith.jp/mhoutlanders/583506",
+      "host": "gamewith.jp",
+      "source": "GameWith",
+      "summary": "",
+      "publishedAt": "2026-11-28T02:00:15.000Z",
+      "image": "https://img.gamewith.jp/article/thumbnail/rectangle/583506.png?date=1792581205",
+      "categories": [
+        "guide"
       ],
       "series": [
         "outlanders"
@@ -1622,23 +1599,25 @@
       "isNew": false
     },
     {
-      "id": "779d197325a3",
-      "title": "【ラジオ番組】「モンハン部のラジオ -ゆるふわ集会所-」が11月30日(月)、12月1日(火)のよる7時から2夜連続で配信！ ゲストはゲーム実況者のガンサーの抹茶さん！",
-      "url": "https://news.infoseek.co.jp/article/prtimes_000006184_000013450/",
-      "host": "news.infoseek.co.jp",
-      "source": "Infoseek",
+      "id": "2f4f56f75746",
+      "title": "【アウトランダーズ】シーズン0「双陽照らす輝きの島」【モンハンアウトランダーズ】",
+      "url": "https://gamewith.jp/mhoutlanders/586140",
+      "host": "gamewith.jp",
+      "source": "GameWith",
       "summary": "",
-      "publishedAt": "2026-11-27T10:15:36.000Z",
-      "image": "https://media.image.infoseek.co.jp/isnews/pc/img/noimage_203x120_busi-econ-1.0.png",
+      "publishedAt": "2026-11-27T11:22:18.000Z",
+      "image": "https://img.gamewith.jp/article/thumbnail/rectangle/586140.png?date=1793352110",
       "categories": [
-        "community"
+        "other"
       ],
-      "series": [],
+      "series": [
+        "outlanders"
+      ],
       "isOfficial": false,
       "isPR": false,
       "viaGoogle": false,
       "sourceKind": "news",
-      "isNew": false
+      "isNew": true
     },
     {
       "id": "64138cd9754e",
@@ -1681,25 +1660,6 @@
       "isNew": false
     },
     {
-      "id": "6b865c85959a",
-      "title": "【USJ】あのチーズナンや焚き火料理に舌鼓。モンハン飯に大感動の「モリバーの宴」体験レポ(1/2)",
-      "url": "https://www.walkerplus.com/article/1308159/",
-      "host": "walkerplus.com",
-      "source": "ウォーカープラス",
-      "summary": "",
-      "publishedAt": "2026-11-27T08:00:00.000Z",
-      "image": "https://news.walkerplus.com/article/1308159/15690326_615.jpg",
-      "categories": [
-        "other"
-      ],
-      "series": [],
-      "isOfficial": false,
-      "isPR": false,
-      "viaGoogle": false,
-      "sourceKind": "news",
-      "isNew": false
-    },
-    {
       "id": "644051b16b02",
       "title": "「デカすぎ…本物かよ」全長13メートルの巨大怪物が1.8万人の前に出現→モンハン開発陣が明かした“異例の選定理由”とは？",
       "url": "https://www.walkerplus.com/article/1335406/",
@@ -1714,6 +1674,25 @@
       "series": [],
       "isOfficial": false,
       "isPR": false,
+      "viaGoogle": false,
+      "sourceKind": "news",
+      "isNew": false
+    },
+    {
+      "id": "779d197325a3",
+      "title": "【ラジオ番組】「モンハン部のラジオ －ゆるふわ集会所－」が11月30日(月)、12月1日(火)のよる7時から2夜連続で配信！ ゲストはゲーム実況者のガンサーの抹茶さん！",
+      "url": "https://prtimes.jp/main/html/rd/p/000006184.000013450.html",
+      "host": "prtimes.jp",
+      "source": "PR TIMES",
+      "summary": "",
+      "publishedAt": "2026-11-27T07:06:24.000Z",
+      "image": "https://prcdn.freetls.fastly.net/release_image/13450/6184/13450-6184-e8af63912f2b553fa1ed82e72d096fab-1920x1080.jpg?format=jpeg&auto=webp&fit=bounds&width=2400&height=1260",
+      "categories": [
+        "community"
+      ],
+      "series": [],
+      "isOfficial": false,
+      "isPR": true,
       "viaGoogle": false,
       "sourceKind": "news",
       "isNew": false
