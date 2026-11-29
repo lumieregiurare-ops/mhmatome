@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-29T20:30:18.116Z",
+  "updatedAt": "2026-11-29T21:00:17.533Z",
   "site": {
     "title": "モンハン速報",
     "tagline": "モンスターハンター関連のニュースを、あちこちから集めてまとめています。",
@@ -7,7 +7,7 @@
     "contactUrl": "https://docs.google.com/forms/d/e/1FAIpQLSesWyhmZ6sRS_ve-c3X2KqF_wC5PK2TgwgQbTKmnQltSlg5Jw/viewform"
   },
   "total": 66,
-  "todayCount": 6,
+  "todayCount": 7,
   "categories": [
     {
       "id": "new",
@@ -42,7 +42,7 @@
     {
       "id": "guide",
       "label": "攻略・データ",
-      "count": 27
+      "count": 26
     },
     {
       "id": "sale",
@@ -62,14 +62,14 @@
     {
       "id": "other",
       "label": "その他",
-      "count": 31
+      "count": 32
     }
   ],
   "series": [
     {
       "id": "wilds",
       "label": "ワイルズ",
-      "count": 22
+      "count": 21
     },
     {
       "id": "rise",
@@ -100,11 +100,15 @@
   "sources": [
     {
       "name": "GameWith",
-      "count": 43
+      "count": 42
     },
     {
       "name": "Yahoo!ニュース",
       "count": 3
+    },
+    {
+      "name": "Howl.Link",
+      "count": 2
     },
     {
       "name": "YouTube",
@@ -117,10 +121,6 @@
     {
       "name": "AUTOMATON",
       "count": 2
-    },
-    {
-      "name": "Howl.Link",
-      "count": 1
     },
     {
       "name": "はてなブログ",
@@ -282,6 +282,13 @@
       ],
       "articles": [
         {
+          "title": "【アウトランダーズ】主人公(弓)の評価とおすすめ最強装備・編成【モンハンアウトランダーズ】",
+          "url": "https://gamewith.jp/mhoutlanders/577466",
+          "source": "GameWith",
+          "publishedAt": "2026-11-29T18:14:38.000Z",
+          "isPR": false
+        },
+        {
           "title": "【アウトランダーズ】双剣の最強装備【モンハンアウトランダーズ】",
           "url": "https://gamewith.jp/mhoutlanders/584255",
           "source": "GameWith",
@@ -328,13 +335,6 @@
           "url": "https://gamewith.jp/mhoutlanders/577464",
           "source": "GameWith",
           "publishedAt": "2026-11-29T14:00:05.000Z",
-          "isPR": false
-        },
-        {
-          "title": "【アウトランダーズ】ペペの評価とおすすめ最強装備・編成【モンハンアウトランダーズ】",
-          "url": "https://gamewith.jp/mhoutlanders/561564",
-          "source": "GameWith",
-          "publishedAt": "2026-11-29T13:57:20.000Z",
           "isPR": false
         }
       ]
@@ -398,12 +398,12 @@
     }
   ],
   "churn": {
-    "previousAt": "2026-11-29T20:00:16.793Z",
-    "previousCount": 69,
+    "previousAt": "2026-11-29T20:30:18.116Z",
+    "previousCount": 66,
     "newCount": 1
   },
   "updateGapMin": 30,
-  "nextUpdateAt": "2026-11-29T21:00:18.116Z",
+  "nextUpdateAt": "2026-11-29T21:30:17.533Z",
   "items": [
     {
       "id": "3c93af39972d",
@@ -414,6 +414,27 @@
       "summary": "",
       "publishedAt": "2026-11-29T20:01:05.000Z",
       "image": "https://img.gamewith.jp/article/thumbnail/rectangle/577465.png?date=1790214699",
+      "categories": [
+        "guide"
+      ],
+      "series": [
+        "outlanders"
+      ],
+      "isOfficial": false,
+      "isPR": false,
+      "viaGoogle": false,
+      "sourceKind": "news",
+      "isNew": false
+    },
+    {
+      "id": "9ad974a0f0ba",
+      "title": "【アウトランダーズ】主人公(弓)の評価とおすすめ最強装備・編成【モンハンアウトランダーズ】",
+      "url": "https://gamewith.jp/mhoutlanders/577466",
+      "host": "gamewith.jp",
+      "source": "GameWith",
+      "summary": "",
+      "publishedAt": "2026-11-29T18:14:38.000Z",
+      "image": "https://img.gamewith.jp/article/thumbnail/rectangle/577466.png?date=1790214739",
       "categories": [
         "guide"
       ],
@@ -643,27 +664,6 @@
       "summary": "",
       "publishedAt": "2026-11-29T13:54:17.000Z",
       "image": "https://img.gamewith.jp/article/thumbnail/rectangle/560244.png?date=1793262813",
-      "categories": [
-        "guide"
-      ],
-      "series": [
-        "outlanders"
-      ],
-      "isOfficial": false,
-      "isPR": false,
-      "viaGoogle": false,
-      "sourceKind": "news",
-      "isNew": false
-    },
-    {
-      "id": "9ad974a0f0ba",
-      "title": "【アウトランダーズ】主人公(弓)の評価とおすすめ最強装備・編成【モンハンアウトランダーズ】",
-      "url": "https://gamewith.jp/mhoutlanders/577466",
-      "host": "gamewith.jp",
-      "source": "GameWith",
-      "summary": "",
-      "publishedAt": "2026-11-29T13:48:35.000Z",
-      "image": "https://img.gamewith.jp/article/thumbnail/rectangle/577466.png?date=1790214739",
       "categories": [
         "guide"
       ],
@@ -910,12 +910,12 @@
     {
       "id": "ba708ad1ce88",
       "title": "【モンハンワイルズ】序盤体験版のはどこまで遊べる？引き継ぎ方法【モンスターハンターワイルズ】",
-      "url": "https://gamewith.jp/mhwilds/571203",
+      "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE9fSzQ2UE9JOTkwTmZDUFBvRUxBc18zYzc2UThGdXRLT19PWDZYcDBiVmNLeE1pQ2lFdVIxQUFiVVVUb1BJZ3pwZmdR?oc=5",
       "host": "gamewith.jp",
       "source": "GameWith",
       "summary": "",
       "publishedAt": "2026-11-29T11:20:13.000Z",
-      "image": "https://img.gamewith.jp/article/thumbnail/rectangle/571203.png?date=1794182530",
+      "image": "",
       "categories": [
         "new"
       ],
@@ -924,7 +924,7 @@
       ],
       "isOfficial": false,
       "isPR": false,
-      "viaGoogle": false,
+      "viaGoogle": true,
       "sourceKind": "news",
       "isNew": false
     },
@@ -1179,6 +1179,25 @@
       "viaGoogle": false,
       "sourceKind": "news",
       "isNew": false
+    },
+    {
+      "id": "4c01b1afdf45",
+      "title": "参加型 モンスターハンターダブルクロス お気軽にご参加ください。",
+      "url": "https://t.co/1ySTzbAk4E",
+      "host": "t.co",
+      "source": "Howl.Link",
+      "summary": "",
+      "publishedAt": "2026-11-28T15:01:50.000Z",
+      "image": "",
+      "categories": [
+        "other"
+      ],
+      "series": [],
+      "isOfficial": false,
+      "isPR": false,
+      "viaGoogle": false,
+      "sourceKind": "news",
+      "isNew": true
     },
     {
       "id": "f4f222ac2e2d",
@@ -1599,7 +1618,7 @@
       "isPR": false,
       "viaGoogle": false,
       "sourceKind": "news",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "644051b16b02",
@@ -1699,27 +1718,6 @@
       "isOfficial": false,
       "isPR": false,
       "viaGoogle": true,
-      "sourceKind": "news",
-      "isNew": false
-    },
-    {
-      "id": "0cf2c5e3bd23",
-      "title": "【モンハンワイルズ】ロイヤルアイルーの探しものの攻略と報酬【モンスターハンターワイルズ】",
-      "url": "https://gamewith.jp/mhwilds/545382",
-      "host": "gamewith.jp",
-      "source": "GameWith",
-      "summary": "",
-      "publishedAt": "2026-11-26T20:36:12.000Z",
-      "image": "https://img.gamewith.jp/article/thumbnail/rectangle/545382.png?date=1771384889",
-      "categories": [
-        "guide"
-      ],
-      "series": [
-        "wilds"
-      ],
-      "isOfficial": false,
-      "isPR": false,
-      "viaGoogle": false,
       "sourceKind": "news",
       "isNew": false
     },
