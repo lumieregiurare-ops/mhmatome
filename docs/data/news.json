@@ -1,13 +1,13 @@
 {
-  "updatedAt": "2026-11-30T11:00:17.184Z",
+  "updatedAt": "2026-11-30T11:30:17.909Z",
   "site": {
     "title": "モンハン速報",
     "tagline": "モンスターハンター関連のニュースを、あちこちから集めてまとめています。",
     "url": "https://mhmatome.gamelab.website/",
     "contactUrl": "https://docs.google.com/forms/d/e/1FAIpQLSesWyhmZ6sRS_ve-c3X2KqF_wC5PK2TgwgQbTKmnQltSlg5Jw/viewform"
   },
-  "total": 66,
-  "todayCount": 32,
+  "total": 70,
+  "todayCount": 33,
   "categories": [
     {
       "id": "new",
@@ -42,7 +42,7 @@
     {
       "id": "guide",
       "label": "攻略・データ",
-      "count": 30
+      "count": 32
     },
     {
       "id": "sale",
@@ -62,14 +62,14 @@
     {
       "id": "other",
       "label": "その他",
-      "count": 28
+      "count": 30
     }
   ],
   "series": [
     {
       "id": "wilds",
       "label": "ワイルズ",
-      "count": 22
+      "count": 23
     },
     {
       "id": "rise",
@@ -89,7 +89,7 @@
     {
       "id": "stories",
       "label": "ストーリーズ",
-      "count": 0
+      "count": 3
     },
     {
       "id": "outlanders",
@@ -107,6 +107,14 @@
       "count": 4
     },
     {
+      "name": "AppMedia",
+      "count": 3
+    },
+    {
+      "name": "Howl.Link",
+      "count": 2
+    },
+    {
       "name": "YouTube",
       "count": 2
     },
@@ -116,10 +124,6 @@
     },
     {
       "name": "ふねぽ",
-      "count": 1
-    },
-    {
-      "name": "Howl.Link",
       "count": 1
     },
     {
@@ -402,12 +406,12 @@
     }
   ],
   "churn": {
-    "previousAt": "2026-11-30T10:30:21.423Z",
+    "previousAt": "2026-11-30T11:00:17.184Z",
     "previousCount": 66,
-    "newCount": 1
+    "newCount": 4
   },
   "updateGapMin": 30,
-  "nextUpdateAt": "2026-11-30T11:30:17.184Z",
+  "nextUpdateAt": "2026-11-30T12:00:17.909Z",
   "items": [
     {
       "id": "b14057cacfed",
@@ -428,7 +432,7 @@
       "isPR": false,
       "viaGoogle": false,
       "sourceKind": "news",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "0b22c1244f6f",
@@ -975,6 +979,27 @@
       "isNew": false
     },
     {
+      "id": "30123c1e4f80",
+      "title": "【モンハンワイルズ】大剣4人で歴戦王アルシュベルドに挑戦！サークルメンバーとVC狩猟が楽しすぎた！！",
+      "url": "https://t.co/bbW4syLh3H",
+      "host": "t.co",
+      "source": "Howl.Link",
+      "summary": "",
+      "publishedAt": "2026-11-29T20:50:02.000Z",
+      "image": "",
+      "categories": [
+        "other"
+      ],
+      "series": [
+        "wilds"
+      ],
+      "isOfficial": false,
+      "isPR": false,
+      "viaGoogle": false,
+      "sourceKind": "news",
+      "isNew": true
+    },
+    {
       "id": "f529da9f5ece",
       "title": "【モンハンワイルズ】Switch2版の発売日はいつ？【モンスターハンターワイルズ】",
       "url": "https://gamewith.jp/mhwilds/563066",
@@ -1076,6 +1101,48 @@
       "viaGoogle": false,
       "sourceKind": "news",
       "isNew": false
+    },
+    {
+      "id": "f64870368a23",
+      "title": "【モンハンストーリーズ2】最強オトモンまとめ｜属性別に掲載【MHST2】",
+      "url": "https://appmedia.jp/mhst2/26677399",
+      "host": "appmedia.jp",
+      "source": "AppMedia",
+      "summary": "",
+      "publishedAt": "2026-11-29T14:59:48.000Z",
+      "image": "https://appmedia.jp/wp-content/uploads/2021/07/8e879b5f3a4979f8a9f6cd734b23fa0f.jpg",
+      "categories": [
+        "guide"
+      ],
+      "series": [
+        "stories"
+      ],
+      "isOfficial": false,
+      "isPR": false,
+      "viaGoogle": false,
+      "sourceKind": "news",
+      "isNew": true
+    },
+    {
+      "id": "2e5ea39c2126",
+      "title": "【モンハンストーリーズ2】全モンスター一覧｜3すくみ傾向早見表【MHST2】",
+      "url": "https://appmedia.jp/mhst2/6693154",
+      "host": "appmedia.jp",
+      "source": "AppMedia",
+      "summary": "",
+      "publishedAt": "2026-11-29T14:08:11.000Z",
+      "image": "https://appmedia.jp/wp-content/uploads/2021/07/9e567b4a68a8262ee21f91b6900ea440.jpg",
+      "categories": [
+        "other"
+      ],
+      "series": [
+        "stories"
+      ],
+      "isOfficial": false,
+      "isPR": false,
+      "viaGoogle": false,
+      "sourceKind": "news",
+      "isNew": true
     },
     {
       "id": "46ab930cbc6c",
@@ -1392,13 +1459,13 @@
     },
     {
       "id": "7551a2f7376b",
-      "title": "今週発売の新作ゲーム『モンスターハンターワイルズ』『ドラゴンクエストモンスターズ4 枯れ木の国のビアンカ・フローラ』『Xenoblade3（ゼノブレイド3）Nintendo Switch 2 Edition』他",
-      "url": "http://www.gamespark.jp/article/2026/11/29/175426.html",
+      "title": "今週発売の新作ゲーム『モンスターハンターワイルズ』『ドラゴンクエストモンスターズ4 枯れ木の国のビアンカ・フローラ』『Xenoblade3（ゼノブレイド3）Nintendo Switch 2 Edition』他 1枚目の写真・画像",
+      "url": "http://www.gamespark.jp/article/img/2026/11/29/175426/1224686.html",
       "host": "gamespark.jp",
       "source": "Game*Spark",
-      "summary": "日本・北米にて今週発売される新作ゲームをひとまとめにしてご紹介です。『モンスターハンターワイルズ』『ドラゴンクエストモンスターズ4 枯れ木の国のビアンカ・フローラ』『Xenoblade3（ゼノブレイド3）Nintendo Switch 2 Edition』『プチプラネット』『レイマン レジェンド リトールド』『クライ…",
+      "summary": "",
       "publishedAt": "2026-11-29T00:00:03.000Z",
-      "image": "http://www.gamespark.jp/imgs/rss/1224686.jpg",
+      "image": "https://www.gamespark.jp/imgs/ogp_f/1224686.jpg",
       "categories": [
         "new"
       ],
@@ -1410,6 +1477,27 @@
       "viaGoogle": false,
       "sourceKind": "news",
       "isNew": false
+    },
+    {
+      "id": "fbd709240fd8",
+      "title": "【モンハンストーリーズ2】レベル上げにおすすめの方法・手順まとめ【MHST2】",
+      "url": "https://appmedia.jp/mhst2/6648013",
+      "host": "appmedia.jp",
+      "source": "AppMedia",
+      "summary": "",
+      "publishedAt": "2026-11-28T21:33:50.000Z",
+      "image": "https://appmedia.jp/wp-content/uploads/2021/07/cfd34185d634df738c4a56e4eec83502.jpg",
+      "categories": [
+        "guide"
+      ],
+      "series": [
+        "stories"
+      ],
+      "isOfficial": false,
+      "isPR": false,
+      "viaGoogle": false,
+      "sourceKind": "news",
+      "isNew": true
     },
     {
       "id": "92a4ad7e8e97",
