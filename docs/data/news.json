@@ -1,12 +1,12 @@
 {
-  "updatedAt": "2026-11-30T13:30:19.705Z",
+  "updatedAt": "2026-11-30T14:00:17.503Z",
   "site": {
     "title": "モンハン速報",
     "tagline": "モンスターハンター関連のニュースを、あちこちから集めてまとめています。",
     "url": "https://mhmatome.gamelab.website/",
     "contactUrl": "https://docs.google.com/forms/d/e/1FAIpQLSesWyhmZ6sRS_ve-c3X2KqF_wC5PK2TgwgQbTKmnQltSlg5Jw/viewform"
   },
-  "total": 67,
+  "total": 65,
   "todayCount": 34,
   "categories": [
     {
@@ -42,7 +42,7 @@
     {
       "id": "guide",
       "label": "攻略・データ",
-      "count": 31
+      "count": 29
     },
     {
       "id": "sale",
@@ -69,7 +69,7 @@
     {
       "id": "wilds",
       "label": "ワイルズ",
-      "count": 20
+      "count": 21
     },
     {
       "id": "rise",
@@ -89,7 +89,7 @@
     {
       "id": "stories",
       "label": "ストーリーズ",
-      "count": 3
+      "count": 0
     },
     {
       "id": "outlanders",
@@ -103,12 +103,12 @@
       "count": 44
     },
     {
-      "name": "AppMedia",
+      "name": "Yahoo!ニュース",
       "count": 4
     },
     {
-      "name": "Yahoo!ニュース",
-      "count": 4
+      "name": "AppMedia",
+      "count": 1
     },
     {
       "name": "ASCII.jp",
@@ -116,6 +116,10 @@
     },
     {
       "name": "ふねぽ",
+      "count": 1
+    },
+    {
+      "name": "はてなブログ",
       "count": 1
     },
     {
@@ -243,6 +247,49 @@
       ]
     },
     {
+      "id": "f529da9f5ece",
+      "title": "【モンハンワイルズ】Switch2版の発売日はいつ？【モンスターハンターワイルズ】",
+      "summary": "",
+      "url": "https://gamewith.jp/mhwilds/563066",
+      "image": "https://img.gamewith.jp/article/thumbnail/rectangle/563066.png?date=1780886791",
+      "leadSource": "GameWith",
+      "publishedAt": "2026-11-29T19:51:46.000Z",
+      "sourceCount": 2,
+      "articleCount": 4,
+      "categories": [
+        "new",
+        "other"
+      ],
+      "keywords": [
+        "モンハンワイルズ",
+        "モンスターハンターワイルズ",
+        "switch2"
+      ],
+      "articles": [
+        {
+          "title": "モンハンワイルズSwitch2版は買うべき？PS5版との画質差とクロスプレイ",
+          "url": "https://penguingames.hatenablog.com/entry/2026/11/29/204203",
+          "source": "はてなブログ",
+          "publishedAt": "2026-11-29T11:42:03.000Z",
+          "isPR": false
+        },
+        {
+          "title": "【モンハンワイルズ】序盤体験版のはどこまで遊べる？引き継ぎ方法【モンスターハンターワイルズ】",
+          "url": "https://gamewith.jp/mhwilds/571203",
+          "source": "GameWith",
+          "publishedAt": "2026-11-29T11:20:13.000Z",
+          "isPR": false
+        },
+        {
+          "title": "【モンハンワイルズ】スキルシミュレーター【モンスターハンターワイルズ】",
+          "url": "https://gamewith.jp/mhwilds/484058",
+          "source": "GameWith",
+          "publishedAt": "2026-11-29T09:19:18.000Z",
+          "isPR": false
+        }
+      ]
+    },
+    {
       "id": "bece3e4544d4",
       "title": "歴代『モンハン』で輝いた「異色のコラボ装備」 芸人コラボから大人気アニメの“犯人”まで実装…!?（ふたまん＋）",
       "summary": "",
@@ -300,13 +347,34 @@
     }
   ],
   "churn": {
-    "previousAt": "2026-11-30T13:00:22.056Z",
-    "previousCount": 69,
-    "newCount": 1
+    "previousAt": "2026-11-30T13:30:19.705Z",
+    "previousCount": 67,
+    "newCount": 2
   },
   "updateGapMin": 30,
-  "nextUpdateAt": "2026-11-30T14:00:19.705Z",
+  "nextUpdateAt": "2026-11-30T14:30:17.503Z",
   "items": [
+    {
+      "id": "2a17573b9861",
+      "title": "【アウトランダーズ】ペペの評価とおすすめ最強装備・編成【モンハンアウトランダーズ】",
+      "url": "https://gamewith.jp/mhoutlanders/561564",
+      "host": "gamewith.jp",
+      "source": "GameWith",
+      "summary": "",
+      "publishedAt": "2026-11-30T13:56:15.000Z",
+      "image": "https://img.gamewith.jp/article/thumbnail/rectangle/561564.png?date=1790214134",
+      "categories": [
+        "guide"
+      ],
+      "series": [
+        "outlanders"
+      ],
+      "isOfficial": false,
+      "isPR": false,
+      "viaGoogle": false,
+      "sourceKind": "news",
+      "isNew": false
+    },
     {
       "id": "21de9b7fb3e2",
       "title": "【アウトランダーズ】リュウノスケの評価とおすすめ最強装備・編成【モンハンアウトランダーズ】",
@@ -356,6 +424,27 @@
       "summary": "",
       "publishedAt": "2026-11-30T11:39:03.000Z",
       "image": "https://img.gamewith.jp/article/thumbnail/rectangle/577460.png?date=1790214483",
+      "categories": [
+        "guide"
+      ],
+      "series": [
+        "outlanders"
+      ],
+      "isOfficial": false,
+      "isPR": false,
+      "viaGoogle": false,
+      "sourceKind": "news",
+      "isNew": false
+    },
+    {
+      "id": "620baae43e82",
+      "title": "【アウトランダーズ】課金要素まとめとおすすめパック【モンハンアウトランダーズ】",
+      "url": "https://gamewith.jp/mhoutlanders/560244",
+      "host": "gamewith.jp",
+      "source": "GameWith",
+      "summary": "",
+      "publishedAt": "2026-11-30T11:29:06.000Z",
+      "image": "https://img.gamewith.jp/article/thumbnail/rectangle/560244.png?date=1793262813",
       "categories": [
         "guide"
       ],
@@ -598,27 +687,6 @@
       "isNew": false
     },
     {
-      "id": "d1380a6141da",
-      "title": "【アウトランダーズ】主人公(ランス)の評価とおすすめ最強装備・編成【モンハンアウトランダーズ】",
-      "url": "https://gamewith.jp/mhoutlanders/577468",
-      "host": "gamewith.jp",
-      "source": "GameWith",
-      "summary": "",
-      "publishedAt": "2026-11-30T03:29:22.000Z",
-      "image": "https://img.gamewith.jp/article/thumbnail/rectangle/577468.png?date=1790214845",
-      "categories": [
-        "guide"
-      ],
-      "series": [
-        "outlanders"
-      ],
-      "isOfficial": false,
-      "isPR": false,
-      "viaGoogle": false,
-      "sourceKind": "news",
-      "isNew": false
-    },
-    {
       "id": "27c9fc4d4dbe",
       "title": "【アウトランダーズ】フィーヤの評価とおすすめ最強装備・編成【モンハンアウトランダーズ】",
       "url": "https://gamewith.jp/mhoutlanders/586524",
@@ -732,27 +800,6 @@
       "summary": "",
       "publishedAt": "2026-11-30T03:13:22.000Z",
       "image": "https://img.gamewith.jp/article/thumbnail/rectangle/584255.png?date=1793226896",
-      "categories": [
-        "guide"
-      ],
-      "series": [
-        "outlanders"
-      ],
-      "isOfficial": false,
-      "isPR": false,
-      "viaGoogle": false,
-      "sourceKind": "news",
-      "isNew": false
-    },
-    {
-      "id": "620baae43e82",
-      "title": "【アウトランダーズ】課金要素まとめとおすすめパック【モンハンアウトランダーズ】",
-      "url": "https://gamewith.jp/mhoutlanders/560244",
-      "host": "gamewith.jp",
-      "source": "GameWith",
-      "summary": "",
-      "publishedAt": "2026-11-30T02:40:34.000Z",
-      "image": "https://img.gamewith.jp/article/thumbnail/rectangle/560244.png?date=1793262813",
       "categories": [
         "guide"
       ],
@@ -892,27 +939,6 @@
       "isNew": false
     },
     {
-      "id": "2a17573b9861",
-      "title": "【アウトランダーズ】ペペの評価とおすすめ最強装備・編成【モンハンアウトランダーズ】",
-      "url": "https://gamewith.jp/mhoutlanders/561564",
-      "host": "gamewith.jp",
-      "source": "GameWith",
-      "summary": "",
-      "publishedAt": "2026-11-30T00:25:07.000Z",
-      "image": "https://img.gamewith.jp/article/thumbnail/rectangle/561564.png?date=1790214134",
-      "categories": [
-        "guide"
-      ],
-      "series": [
-        "outlanders"
-      ],
-      "isOfficial": false,
-      "isPR": false,
-      "viaGoogle": false,
-      "sourceKind": "news",
-      "isNew": false
-    },
-    {
       "id": "9ad974a0f0ba",
       "title": "【アウトランダーズ】主人公(弓)の評価とおすすめ最強装備・編成【モンハンアウトランダーズ】",
       "url": "https://gamewith.jp/mhoutlanders/577466",
@@ -1016,46 +1042,25 @@
       "isNew": false
     },
     {
-      "id": "f64870368a23",
-      "title": "【モンハンストーリーズ2】最強オトモンまとめ｜属性別に掲載【MHST2】",
-      "url": "https://appmedia.jp/mhst2/26677399",
-      "host": "appmedia.jp",
-      "source": "AppMedia",
+      "id": "8dcd7cb0e74b",
+      "title": "【アウトランダーズ】主人公(大剣)の評価とおすすめ最強装備・編成【モンハンアウトランダーズ】",
+      "url": "https://gamewith.jp/mhoutlanders/577471",
+      "host": "gamewith.jp",
+      "source": "GameWith",
       "summary": "",
-      "publishedAt": "2026-11-29T14:59:48.000Z",
-      "image": "https://appmedia.jp/wp-content/uploads/2021/07/8e879b5f3a4979f8a9f6cd734b23fa0f.jpg",
+      "publishedAt": "2026-11-29T15:11:18.000Z",
+      "image": "https://img.gamewith.jp/article/thumbnail/rectangle/577471.png?date=1790214971",
       "categories": [
         "guide"
       ],
       "series": [
-        "stories"
+        "outlanders"
       ],
       "isOfficial": false,
       "isPR": false,
       "viaGoogle": false,
       "sourceKind": "news",
-      "isNew": false
-    },
-    {
-      "id": "2e5ea39c2126",
-      "title": "【モンハンストーリーズ2】全モンスター一覧｜3すくみ傾向早見表【MHST2】",
-      "url": "https://appmedia.jp/mhst2/6693154",
-      "host": "appmedia.jp",
-      "source": "AppMedia",
-      "summary": "",
-      "publishedAt": "2026-11-29T14:08:11.000Z",
-      "image": "https://appmedia.jp/wp-content/uploads/2021/07/9e567b4a68a8262ee21f91b6900ea440.jpg",
-      "categories": [
-        "other"
-      ],
-      "series": [
-        "stories"
-      ],
-      "isOfficial": false,
-      "isPR": false,
-      "viaGoogle": false,
-      "sourceKind": "news",
-      "isNew": false
+      "isNew": true
     },
     {
       "id": "46ab930cbc6c",
@@ -1077,6 +1082,27 @@
       "viaGoogle": false,
       "sourceKind": "news",
       "isNew": false
+    },
+    {
+      "id": "b14d0542f19f",
+      "title": "モンハンワイルズSwitch2版は買うべき？PS5版との画質差とクロスプレイ",
+      "url": "https://penguingames.hatenablog.com/entry/2026/11/29/204203",
+      "host": "penguingames.hatenablog.com",
+      "source": "はてなブログ",
+      "summary": "",
+      "publishedAt": "2026-11-29T11:42:03.000Z",
+      "image": "https://cdn.image.st-hatena.com/image/scale/2d37c722772d8b27ebbeb1e52c876095fb5a23aa/backend=imagemagick;version=1;width=1300/https%3A%2F%2Fcdn-ak.f.st-hatena.com%2Fimages%2Ffotolife%2Fs%2Fsuicapenguin777%2F20261129%2F20261129204140.png",
+      "categories": [
+        "other"
+      ],
+      "series": [
+        "wilds"
+      ],
+      "isOfficial": false,
+      "isPR": false,
+      "viaGoogle": false,
+      "sourceKind": "news",
+      "isNew": true
     },
     {
       "id": "b7e7b3e1b618",
@@ -1330,39 +1356,18 @@
     },
     {
       "id": "7551a2f7376b",
-      "title": "今週発売の新作ゲーム『モンスターハンターワイルズ』『ドラゴンクエストモンスターズ4 枯れ木の国のビアンカ・フローラ』『Xenoblade3（ゼノブレイド3）Nintendo Switch 2 Edition』他 2枚目の写真・画像",
-      "url": "http://www.gamespark.jp/article/img/2026/11/29/175426/1224687.html",
+      "title": "今週発売の新作ゲーム『モンスターハンターワイルズ』『ドラゴンクエストモンスターズ4 枯れ木の国のビアンカ・フローラ』『Xenoblade3（ゼノブレイド3）Nintendo Switch 2 Edition』他 1枚目の写真・画像",
+      "url": "http://www.gamespark.jp/article/img/2026/11/29/175426/1224686.html",
       "host": "gamespark.jp",
       "source": "Game*Spark",
       "summary": "",
       "publishedAt": "2026-11-29T00:00:03.000Z",
-      "image": "https://www.gamespark.jp/imgs/ogp_f/1224687.jpg",
+      "image": "https://www.gamespark.jp/imgs/ogp_f/1224686.jpg",
       "categories": [
         "new"
       ],
       "series": [
         "wilds"
-      ],
-      "isOfficial": false,
-      "isPR": false,
-      "viaGoogle": false,
-      "sourceKind": "news",
-      "isNew": false
-    },
-    {
-      "id": "fbd709240fd8",
-      "title": "【モンハンストーリーズ2】レベル上げにおすすめの方法・手順まとめ【MHST2】",
-      "url": "https://appmedia.jp/mhst2/6648013",
-      "host": "appmedia.jp",
-      "source": "AppMedia",
-      "summary": "",
-      "publishedAt": "2026-11-28T21:33:50.000Z",
-      "image": "https://appmedia.jp/wp-content/uploads/2021/07/cfd34185d634df738c4a56e4eec83502.jpg",
-      "categories": [
-        "guide"
-      ],
-      "series": [
-        "stories"
       ],
       "isOfficial": false,
       "isPR": false,
@@ -1610,7 +1615,7 @@
       "isPR": false,
       "viaGoogle": false,
       "sourceKind": "news",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "0f215663dcb7",
