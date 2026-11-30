@@ -1,13 +1,13 @@
 {
-  "updatedAt": "2026-11-30T14:30:16.151Z",
+  "updatedAt": "2026-11-30T15:00:17.731Z",
   "site": {
     "title": "モンハン速報",
     "tagline": "モンスターハンター関連のニュースを、あちこちから集めてまとめています。",
     "url": "https://mhmatome.gamelab.website/",
     "contactUrl": "https://docs.google.com/forms/d/e/1FAIpQLSesWyhmZ6sRS_ve-c3X2KqF_wC5PK2TgwgQbTKmnQltSlg5Jw/viewform"
   },
-  "total": 69,
-  "todayCount": 36,
+  "total": 65,
+  "todayCount": 0,
   "categories": [
     {
       "id": "new",
@@ -42,7 +42,7 @@
     {
       "id": "guide",
       "label": "攻略・データ",
-      "count": 32
+      "count": 30
     },
     {
       "id": "sale",
@@ -52,7 +52,7 @@
     {
       "id": "community",
       "label": "大会・コミュニティ",
-      "count": 1
+      "count": 0
     },
     {
       "id": "sales",
@@ -62,14 +62,14 @@
     {
       "id": "other",
       "label": "その他",
-      "count": 28
+      "count": 27
     }
   ],
   "series": [
     {
       "id": "wilds",
       "label": "ワイルズ",
-      "count": 21
+      "count": 20
     },
     {
       "id": "rise",
@@ -89,7 +89,7 @@
     {
       "id": "stories",
       "label": "ストーリーズ",
-      "count": 3
+      "count": 0
     },
     {
       "id": "outlanders",
@@ -103,16 +103,12 @@
       "count": 45
     },
     {
-      "name": "AppMedia",
-      "count": 4
-    },
-    {
       "name": "Yahoo!ニュース",
       "count": 4
     },
     {
-      "name": "YouTube",
-      "count": 2
+      "name": "AppMedia",
+      "count": 1
     },
     {
       "name": "ASCII.jp",
@@ -132,6 +128,10 @@
     },
     {
       "name": "Game*Spark",
+      "count": 1
+    },
+    {
+      "name": "YouTube",
       "count": 1
     },
     {
@@ -300,22 +300,22 @@
     }
   ],
   "churn": {
-    "previousAt": "2026-11-30T14:00:17.503Z",
-    "previousCount": 65,
-    "newCount": 6
+    "previousAt": "2026-11-30T14:30:16.151Z",
+    "previousCount": 69,
+    "newCount": 0
   },
   "updateGapMin": 30,
-  "nextUpdateAt": "2026-11-30T15:00:16.151Z",
+  "nextUpdateAt": "2026-11-30T15:30:17.731Z",
   "items": [
     {
-      "id": "2a17573b9861",
-      "title": "【アウトランダーズ】ペペの評価とおすすめ最強装備・編成【モンハンアウトランダーズ】",
-      "url": "https://gamewith.jp/mhoutlanders/561564",
+      "id": "dcc60bf853dc",
+      "title": "【アウトランダーズ】スティリアの評価とおすすめ最強装備・編成【モンハンアウトランダーズ】",
+      "url": "https://gamewith.jp/mhoutlanders/588284",
       "host": "gamewith.jp",
       "source": "GameWith",
       "summary": "",
-      "publishedAt": "2026-11-30T13:56:15.000Z",
-      "image": "https://img.gamewith.jp/article/thumbnail/rectangle/561564.png?date=1790214134",
+      "publishedAt": "2026-11-30T13:06:12.000Z",
+      "image": "https://img.gamewith.jp/article/thumbnail/rectangle/588284.png?date=1795762525",
       "categories": [
         "guide"
       ],
@@ -658,12 +658,33 @@
       "isPR": false,
       "viaGoogle": false,
       "sourceKind": "news",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "521fd963ac23",
       "title": "【アウトランダーズ】フォリオの評価とおすすめ最強装備・編成【モンハンアウトランダーズ】",
-      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9rV2RNWC1JZDNINHdtNDVHaXQxQ0xZQkJ0cTk0NXpCQjJFWnY4d3RnM3lweERjSlNYaF9faUFaSl9CaWFmQ0JBVWloNEExYnBt?oc=5",
+      "url": "https://gamewith.jp/mhoutlanders/577462",
+      "host": "gamewith.jp",
+      "source": "GameWith",
+      "summary": "",
+      "publishedAt": "2026-11-30T03:29:19.000Z",
+      "image": "https://img.gamewith.jp/article/thumbnail/rectangle/577462.png?date=1790214565",
+      "categories": [
+        "guide"
+      ],
+      "series": [
+        "outlanders"
+      ],
+      "isOfficial": false,
+      "isPR": false,
+      "viaGoogle": false,
+      "sourceKind": "news",
+      "isNew": false
+    },
+    {
+      "id": "27c9fc4d4dbe",
+      "title": "【アウトランダーズ】フィーヤの評価とおすすめ最強装備・編成【モンハンアウトランダーズ】",
+      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9ud2hlVU9xWktnRjFQNkctcjdENUlWMVNoVnVZT2ZUQmRjaWJlbTJLejdEcmYwSlpHWnBZeF82TWJqMEJfdjhKa3pNekRSZ3Zv?oc=5",
       "host": "gamewith.jp",
       "source": "GameWith",
       "summary": "",
@@ -678,48 +699,6 @@
       "isOfficial": false,
       "isPR": false,
       "viaGoogle": true,
-      "sourceKind": "news",
-      "isNew": true
-    },
-    {
-      "id": "27c9fc4d4dbe",
-      "title": "【アウトランダーズ】フィーヤの評価とおすすめ最強装備・編成【モンハンアウトランダーズ】",
-      "url": "https://gamewith.jp/mhoutlanders/586524",
-      "host": "gamewith.jp",
-      "source": "GameWith",
-      "summary": "",
-      "publishedAt": "2026-11-30T03:29:19.000Z",
-      "image": "https://img.gamewith.jp/article/thumbnail/rectangle/586524.png?date=1795762138",
-      "categories": [
-        "guide"
-      ],
-      "series": [
-        "outlanders"
-      ],
-      "isOfficial": false,
-      "isPR": false,
-      "viaGoogle": false,
-      "sourceKind": "news",
-      "isNew": false
-    },
-    {
-      "id": "dcc60bf853dc",
-      "title": "【アウトランダーズ】スティリアの評価とおすすめ最強装備・編成【モンハンアウトランダーズ】",
-      "url": "https://gamewith.jp/mhoutlanders/588284",
-      "host": "gamewith.jp",
-      "source": "GameWith",
-      "summary": "",
-      "publishedAt": "2026-11-30T03:29:16.000Z",
-      "image": "https://img.gamewith.jp/article/thumbnail/rectangle/588284.png?date=1795762525",
-      "categories": [
-        "guide"
-      ],
-      "series": [
-        "outlanders"
-      ],
-      "isOfficial": false,
-      "isPR": false,
-      "viaGoogle": false,
       "sourceKind": "news",
       "isNew": false
     },
@@ -934,6 +913,27 @@
       "isNew": false
     },
     {
+      "id": "2a17573b9861",
+      "title": "【アウトランダーズ】ペペの評価とおすすめ最強装備・編成【モンハンアウトランダーズ】",
+      "url": "https://gamewith.jp/mhoutlanders/561564",
+      "host": "gamewith.jp",
+      "source": "GameWith",
+      "summary": "",
+      "publishedAt": "2026-11-30T00:25:07.000Z",
+      "image": "https://img.gamewith.jp/article/thumbnail/rectangle/561564.png?date=1790214134",
+      "categories": [
+        "guide"
+      ],
+      "series": [
+        "outlanders"
+      ],
+      "isOfficial": false,
+      "isPR": false,
+      "viaGoogle": false,
+      "sourceKind": "news",
+      "isNew": false
+    },
+    {
       "id": "9ad974a0f0ba",
       "title": "【アウトランダーズ】主人公(弓)の評価とおすすめ最強装備・編成【モンハンアウトランダーズ】",
       "url": "https://gamewith.jp/mhoutlanders/577466",
@@ -1058,48 +1058,6 @@
       "isNew": false
     },
     {
-      "id": "f64870368a23",
-      "title": "【モンハンストーリーズ2】最強オトモンまとめ｜属性別に掲載【MHST2】",
-      "url": "https://appmedia.jp/mhst2/26677399",
-      "host": "appmedia.jp",
-      "source": "AppMedia",
-      "summary": "",
-      "publishedAt": "2026-11-29T14:59:48.000Z",
-      "image": "https://appmedia.jp/wp-content/uploads/2021/07/8e879b5f3a4979f8a9f6cd734b23fa0f.jpg",
-      "categories": [
-        "guide"
-      ],
-      "series": [
-        "stories"
-      ],
-      "isOfficial": false,
-      "isPR": false,
-      "viaGoogle": false,
-      "sourceKind": "news",
-      "isNew": true
-    },
-    {
-      "id": "2e5ea39c2126",
-      "title": "【モンハンストーリーズ2】全モンスター一覧｜3すくみ傾向早見表【MHST2】",
-      "url": "https://appmedia.jp/mhst2/6693154",
-      "host": "appmedia.jp",
-      "source": "AppMedia",
-      "summary": "",
-      "publishedAt": "2026-11-29T14:08:11.000Z",
-      "image": "https://appmedia.jp/wp-content/uploads/2021/07/9e567b4a68a8262ee21f91b6900ea440.jpg",
-      "categories": [
-        "other"
-      ],
-      "series": [
-        "stories"
-      ],
-      "isOfficial": false,
-      "isPR": false,
-      "viaGoogle": false,
-      "sourceKind": "news",
-      "isNew": true
-    },
-    {
       "id": "46ab930cbc6c",
       "title": "【アセンダンス】登場モンスター一覧【モンハンワイルズ】",
       "url": "https://gamewith.jp/mhwilds/563077",
@@ -1165,12 +1123,12 @@
     {
       "id": "4cd467a24cc4",
       "title": "【アセンダンス】双剣の操作と新要素・ブーストアクション【モンハンワイルズ】",
-      "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE5YOFVPVHNNQzYzeGNGaU5ueS0tSmhuc2pVQ0xMUEVvNWxFYzJfNmRDZDQzN1RITzRDMHpseUQtT18yT1dTRGVYTXZ3?oc=5",
+      "url": "https://gamewith.jp/mhwilds/577734",
       "host": "gamewith.jp",
       "source": "GameWith",
       "summary": "",
       "publishedAt": "2026-11-29T10:51:10.000Z",
-      "image": "",
+      "image": "https://img.gamewith.jp/article/thumbnail/rectangle/577734.png?date=1789765976",
       "categories": [
         "other"
       ],
@@ -1179,7 +1137,7 @@
       ],
       "isOfficial": false,
       "isPR": false,
-      "viaGoogle": true,
+      "viaGoogle": false,
       "sourceKind": "news",
       "isNew": false
     },
@@ -1372,13 +1330,13 @@
     },
     {
       "id": "7551a2f7376b",
-      "title": "今週発売の新作ゲーム『モンスターハンターワイルズ』『ドラゴンクエストモンスターズ4 枯れ木の国のビアンカ・フローラ』『Xenoblade3（ゼノブレイド3）Nintendo Switch 2 Edition』他 2枚目の写真・画像",
-      "url": "http://www.gamespark.jp/article/img/2026/11/29/175426/1224687.html",
+      "title": "今週発売の新作ゲーム『モンスターハンターワイルズ』『ドラゴンクエストモンスターズ4 枯れ木の国のビアンカ・フローラ』『Xenoblade3（ゼノブレイド3）Nintendo Switch 2 Edition』他 1枚目の写真・画像",
+      "url": "http://www.gamespark.jp/article/img/2026/11/29/175426/1224686.html",
       "host": "gamespark.jp",
       "source": "Game*Spark",
       "summary": "",
       "publishedAt": "2026-11-29T00:00:03.000Z",
-      "image": "https://www.gamespark.jp/imgs/ogp_f/1224687.jpg",
+      "image": "https://www.gamespark.jp/imgs/ogp_f/1224686.jpg",
       "categories": [
         "new"
       ],
@@ -1390,27 +1348,6 @@
       "viaGoogle": false,
       "sourceKind": "news",
       "isNew": false
-    },
-    {
-      "id": "fbd709240fd8",
-      "title": "【モンハンストーリーズ2】レベル上げにおすすめの方法・手順まとめ【MHST2】",
-      "url": "https://appmedia.jp/mhst2/6648013",
-      "host": "appmedia.jp",
-      "source": "AppMedia",
-      "summary": "",
-      "publishedAt": "2026-11-28T21:33:50.000Z",
-      "image": "https://appmedia.jp/wp-content/uploads/2021/07/cfd34185d634df738c4a56e4eec83502.jpg",
-      "categories": [
-        "guide"
-      ],
-      "series": [
-        "stories"
-      ],
-      "isOfficial": false,
-      "isPR": false,
-      "viaGoogle": false,
-      "sourceKind": "news",
-      "isNew": true
     },
     {
       "id": "f4f222ac2e2d",
@@ -1432,27 +1369,6 @@
       "viaGoogle": false,
       "sourceKind": "news",
       "isNew": false
-    },
-    {
-      "id": "b97fab646a0d",
-      "title": "苦手な太刀を克服するため、最初からやり直してみた【モンハンワイルズ #1】【ゆっくり実況】",
-      "url": "https://youtu.be/XAsahUcxcZM?si",
-      "host": "youtu.be",
-      "source": "YouTube",
-      "summary": "",
-      "publishedAt": "2026-11-28T12:09:21.000Z",
-      "image": "",
-      "categories": [
-        "community"
-      ],
-      "series": [
-        "wilds"
-      ],
-      "isOfficial": false,
-      "isPR": false,
-      "viaGoogle": false,
-      "sourceKind": "news",
-      "isNew": true
     },
     {
       "id": "50a8d108ed75",
