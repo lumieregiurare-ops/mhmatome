@@ -1,12 +1,12 @@
 {
-  "updatedAt": "2026-12-01T18:00:19.621Z",
+  "updatedAt": "2026-12-01T18:30:19.523Z",
   "site": {
     "title": "モンハン速報",
     "tagline": "モンスターハンター関連のニュースを、あちこちから集めてまとめています。",
     "url": "https://mhmatome.gamelab.website/",
     "contactUrl": "https://docs.google.com/forms/d/e/1FAIpQLSesWyhmZ6sRS_ve-c3X2KqF_wC5PK2TgwgQbTKmnQltSlg5Jw/viewform"
   },
-  "total": 68,
+  "total": 67,
   "todayCount": 0,
   "categories": [
     {
@@ -42,7 +42,7 @@
     {
       "id": "guide",
       "label": "攻略・データ",
-      "count": 26
+      "count": 27
     },
     {
       "id": "sale",
@@ -57,12 +57,12 @@
     {
       "id": "sales",
       "label": "売上・記録",
-      "count": 1
+      "count": 2
     },
     {
       "id": "other",
       "label": "その他",
-      "count": 27
+      "count": 25
     }
   ],
   "series": [
@@ -74,7 +74,7 @@
     {
       "id": "rise",
       "label": "ライズ / サンブレイク",
-      "count": 3
+      "count": 1
     },
     {
       "id": "world",
@@ -100,7 +100,7 @@
   "sources": [
     {
       "name": "GameWith",
-      "count": 46
+      "count": 44
     },
     {
       "name": "ファミ通",
@@ -115,7 +115,11 @@
       "count": 1
     },
     {
-      "name": "PR TIMES",
+      "name": "Infoseek",
+      "count": 1
+    },
+    {
+      "name": "YouTube",
       "count": 1
     },
     {
@@ -185,15 +189,15 @@
       "leadSource": "GAME Watch",
       "publishedAt": "2026-12-01T07:48:41.000Z",
       "sourceCount": 6,
-      "articleCount": 12,
+      "articleCount": 11,
       "categories": [
         "event",
         "new"
       ],
       "keywords": [
         "モンハンワイルズ",
-        "モンスター",
-        "ps5"
+        "ps5",
+        "portal"
       ],
       "articles": [
         {
@@ -396,12 +400,12 @@
     }
   ],
   "churn": {
-    "previousAt": "2026-12-01T17:30:22.655Z",
-    "previousCount": 65,
-    "newCount": 4
+    "previousAt": "2026-12-01T18:00:19.621Z",
+    "previousCount": 68,
+    "newCount": 2
   },
   "updateGapMin": 30,
-  "nextUpdateAt": "2026-12-01T18:30:19.621Z",
+  "nextUpdateAt": "2026-12-01T19:00:19.523Z",
   "items": [
     {
       "id": "32957bedf320",
@@ -443,7 +447,7 @@
       "isPR": false,
       "viaGoogle": false,
       "sourceKind": "news",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "f640ee22b40f",
@@ -717,6 +721,27 @@
       "isNew": false
     },
     {
+      "id": "dbbba9de3bfa",
+      "title": "みんな狩友になろう！ 12月3日(木)よる8時スタート！ カプコンTV!!Nintendo Switch 2 版 『モンスターハンターワイルズ』発売直前特集！",
+      "url": "https://news.infoseek.co.jp/article/prtimes_000006170_000013450/",
+      "host": "news.infoseek.co.jp",
+      "source": "Infoseek",
+      "summary": "",
+      "publishedAt": "2026-12-01T11:15:23.000Z",
+      "image": "https://media.image.infoseek.co.jp/isnews/pc/img/noimage_203x120_busi-econ-1.0.png",
+      "categories": [
+        "other"
+      ],
+      "series": [
+        "wilds"
+      ],
+      "isOfficial": false,
+      "isPR": false,
+      "viaGoogle": false,
+      "sourceKind": "news",
+      "isNew": false
+    },
+    {
       "id": "27c9fc4d4dbe",
       "title": "【アウトランダーズ】フィーヤの評価とおすすめ最強装備・編成【モンハンアウトランダーズ】",
       "url": "https://gamewith.jp/mhoutlanders/586524",
@@ -904,25 +929,23 @@
       "isNew": false
     },
     {
-      "id": "dbbba9de3bfa",
-      "title": "みんな狩友になろう！ 12月3日(木)よる8時スタート！ カプコンTV!!Nintendo Switch 2 版 『モンスターハンターワイルズ』発売直前特集！",
-      "url": "https://prtimes.jp/main/html/rd/p/000006170.000013450.html",
-      "host": "prtimes.jp",
-      "source": "PR TIMES",
+      "id": "8ef62126f814",
+      "title": "ゲスの狩り騒ぎ！！モンハンダブルクロス Part32 上位巨獣編",
+      "url": "https://youtu.be/Y_tSp3voJoc?si",
+      "host": "youtu.be",
+      "source": "YouTube",
       "summary": "",
-      "publishedAt": "2026-12-01T08:06:17.000Z",
-      "image": "https://prcdn.freetls.fastly.net/release_image/13450/6170/13450-6170-7078079006a62993ce939c39942afcaf-1920x1080.jpg?format=jpeg&auto=webp&fit=bounds&width=2400&height=1260",
+      "publishedAt": "2026-12-01T08:00:36.000Z",
+      "image": "",
       "categories": [
         "other"
       ],
-      "series": [
-        "wilds"
-      ],
+      "series": [],
       "isOfficial": false,
-      "isPR": true,
+      "isPR": false,
       "viaGoogle": false,
       "sourceKind": "news",
-      "isNew": false
+      "isNew": true
     },
     {
       "id": "e8014c6f7495",
@@ -1044,7 +1067,7 @@
       "isPR": false,
       "viaGoogle": false,
       "sourceKind": "news",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "8dcd7cb0e74b",
@@ -1516,7 +1539,7 @@
       "isPR": false,
       "viaGoogle": false,
       "sourceKind": "news",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "411bb4076b94",
@@ -1574,27 +1597,6 @@
       ],
       "series": [
         "wilds"
-      ],
-      "isOfficial": false,
-      "isPR": false,
-      "viaGoogle": false,
-      "sourceKind": "news",
-      "isNew": false
-    },
-    {
-      "id": "ef391a3ae33a",
-      "title": "【サンブレイク】傀異化（怪異化）素材一覧と集め方【モンハンライズ】",
-      "url": "https://gamewith.jp/mhrize/article/show/350235",
-      "host": "gamewith.jp",
-      "source": "GameWith",
-      "summary": "",
-      "publishedAt": "2026-11-29T12:20:19.000Z",
-      "image": "https://img.gamewith.jp/article/thumbnail/rectangle/350235.png?date=1656860849",
-      "categories": [
-        "other"
-      ],
-      "series": [
-        "rise"
       ],
       "isOfficial": false,
       "isPR": false,
@@ -1680,7 +1682,7 @@
       "isPR": false,
       "viaGoogle": false,
       "sourceKind": "news",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "488c58093be3",
@@ -1704,16 +1706,17 @@
       "isNew": false
     },
     {
-      "id": "2162df1a93bc",
-      "title": "【サンブレイク】モンスター一覧と弱点早見表",
-      "url": "https://gamewith.jp/mhrize/article/show/312232",
+      "id": "405e4984797d",
+      "title": "【サンブレイク】最強武器種ランキング｜全武器評価",
+      "url": "https://gamewith.jp/mhrize/article/show/250447",
       "host": "gamewith.jp",
       "source": "GameWith",
       "summary": "",
-      "publishedAt": "2026-11-29T08:46:21.000Z",
-      "image": "https://img.gamewith.jp/article/thumbnail/rectangle/312232.png?date=1648782844",
+      "publishedAt": "2026-11-29T08:29:12.000Z",
+      "image": "https://img.gamewith.jp/article/thumbnail/rectangle/250447.png?date=1655179066",
       "categories": [
-        "other"
+        "guide",
+        "sales"
       ],
       "series": [
         "rise"
@@ -1722,7 +1725,7 @@
       "isPR": false,
       "viaGoogle": false,
       "sourceKind": "news",
-      "isNew": false
+      "isNew": true
     },
     {
       "id": "d605748fb698",
@@ -1759,27 +1762,6 @@
       ],
       "series": [
         "wilds"
-      ],
-      "isOfficial": false,
-      "isPR": false,
-      "viaGoogle": false,
-      "sourceKind": "news",
-      "isNew": false
-    },
-    {
-      "id": "bedfdcfcec77",
-      "title": "【モンハンライズ】モンスター一覧｜弱点早見表",
-      "url": "https://gamewith.jp/mhrize/article/show/250249",
-      "host": "gamewith.jp",
-      "source": "GameWith",
-      "summary": "",
-      "publishedAt": "2026-11-29T00:43:08.000Z",
-      "image": "https://img.gamewith.jp/article/thumbnail/rectangle/250249.png?date=1610017057",
-      "categories": [
-        "other"
-      ],
-      "series": [
-        "rise"
       ],
       "isOfficial": false,
       "isPR": false,
