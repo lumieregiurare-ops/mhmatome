@@ -1,13 +1,13 @@
 {
-  "updatedAt": "2026-12-01T22:30:18.097Z",
+  "updatedAt": "2026-12-01T23:00:17.841Z",
   "site": {
     "title": "モンハン速報",
     "tagline": "モンスターハンター関連のニュースを、あちこちから集めてまとめています。",
     "url": "https://mhmatome.gamelab.website/",
     "contactUrl": "https://docs.google.com/forms/d/e/1FAIpQLSesWyhmZ6sRS_ve-c3X2KqF_wC5PK2TgwgQbTKmnQltSlg5Jw/viewform"
   },
-  "total": 72,
-  "todayCount": 3,
+  "total": 75,
+  "todayCount": 4,
   "categories": [
     {
       "id": "new",
@@ -42,7 +42,7 @@
     {
       "id": "guide",
       "label": "攻略・データ",
-      "count": 31
+      "count": 32
     },
     {
       "id": "sale",
@@ -62,7 +62,7 @@
     {
       "id": "other",
       "label": "その他",
-      "count": 26
+      "count": 28
     }
   ],
   "series": [
@@ -74,7 +74,7 @@
     {
       "id": "rise",
       "label": "ライズ / サンブレイク",
-      "count": 5
+      "count": 7
     },
     {
       "id": "world",
@@ -89,18 +89,18 @@
     {
       "id": "stories",
       "label": "ストーリーズ",
-      "count": 2
+      "count": 3
     },
     {
       "id": "outlanders",
       "label": "アウトランダーズ",
-      "count": 29
+      "count": 28
     }
   ],
   "sources": [
     {
       "name": "GameWith",
-      "count": 48
+      "count": 49
     },
     {
       "name": "ファミ通",
@@ -108,7 +108,7 @@
     },
     {
       "name": "AppMedia",
-      "count": 3
+      "count": 4
     },
     {
       "name": "Gamer",
@@ -167,6 +167,10 @@
       "count": 1
     },
     {
+      "name": "Dellows News",
+      "count": 1
+    },
+    {
       "name": "Game*Spark",
       "count": 1
     }
@@ -180,8 +184,8 @@
       "image": "https://game.watch.impress.co.jp/img/gmw/list/2160/716/1.jpg",
       "leadSource": "GAME Watch",
       "publishedAt": "2026-12-01T07:48:41.000Z",
-      "sourceCount": 6,
-      "articleCount": 12,
+      "sourceCount": 7,
+      "articleCount": 13,
       "categories": [
         "event",
         "new"
@@ -407,12 +411,12 @@
     }
   ],
   "churn": {
-    "previousAt": "2026-12-01T22:00:18.298Z",
-    "previousCount": 70,
-    "newCount": 5
+    "previousAt": "2026-12-01T22:30:18.097Z",
+    "previousCount": 72,
+    "newCount": 4
   },
   "updateGapMin": 30,
-  "nextUpdateAt": "2026-12-01T23:00:18.097Z",
+  "nextUpdateAt": "2026-12-01T23:30:17.841Z",
   "items": [
     {
       "id": "2a17573b9861",
@@ -423,6 +427,27 @@
       "summary": "",
       "publishedAt": "2026-12-01T21:49:10.000Z",
       "image": "https://img.gamewith.jp/article/thumbnail/rectangle/561564.png?date=1790214134",
+      "categories": [
+        "guide"
+      ],
+      "series": [
+        "outlanders"
+      ],
+      "isOfficial": false,
+      "isPR": false,
+      "viaGoogle": false,
+      "sourceKind": "news",
+      "isNew": false
+    },
+    {
+      "id": "27c9fc4d4dbe",
+      "title": "【アウトランダーズ】フィーヤの評価とおすすめ最強装備・編成【モンハンアウトランダーズ】",
+      "url": "https://gamewith.jp/mhoutlanders/586524",
+      "host": "gamewith.jp",
+      "source": "GameWith",
+      "summary": "",
+      "publishedAt": "2026-12-01T20:41:06.000Z",
+      "image": "https://img.gamewith.jp/article/thumbnail/rectangle/586524.png?date=1795762138",
       "categories": [
         "guide"
       ],
@@ -517,7 +542,7 @@
       "isPR": false,
       "viaGoogle": false,
       "sourceKind": "news",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "f640ee22b40f",
@@ -723,7 +748,7 @@
       "isPR": false,
       "viaGoogle": false,
       "sourceKind": "news",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "3f0f828f5436",
@@ -755,27 +780,6 @@
       "summary": "",
       "publishedAt": "2026-12-01T11:18:25.000Z",
       "image": "https://img.gamewith.jp/article/thumbnail/rectangle/575851.png?date=1789454673",
-      "categories": [
-        "guide"
-      ],
-      "series": [
-        "outlanders"
-      ],
-      "isOfficial": false,
-      "isPR": false,
-      "viaGoogle": false,
-      "sourceKind": "news",
-      "isNew": false
-    },
-    {
-      "id": "27c9fc4d4dbe",
-      "title": "【アウトランダーズ】フィーヤの評価とおすすめ最強装備・編成【モンハンアウトランダーズ】",
-      "url": "https://gamewith.jp/mhoutlanders/586524",
-      "host": "gamewith.jp",
-      "source": "GameWith",
-      "summary": "",
-      "publishedAt": "2026-12-01T11:07:11.000Z",
-      "image": "https://img.gamewith.jp/article/thumbnail/rectangle/586524.png?date=1795762138",
       "categories": [
         "guide"
       ],
@@ -908,7 +912,7 @@
       "isPR": false,
       "viaGoogle": false,
       "sourceKind": "news",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "820def1a7209",
@@ -919,27 +923,6 @@
       "summary": "",
       "publishedAt": "2026-12-01T09:42:13.000Z",
       "image": "https://img.gamewith.jp/article/thumbnail/rectangle/531932.png?date=1789010047",
-      "categories": [
-        "guide"
-      ],
-      "series": [
-        "outlanders"
-      ],
-      "isOfficial": false,
-      "isPR": false,
-      "viaGoogle": false,
-      "sourceKind": "news",
-      "isNew": false
-    },
-    {
-      "id": "9ad974a0f0ba",
-      "title": "【アウトランダーズ】主人公(弓)の評価とおすすめ最強装備・編成【モンハンアウトランダーズ】",
-      "url": "https://gamewith.jp/mhoutlanders/577466",
-      "host": "gamewith.jp",
-      "source": "GameWith",
-      "summary": "",
-      "publishedAt": "2026-12-01T09:29:07.000Z",
-      "image": "https://img.gamewith.jp/article/thumbnail/rectangle/577466.png?date=1790214739",
       "categories": [
         "guide"
       ],
@@ -1114,7 +1097,7 @@
       "isPR": false,
       "viaGoogle": false,
       "sourceKind": "news",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "8dcd7cb0e74b",
@@ -1135,7 +1118,7 @@
       "isPR": false,
       "viaGoogle": false,
       "sourceKind": "news",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "effd54217c7e",
@@ -1673,6 +1656,48 @@
       "isNew": false
     },
     {
+      "id": "2e5ea39c2126",
+      "title": "【モンハンストーリーズ2】全モンスター一覧｜3すくみ傾向早見表【MHST2】",
+      "url": "https://appmedia.jp/mhst2/6693154",
+      "host": "appmedia.jp",
+      "source": "AppMedia",
+      "summary": "",
+      "publishedAt": "2026-11-29T14:08:11.000Z",
+      "image": "https://appmedia.jp/wp-content/uploads/2021/07/9e567b4a68a8262ee21f91b6900ea440.jpg",
+      "categories": [
+        "other"
+      ],
+      "series": [
+        "stories"
+      ],
+      "isOfficial": false,
+      "isPR": false,
+      "viaGoogle": false,
+      "sourceKind": "news",
+      "isNew": true
+    },
+    {
+      "id": "aedfa70656d4",
+      "title": "【サンブレイク】弓の最強装備・おすすめ装備 | アプデ対応",
+      "url": "https://gamewith.jp/mhrize/article/show/349742",
+      "host": "gamewith.jp",
+      "source": "GameWith",
+      "summary": "",
+      "publishedAt": "2026-11-29T13:17:03.000Z",
+      "image": "https://img.gamewith.jp/article/thumbnail/rectangle/349742.png?date=1656726283",
+      "categories": [
+        "guide"
+      ],
+      "series": [
+        "rise"
+      ],
+      "isOfficial": false,
+      "isPR": false,
+      "viaGoogle": false,
+      "sourceKind": "news",
+      "isNew": true
+    },
+    {
       "id": "ef391a3ae33a",
       "title": "【サンブレイク】傀異化（怪異化）素材一覧と集め方【モンハンライズ】",
       "url": "https://gamewith.jp/mhrize/article/show/350235",
@@ -1692,6 +1717,25 @@
       "viaGoogle": false,
       "sourceKind": "news",
       "isNew": false
+    },
+    {
+      "id": "37729cfb22a2",
+      "title": "モンハン部のラジオ -ゆるふわ集会所- に桜ころみん出演 10月29日より配信",
+      "url": "https://news.dellows.jp/931906/",
+      "host": "news.dellows.jp",
+      "source": "Dellows News",
+      "summary": "",
+      "publishedAt": "2026-11-29T11:11:18.000Z",
+      "image": "https://news.dellows.jp/wp-content/uploads/2026/10/931906_1.jpg",
+      "categories": [
+        "other"
+      ],
+      "series": [],
+      "isOfficial": false,
+      "isPR": false,
+      "viaGoogle": false,
+      "sourceKind": "news",
+      "isNew": true
     },
     {
       "id": "4cd467a24cc4",
@@ -1861,6 +1905,27 @@
       "viaGoogle": false,
       "sourceKind": "news",
       "isNew": false
+    },
+    {
+      "id": "c60cda9bca05",
+      "title": "【サンブレイク】双剣の最強装備・おすすめ装備 | アプデ対応",
+      "url": "https://gamewith.jp/mhrize/article/show/349741",
+      "host": "gamewith.jp",
+      "source": "GameWith",
+      "summary": "",
+      "publishedAt": "2026-11-29T01:11:07.000Z",
+      "image": "https://img.gamewith.jp/article/thumbnail/rectangle/349741.png?date=1656726276",
+      "categories": [
+        "guide"
+      ],
+      "series": [
+        "rise"
+      ],
+      "isOfficial": false,
+      "isPR": false,
+      "viaGoogle": false,
+      "sourceKind": "news",
+      "isNew": true
     },
     {
       "id": "bedfdcfcec77",
