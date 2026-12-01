@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-01T01:30:15.846Z",
+  "updatedAt": "2026-12-01T02:00:16.215Z",
   "site": {
     "title": "モンハン速報",
     "tagline": "モンスターハンター関連のニュースを、あちこちから集めてまとめています。",
@@ -7,12 +7,12 @@
     "contactUrl": "https://docs.google.com/forms/d/e/1FAIpQLSesWyhmZ6sRS_ve-c3X2KqF_wC5PK2TgwgQbTKmnQltSlg5Jw/viewform"
   },
   "total": 64,
-  "todayCount": 11,
+  "todayCount": 17,
   "categories": [
     {
       "id": "new",
       "label": "新作・発表",
-      "count": 3
+      "count": 4
     },
     {
       "id": "update",
@@ -22,7 +22,7 @@
     {
       "id": "event",
       "label": "イベント・クエスト",
-      "count": 0
+      "count": 2
     },
     {
       "id": "collab",
@@ -52,7 +52,7 @@
     {
       "id": "community",
       "label": "大会・コミュニティ",
-      "count": 1
+      "count": 0
     },
     {
       "id": "sales",
@@ -62,14 +62,14 @@
     {
       "id": "other",
       "label": "その他",
-      "count": 29
+      "count": 28
     }
   ],
   "series": [
     {
       "id": "wilds",
       "label": "ワイルズ",
-      "count": 21
+      "count": 22
     },
     {
       "id": "rise",
@@ -111,8 +111,12 @@
       "count": 2
     },
     {
-      "name": "YouTube",
-      "count": 2
+      "name": "GAME Watch",
+      "count": 1
+    },
+    {
+      "name": "AUTOMATON",
+      "count": 1
     },
     {
       "name": "ゲームドライブ",
@@ -143,6 +147,10 @@
       "count": 1
     },
     {
+      "name": "YouTube",
+      "count": 1
+    },
+    {
       "name": "Dtimes",
       "count": 1
     },
@@ -151,7 +159,7 @@
       "count": 1
     },
     {
-      "name": "ライフハッカー",
+      "name": "ライフハッカー・ジャパン",
       "count": 1
     },
     {
@@ -173,13 +181,66 @@
     {
       "name": "Gamer",
       "count": 1
-    },
-    {
-      "name": "AUTOMATON",
-      "count": 1
     }
   ],
   "topics": [
+    {
+      "id": "f0d92df3a0c0",
+      "title": "PS5/PS Portalを買うと『モンスターハンターワイルズ』が“998円”になるキャンペーン開催へ、12月3日から。『アセンダンス』前に買うなら今",
+      "summary": "ソニー・インタラクティブエンタテインメントは12月1日、PlayStation 5本体またはPlayStation Portalの購入キャンペーンを発表した。",
+      "url": "https://automaton-media.com/articles/newsjp/20261201-481825/",
+      "image": "https://automaton-media.com/wp-content/uploads/2026/12/20261201-481825-header.jpg",
+      "leadSource": "AUTOMATON",
+      "publishedAt": "2026-12-01T01:55:39.000Z",
+      "sourceCount": 3,
+      "articleCount": 6,
+      "categories": [
+        "event",
+        "new"
+      ],
+      "keywords": [
+        "モンハンワイルズ",
+        "モンスター",
+        "モンスターハンターワイルズ"
+      ],
+      "articles": [
+        {
+          "title": "「モンハンワイルズ」80%オフクーポンをゲット！ PS5/PS Portal購入キャンペーンが期間限定で開催",
+          "url": "https://game.watch.impress.co.jp/docs/news/2160716.html",
+          "source": "GAME Watch",
+          "publishedAt": "2026-12-01T01:55:39.000Z",
+          "isPR": false
+        },
+        {
+          "title": "【アセンダンス】登場モンスター一覧【モンハンワイルズ】",
+          "url": "https://gamewith.jp/mhwilds/563077",
+          "source": "GameWith",
+          "publishedAt": "2026-11-30T18:32:26.000Z",
+          "isPR": false
+        },
+        {
+          "title": "【モンハンワイルズ】序盤体験版のはどこまで遊べる？引き継ぎ方法【モンスターハンターワイルズ】",
+          "url": "https://gamewith.jp/mhwilds/571203",
+          "source": "GameWith",
+          "publishedAt": "2026-11-30T13:39:10.000Z",
+          "isPR": false
+        },
+        {
+          "title": "【モンハンワイルズ】Switch2版の発売日はいつ？【モンスターハンターワイルズ】",
+          "url": "https://gamewith.jp/mhwilds/563066",
+          "source": "GameWith",
+          "publishedAt": "2026-11-29T19:51:46.000Z",
+          "isPR": false
+        },
+        {
+          "title": "【アセンダンス】ブーストブレイサーのアクション一覧【モンハンワイルズ】",
+          "url": "https://gamewith.jp/mhwilds/574841",
+          "source": "GameWith",
+          "publishedAt": "2026-11-29T08:06:10.000Z",
+          "isPR": false
+        }
+      ]
+    },
     {
       "id": "9ac4ffde6662",
       "title": "『モンスターハンターNow』特別展示が渋谷で開催！ キンコーズ・渋谷サクラステージ店で11月28日から12月6日まで",
@@ -328,13 +389,77 @@
     }
   ],
   "churn": {
-    "previousAt": "2026-12-01T01:00:15.661Z",
-    "previousCount": 71,
-    "newCount": 1
+    "previousAt": "2026-12-01T01:30:15.846Z",
+    "previousCount": 64,
+    "newCount": 2
   },
   "updateGapMin": 30,
-  "nextUpdateAt": "2026-12-01T02:00:15.846Z",
+  "nextUpdateAt": "2026-12-01T02:30:16.215Z",
   "items": [
+    {
+      "id": "8c4263f40e1a",
+      "title": "「モンハンワイルズ」80%オフクーポンをゲット！ PS5/PS Portal購入キャンペーンが期間限定で開催",
+      "url": "https://game.watch.impress.co.jp/docs/news/2160716.html",
+      "host": "game.watch.impress.co.jp",
+      "source": "GAME Watch",
+      "summary": "",
+      "publishedAt": "2026-12-01T01:55:39.000Z",
+      "image": "https://game.watch.impress.co.jp/img/gmw/list/2160/716/1.jpg",
+      "categories": [
+        "event"
+      ],
+      "series": [
+        "wilds"
+      ],
+      "isOfficial": false,
+      "isPR": false,
+      "viaGoogle": false,
+      "sourceKind": "news",
+      "isNew": true
+    },
+    {
+      "id": "f0d92df3a0c0",
+      "title": "PS5/PS Portalを買うと『モンスターハンターワイルズ』が“998円”になるキャンペーン開催へ、12月3日から。『アセンダンス』前に買うなら今",
+      "url": "https://automaton-media.com/articles/newsjp/20261201-481825/",
+      "host": "automaton-media.com",
+      "source": "AUTOMATON",
+      "summary": "ソニー・インタラクティブエンタテインメントは12月1日、PlayStation 5本体またはPlayStation Portalの購入キャンペーンを発表した。",
+      "publishedAt": "2026-12-01T01:48:53.000Z",
+      "image": "https://automaton-media.com/wp-content/uploads/2026/12/20261201-481825-header.jpg",
+      "categories": [
+        "new",
+        "event"
+      ],
+      "series": [
+        "wilds"
+      ],
+      "isOfficial": false,
+      "isPR": false,
+      "viaGoogle": false,
+      "sourceKind": "news",
+      "isNew": true
+    },
+    {
+      "id": "ebe0f30bc1c3",
+      "title": "【アウトランダーズ】ルカの評価とおすすめ最強装備・編成【モンハンアウトランダーズ】",
+      "url": "https://gamewith.jp/mhoutlanders/577461",
+      "host": "gamewith.jp",
+      "source": "GameWith",
+      "summary": "",
+      "publishedAt": "2026-12-01T00:53:20.000Z",
+      "image": "https://img.gamewith.jp/article/thumbnail/rectangle/577461.png?date=1790214525",
+      "categories": [
+        "guide"
+      ],
+      "series": [
+        "outlanders"
+      ],
+      "isOfficial": false,
+      "isPR": false,
+      "viaGoogle": false,
+      "sourceKind": "news",
+      "isNew": false
+    },
     {
       "id": "3c93af39972d",
       "title": "【アウトランダーズ】ミドリの評価とおすすめ最強装備・編成【モンハンアウトランダーズ】",
@@ -344,6 +469,48 @@
       "summary": "",
       "publishedAt": "2026-12-01T00:49:23.000Z",
       "image": "https://img.gamewith.jp/article/thumbnail/rectangle/577465.png?date=1790214699",
+      "categories": [
+        "guide"
+      ],
+      "series": [
+        "outlanders"
+      ],
+      "isOfficial": false,
+      "isPR": false,
+      "viaGoogle": false,
+      "sourceKind": "news",
+      "isNew": false
+    },
+    {
+      "id": "21de9b7fb3e2",
+      "title": "【アウトランダーズ】リュウノスケの評価とおすすめ最強装備・編成【モンハンアウトランダーズ】",
+      "url": "https://gamewith.jp/mhoutlanders/577455",
+      "host": "gamewith.jp",
+      "source": "GameWith",
+      "summary": "",
+      "publishedAt": "2026-12-01T00:48:29.000Z",
+      "image": "https://img.gamewith.jp/article/thumbnail/rectangle/577455.png?date=1790214244",
+      "categories": [
+        "guide"
+      ],
+      "series": [
+        "outlanders"
+      ],
+      "isOfficial": false,
+      "isPR": false,
+      "viaGoogle": false,
+      "sourceKind": "news",
+      "isNew": false
+    },
+    {
+      "id": "27c9fc4d4dbe",
+      "title": "【アウトランダーズ】フィーヤの評価とおすすめ最強装備・編成【モンハンアウトランダーズ】",
+      "url": "https://gamewith.jp/mhoutlanders/586524",
+      "host": "gamewith.jp",
+      "source": "GameWith",
+      "summary": "",
+      "publishedAt": "2026-12-01T00:39:10.000Z",
+      "image": "https://img.gamewith.jp/article/thumbnail/rectangle/586524.png?date=1795762138",
       "categories": [
         "guide"
       ],
@@ -375,7 +542,28 @@
       "isPR": false,
       "viaGoogle": false,
       "sourceKind": "news",
-      "isNew": true
+      "isNew": false
+    },
+    {
+      "id": "c2e889543125",
+      "title": "【アウトランダーズ】絵装の厳選方法とおすすめ効果【モンハンアウトランダーズ】",
+      "url": "https://gamewith.jp/mhoutlanders/575851",
+      "host": "gamewith.jp",
+      "source": "GameWith",
+      "summary": "",
+      "publishedAt": "2026-11-30T23:39:17.000Z",
+      "image": "https://img.gamewith.jp/article/thumbnail/rectangle/575851.png?date=1789454673",
+      "categories": [
+        "guide"
+      ],
+      "series": [
+        "outlanders"
+      ],
+      "isOfficial": false,
+      "isPR": false,
+      "viaGoogle": false,
+      "sourceKind": "news",
+      "isNew": false
     },
     {
       "id": "655291648ed6",
@@ -580,27 +768,6 @@
       "isNew": false
     },
     {
-      "id": "21de9b7fb3e2",
-      "title": "【アウトランダーズ】リュウノスケの評価とおすすめ最強装備・編成【モンハンアウトランダーズ】",
-      "url": "https://gamewith.jp/mhoutlanders/577455",
-      "host": "gamewith.jp",
-      "source": "GameWith",
-      "summary": "",
-      "publishedAt": "2026-11-30T12:23:13.000Z",
-      "image": "https://img.gamewith.jp/article/thumbnail/rectangle/577455.png?date=1790214244",
-      "categories": [
-        "guide"
-      ],
-      "series": [
-        "outlanders"
-      ],
-      "isOfficial": false,
-      "isPR": false,
-      "viaGoogle": false,
-      "sourceKind": "news",
-      "isNew": false
-    },
-    {
       "id": "cab87a95fafa",
       "title": "【アークナイツ】モンハンコラボガチャは引くべき？",
       "url": "https://appmedia.jp/ark_nights/80565130",
@@ -654,27 +821,6 @@
       ],
       "series": [
         "wilds"
-      ],
-      "isOfficial": false,
-      "isPR": false,
-      "viaGoogle": false,
-      "sourceKind": "news",
-      "isNew": false
-    },
-    {
-      "id": "ebe0f30bc1c3",
-      "title": "【アウトランダーズ】ルカの評価とおすすめ最強装備・編成【モンハンアウトランダーズ】",
-      "url": "https://gamewith.jp/mhoutlanders/577461",
-      "host": "gamewith.jp",
-      "source": "GameWith",
-      "summary": "",
-      "publishedAt": "2026-11-30T10:07:13.000Z",
-      "image": "https://img.gamewith.jp/article/thumbnail/rectangle/577461.png?date=1790214525",
-      "categories": [
-        "guide"
-      ],
-      "series": [
-        "outlanders"
       ],
       "isOfficial": false,
       "isPR": false,
@@ -912,27 +1058,6 @@
       "isNew": false
     },
     {
-      "id": "27c9fc4d4dbe",
-      "title": "【アウトランダーズ】フィーヤの評価とおすすめ最強装備・編成【モンハンアウトランダーズ】",
-      "url": "https://gamewith.jp/mhoutlanders/586524",
-      "host": "gamewith.jp",
-      "source": "GameWith",
-      "summary": "",
-      "publishedAt": "2026-11-30T03:29:19.000Z",
-      "image": "https://img.gamewith.jp/article/thumbnail/rectangle/586524.png?date=1795762138",
-      "categories": [
-        "guide"
-      ],
-      "series": [
-        "outlanders"
-      ],
-      "isOfficial": false,
-      "isPR": false,
-      "viaGoogle": false,
-      "sourceKind": "news",
-      "isNew": false
-    },
-    {
       "id": "24484d2a1bbd",
       "title": "【アウトランダーズ】ロードの評価とおすすめ最強装備・編成【モンハンアウトランダーズ】",
       "url": "https://gamewith.jp/mhoutlanders/583506",
@@ -1080,27 +1205,6 @@
       "isNew": false
     },
     {
-      "id": "c2e889543125",
-      "title": "【アウトランダーズ】絵装の厳選方法とおすすめ効果【モンハンアウトランダーズ】",
-      "url": "https://gamewith.jp/mhoutlanders/575851",
-      "host": "gamewith.jp",
-      "source": "GameWith",
-      "summary": "",
-      "publishedAt": "2026-11-30T00:33:21.000Z",
-      "image": "https://img.gamewith.jp/article/thumbnail/rectangle/575851.png?date=1789454673",
-      "categories": [
-        "guide"
-      ],
-      "series": [
-        "outlanders"
-      ],
-      "isOfficial": false,
-      "isPR": false,
-      "viaGoogle": false,
-      "sourceKind": "news",
-      "isNew": false
-    },
-    {
       "id": "411bb4076b94",
       "title": "【アセンダンス】アラケータの最新情報【モンハンワイルズ】",
       "url": "https://gamewith.jp/mhwilds/575038",
@@ -1227,12 +1331,12 @@
     {
       "id": "4cd467a24cc4",
       "title": "【アセンダンス】双剣の操作と新要素・ブーストアクション【モンハンワイルズ】",
-      "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE5YOFVPVHNNQzYzeGNGaU5ueS0tSmhuc2pVQ0xMUEVvNWxFYzJfNmRDZDQzN1RITzRDMHpseUQtT18yT1dTRGVYTXZ3?oc=5",
+      "url": "https://gamewith.jp/mhwilds/577734",
       "host": "gamewith.jp",
       "source": "GameWith",
       "summary": "",
       "publishedAt": "2026-11-29T10:51:10.000Z",
-      "image": "",
+      "image": "https://img.gamewith.jp/article/thumbnail/rectangle/577734.png?date=1789765976",
       "categories": [
         "other"
       ],
@@ -1241,7 +1345,7 @@
       ],
       "isOfficial": false,
       "isPR": false,
-      "viaGoogle": true,
+      "viaGoogle": false,
       "sourceKind": "news",
       "isNew": false
     },
@@ -1393,27 +1497,6 @@
       "isNew": false
     },
     {
-      "id": "b97fab646a0d",
-      "title": "苦手な太刀を克服するため、最初からやり直してみた【モンハンワイルズ #1】【ゆっくり実況】",
-      "url": "https://youtu.be/XAsahUcxcZM?si",
-      "host": "youtu.be",
-      "source": "YouTube",
-      "summary": "",
-      "publishedAt": "2026-11-28T12:09:21.000Z",
-      "image": "",
-      "categories": [
-        "community"
-      ],
-      "series": [
-        "wilds"
-      ],
-      "isOfficial": false,
-      "isPR": false,
-      "viaGoogle": false,
-      "sourceKind": "news",
-      "isNew": false
-    },
-    {
       "id": "50a8d108ed75",
       "title": "モンスターハンターアウトランダーズ＃3",
       "url": "https://youtu.be/tUYMtdkR8bQ",
@@ -1498,7 +1581,7 @@
       "title": "Switch 2版『モンハンワイルズ』が来週発売、事前購入で14%OFF",
       "url": "https://www.lifehacker.jp/article/2611-switch2-mh-wilds-sale/",
       "host": "lifehacker.jp",
-      "source": "ライフハッカー",
+      "source": "ライフハッカー・ジャパン",
       "summary": "",
       "publishedAt": "2026-11-28T10:15:00.000Z",
       "image": "https://media.loom-app.com/loom/2026/11/28/f61bc76f-e281-40d6-9643-48c7abeccf8c/original.png?w=1200&h=630&f=jpg",
@@ -1622,25 +1705,6 @@
       "summary": "",
       "publishedAt": "2026-11-28T03:57:00.000Z",
       "image": "",
-      "categories": [
-        "other"
-      ],
-      "series": [],
-      "isOfficial": false,
-      "isPR": false,
-      "viaGoogle": false,
-      "sourceKind": "news",
-      "isNew": false
-    },
-    {
-      "id": "c8832ed762cf",
-      "title": "『モンスターハンターNow』開発者インタビュー。大阪を巡る回遊型リアルイベントの狙いから、電車プレイ対応、スコープリー買収後の開発体制まで聞いた",
-      "url": "https://automaton-media.com/articles/interviewsjp/monster-hunter-now-20261126-481197/",
-      "host": "automaton-media.com",
-      "source": "AUTOMATON",
-      "summary": "大阪で開催された「モンスターハンターNowカーニバル 2026：大阪」の会場にて、スコープリー・エクスプロアの大隅栄氏とカプコンの砂野元気氏にインタビュー。回遊型リアルイベントの狙いや3年間の運営の手応え、電車プレイ対応、スコープリー買収後の開発体制などについて訊いた。",
-      "publishedAt": "2026-11-26T12:23:19.000Z",
-      "image": "https://automaton-media.com/wp-content/uploads/2026/11/monster-hunter-now-20261126-481197-001.jpg",
       "categories": [
         "other"
       ],
