@@ -1,18 +1,18 @@
 {
-  "updatedAt": "2026-12-02T05:00:17.592Z",
+  "updatedAt": "2026-12-02T05:30:19.312Z",
   "site": {
     "title": "モンハン速報",
     "tagline": "モンスターハンター関連のニュースを、あちこちから集めてまとめています。",
     "url": "https://mhmatome.gamelab.website/",
     "contactUrl": "https://docs.google.com/forms/d/e/1FAIpQLSesWyhmZ6sRS_ve-c3X2KqF_wC5PK2TgwgQbTKmnQltSlg5Jw/viewform"
   },
-  "total": 73,
+  "total": 69,
   "todayCount": 28,
   "categories": [
     {
       "id": "new",
       "label": "新作・発表",
-      "count": 7
+      "count": 6
     },
     {
       "id": "update",
@@ -22,7 +22,7 @@
     {
       "id": "event",
       "label": "イベント・クエスト",
-      "count": 10
+      "count": 9
     },
     {
       "id": "collab",
@@ -57,24 +57,24 @@
     {
       "id": "sales",
       "label": "売上・記録",
-      "count": 2
+      "count": 1
     },
     {
       "id": "other",
       "label": "その他",
-      "count": 27
+      "count": 25
     }
   ],
   "series": [
     {
       "id": "wilds",
       "label": "ワイルズ",
-      "count": 32
+      "count": 31
     },
     {
       "id": "rise",
       "label": "ライズ / サンブレイク",
-      "count": 3
+      "count": 0
     },
     {
       "id": "world",
@@ -94,13 +94,13 @@
     {
       "id": "outlanders",
       "label": "アウトランダーズ",
-      "count": 24
+      "count": 25
     }
   ],
   "sources": [
     {
       "name": "GameWith",
-      "count": 41
+      "count": 39
     },
     {
       "name": "Dellows News",
@@ -131,23 +131,15 @@
       "count": 2
     },
     {
-      "name": "ソニーショップ テックスタッフ",
-      "count": 1
-    },
-    {
       "name": "shiritomo",
       "count": 1
     },
     {
-      "name": "Excite エキサイト",
+      "name": "CAPCOM",
       "count": 1
     },
     {
       "name": "AppBank",
-      "count": 1
-    },
-    {
-      "name": "キャラグー",
       "count": 1
     },
     {
@@ -203,26 +195,19 @@
       "url": "https://automaton-media.com/articles/newsjp/20261201-481825/",
       "image": "https://automaton-media.com/wp-content/uploads/2026/12/20261201-481825-header.jpg",
       "leadSource": "AUTOMATON",
-      "publishedAt": "2026-12-02T04:12:55.000Z",
-      "sourceCount": 8,
-      "articleCount": 13,
+      "publishedAt": "2026-12-02T02:04:12.000Z",
+      "sourceCount": 7,
+      "articleCount": 9,
       "categories": [
-        "event",
-        "other"
+        "other",
+        "event"
       ],
       "keywords": [
-        "モンハンワイルズ",
         "ps5",
-        "portal"
+        "portal",
+        "キャンペーン"
       ],
       "articles": [
-        {
-          "title": "PS5・PlayStation Portal購入で『モンスターハンターワイルズ』が80％OFF！ 12月3日からキャンペーン開催",
-          "url": "https://tecstaff.jp/2026-12-2-ps5-psportal-mhw-campaign.html",
-          "source": "ソニーショップ テックスタッフ",
-          "publishedAt": "2026-12-02T04:12:55.000Z",
-          "isPR": false
-        },
         {
           "title": "『モンスターハンターワイルズ』が80％OFF！ PS5・PS Portal購入でクーポン配布、12月3日から",
           "url": "https://www.appbank.net/2026/12/02/game/3186151.php",
@@ -266,10 +251,17 @@
           "isPR": false
         },
         {
-          "title": "【アセンダンス】登場モンスター一覧【モンハンワイルズ】",
-          "url": "https://gamewith.jp/mhwilds/563077",
+          "title": "【アセンダンス】グンドラージャの最新情報まとめ【モンハンワイルズ】",
+          "url": "https://gamewith.jp/mhwilds/575036",
           "source": "GameWith",
-          "publishedAt": "2026-11-30T23:37:14.000Z",
+          "publishedAt": "2026-11-30T22:34:08.000Z",
+          "isPR": false
+        },
+        {
+          "title": "【アセンダンス】護竜リオレイアの最新情報まとめ【モンハンワイルズ】",
+          "url": "https://gamewith.jp/mhwilds/575037",
+          "source": "GameWith",
+          "publishedAt": "2026-11-30T20:25:07.000Z",
           "isPR": false
         }
       ]
@@ -306,6 +298,42 @@
           "url": "https://news.dellows.jp/1471540/",
           "source": "Dellows News",
           "publishedAt": "2026-12-02T00:40:23.000Z",
+          "isPR": false
+        }
+      ]
+    },
+    {
+      "id": "d35b24148680",
+      "title": "「狩猟解禁まであと2日」――モンハンワイルズSwitch2版、カウントダウンに拡張・グッズ・配信が勢ぞろい",
+      "summary": "",
+      "url": "https://hashout.jp/game/15186/",
+      "image": "https://hashout.jp/wp-content/uploads/2026/12/2127943610004017564-img-1200x675.png",
+      "leadSource": "shiritomo",
+      "publishedAt": "2026-12-02T04:07:20.000Z",
+      "sourceCount": 2,
+      "articleCount": 3,
+      "categories": [
+        "goods",
+        "new"
+      ],
+      "keywords": [
+        "モンハンワイルズ",
+        "モンスターハンターワイルズ",
+        "switch2"
+      ],
+      "articles": [
+        {
+          "title": "【モンハンワイルズ】Switch2版の発売日はいつ？【モンスターハンターワイルズ】",
+          "url": "https://gamewith.jp/mhwilds/563066",
+          "source": "GameWith",
+          "publishedAt": "2026-11-30T17:36:36.000Z",
+          "isPR": false
+        },
+        {
+          "title": "【モンハンワイルズ】序盤体験版のはどこまで遊べる？引き継ぎ方法【モンスターハンターワイルズ】",
+          "url": "https://gamewith.jp/mhwilds/571203",
+          "source": "GameWith",
+          "publishedAt": "2026-11-30T13:39:10.000Z",
           "isPR": false
         }
       ]
@@ -452,12 +480,12 @@
     }
   ],
   "churn": {
-    "previousAt": "2026-12-02T04:30:20.301Z",
-    "previousCount": 70,
-    "newCount": 5
+    "previousAt": "2026-12-02T05:00:17.592Z",
+    "previousCount": 73,
+    "newCount": 1
   },
   "updateGapMin": 30,
-  "nextUpdateAt": "2026-12-02T05:30:17.592Z",
+  "nextUpdateAt": "2026-12-02T06:00:19.312Z",
   "items": [
     {
       "id": "d39f17083ee4",
@@ -479,28 +507,7 @@
       "isPR": false,
       "viaGoogle": false,
       "sourceKind": "news",
-      "isNew": true
-    },
-    {
-      "id": "be756911b332",
-      "title": "PS5・PlayStation Portal購入で『モンスターハンターワイルズ』が80％OFF！ 12月3日からキャンペーン開催",
-      "url": "https://tecstaff.jp/2026-12-2-ps5-psportal-mhw-campaign.html",
-      "host": "tecstaff.jp",
-      "source": "ソニーショップ テックスタッフ",
-      "summary": "",
-      "publishedAt": "2026-12-02T04:12:55.000Z",
-      "image": "https://tecstaff.jp/wp-content/uploads/2026/12/ps5-psportal-mhw-2.webp",
-      "categories": [
-        "event"
-      ],
-      "series": [
-        "wilds"
-      ],
-      "isOfficial": false,
-      "isPR": false,
-      "viaGoogle": false,
-      "sourceKind": "news",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "d35b24148680",
@@ -545,6 +552,28 @@
       "isNew": false
     },
     {
+      "id": "27f4df51174b",
+      "title": "モンスターと武器、その存在感を手元に。『モンスターハンターワイルズ』より、新作キーホルダーグッズが登場！",
+      "url": "https://www.capcom.co.jp/amusement/brands/capcomstore/2026/12/8644/",
+      "host": "capcom.co.jp",
+      "source": "CAPCOM",
+      "summary": "",
+      "publishedAt": "2026-12-02T03:30:38.000Z",
+      "image": "",
+      "categories": [
+        "new",
+        "goods"
+      ],
+      "series": [
+        "wilds"
+      ],
+      "isOfficial": false,
+      "isPR": false,
+      "viaGoogle": false,
+      "sourceKind": "news",
+      "isNew": false
+    },
+    {
       "id": "c8545a92126c",
       "title": "アイルーのクレープ屋さんメニューに新作が登場！ 『モンスターハンターワイルズ』から「ヌ・エグドラ」が新たに登場！",
       "url": "https://news.infoseek.co.jp/article/prtimes_000006190_000013450/",
@@ -566,28 +595,6 @@
       "isNew": false
     },
     {
-      "id": "27f4df51174b",
-      "title": "モンスターと武器、その存在感を手元に。『モンスターハンターワイルズ』より、新作キーホルダーグッズが登場！",
-      "url": "http://www.excite.co.jp/news/article/Prtimes_2026-12-02-13450-6189/",
-      "host": "excite.co.jp",
-      "source": "Excite エキサイト",
-      "summary": "",
-      "publishedAt": "2026-12-02T03:15:00.000Z",
-      "image": "",
-      "categories": [
-        "new",
-        "goods"
-      ],
-      "series": [
-        "wilds"
-      ],
-      "isOfficial": false,
-      "isPR": false,
-      "viaGoogle": false,
-      "sourceKind": "news",
-      "isNew": false
-    },
-    {
       "id": "2a17573b9861",
       "title": "【アウトランダーズ】ペペの評価とおすすめ最強装備・編成【モンハンアウトランダーズ】",
       "url": "https://gamewith.jp/mhoutlanders/561564",
@@ -596,6 +603,27 @@
       "summary": "",
       "publishedAt": "2026-12-02T02:54:24.000Z",
       "image": "https://img.gamewith.jp/article/thumbnail/rectangle/561564.png?date=1790214134",
+      "categories": [
+        "guide"
+      ],
+      "series": [
+        "outlanders"
+      ],
+      "isOfficial": false,
+      "isPR": false,
+      "viaGoogle": false,
+      "sourceKind": "news",
+      "isNew": false
+    },
+    {
+      "id": "27a4249eeeed",
+      "title": "【アウトランダーズ】マドレの評価とおすすめ最強装備・編成【モンハンアウトランダーズ】",
+      "url": "https://gamewith.jp/mhoutlanders/577464",
+      "host": "gamewith.jp",
+      "source": "GameWith",
+      "summary": "",
+      "publishedAt": "2026-12-02T02:24:08.000Z",
+      "image": "https://img.gamewith.jp/article/thumbnail/rectangle/577464.png?date=1790214658",
       "categories": [
         "guide"
       ],
@@ -710,25 +738,6 @@
       "viaGoogle": false,
       "sourceKind": "news",
       "isNew": false
-    },
-    {
-      "id": "8690542717f6",
-      "title": "【バンダイナムコオフィシャルショップ限定再販】モンスターハンター 捕獲し隊２の設置場所・発売日・ラインナップ｜ガチャガチャ",
-      "url": "https://charagoo.jp/gacha/item/73b3b6d5cbe9/",
-      "host": "charagoo.jp",
-      "source": "キャラグー",
-      "summary": "",
-      "publishedAt": "2026-12-02T01:37:28.000Z",
-      "image": "",
-      "categories": [
-        "new"
-      ],
-      "series": [],
-      "isOfficial": false,
-      "isPR": false,
-      "viaGoogle": false,
-      "sourceKind": "news",
-      "isNew": true
     },
     {
       "id": "c5a9ba790304",
@@ -1046,6 +1055,27 @@
       "isNew": false
     },
     {
+      "id": "46ab930cbc6c",
+      "title": "【アセンダンス】登場モンスター一覧【モンハンワイルズ】",
+      "url": "https://gamewith.jp/mhwilds/563077",
+      "host": "gamewith.jp",
+      "source": "GameWith",
+      "summary": "",
+      "publishedAt": "2026-12-01T18:20:59.000Z",
+      "image": "https://img.gamewith.jp/article/thumbnail/rectangle/563077.png?date=1789769506",
+      "categories": [
+        "other"
+      ],
+      "series": [
+        "wilds"
+      ],
+      "isOfficial": false,
+      "isPR": false,
+      "viaGoogle": false,
+      "sourceKind": "news",
+      "isNew": false
+    },
+    {
       "id": "f640ee22b40f",
       "title": "『モンハンNow』タマミツネ希少種襲来!! ディノバルド亜種や次元変異エスピナスなどが登場するシーズン12モンスターガイド",
       "url": "https://getnews.jp/archives/3759132",
@@ -1100,27 +1130,6 @@
         "other"
       ],
       "series": [],
-      "isOfficial": false,
-      "isPR": false,
-      "viaGoogle": false,
-      "sourceKind": "news",
-      "isNew": false
-    },
-    {
-      "id": "27a4249eeeed",
-      "title": "【アウトランダーズ】マドレの評価とおすすめ最強装備・編成【モンハンアウトランダーズ】",
-      "url": "https://gamewith.jp/mhoutlanders/577464",
-      "host": "gamewith.jp",
-      "source": "GameWith",
-      "summary": "",
-      "publishedAt": "2026-12-01T13:17:18.000Z",
-      "image": "https://img.gamewith.jp/article/thumbnail/rectangle/577464.png?date=1790214658",
-      "categories": [
-        "guide"
-      ],
-      "series": [
-        "outlanders"
-      ],
       "isOfficial": false,
       "isPR": false,
       "viaGoogle": false,
@@ -1431,6 +1440,27 @@
       "isNew": false
     },
     {
+      "id": "188cd518008b",
+      "title": "【アウトランダーズ】ガチャおすすめと一覧│引くべきガチャ【モンハンアウトランダーズ】",
+      "url": "https://gamewith.jp/mhoutlanders/531924",
+      "host": "gamewith.jp",
+      "source": "GameWith",
+      "summary": "",
+      "publishedAt": "2026-12-01T03:29:18.000Z",
+      "image": "https://img.gamewith.jp/article/thumbnail/rectangle/531924.png?date=1793225649",
+      "categories": [
+        "guide"
+      ],
+      "series": [
+        "outlanders"
+      ],
+      "isOfficial": false,
+      "isPR": false,
+      "viaGoogle": false,
+      "sourceKind": "news",
+      "isNew": true
+    },
+    {
       "id": "afd7496a1e74",
       "title": "SIE、PS5・PS Portal購入で「モンスターハンターワイルズ」が80％OFFで購入できるキャンペーン",
       "url": "https://news.kakaku.com/prdnews/cd",
@@ -1505,27 +1535,6 @@
       "categories": [
         "new",
         "event"
-      ],
-      "series": [
-        "wilds"
-      ],
-      "isOfficial": false,
-      "isPR": false,
-      "viaGoogle": false,
-      "sourceKind": "news",
-      "isNew": false
-    },
-    {
-      "id": "46ab930cbc6c",
-      "title": "【アセンダンス】登場モンスター一覧【モンハンワイルズ】",
-      "url": "https://gamewith.jp/mhwilds/563077",
-      "host": "gamewith.jp",
-      "source": "GameWith",
-      "summary": "",
-      "publishedAt": "2026-11-30T23:37:14.000Z",
-      "image": "https://img.gamewith.jp/article/thumbnail/rectangle/563077.png?date=1789769506",
-      "categories": [
-        "other"
       ],
       "series": [
         "wilds"
@@ -1783,27 +1792,6 @@
       "isNew": false
     },
     {
-      "id": "ef391a3ae33a",
-      "title": "【サンブレイク】傀異化（怪異化）素材一覧と集め方【モンハンライズ】",
-      "url": "https://gamewith.jp/mhrize/article/show/350235",
-      "host": "gamewith.jp",
-      "source": "GameWith",
-      "summary": "",
-      "publishedAt": "2026-11-29T12:20:19.000Z",
-      "image": "https://img.gamewith.jp/article/thumbnail/rectangle/350235.png?date=1656860849",
-      "categories": [
-        "other"
-      ],
-      "series": [
-        "rise"
-      ],
-      "isOfficial": false,
-      "isPR": false,
-      "viaGoogle": false,
-      "sourceKind": "news",
-      "isNew": true
-    },
-    {
       "id": "4cd467a24cc4",
       "title": "【アセンダンス】双剣の操作と新要素・ブーストアクション【モンハンワイルズ】",
       "url": "https://gamewith.jp/mhwilds/577734",
@@ -1886,49 +1874,6 @@
       "viaGoogle": false,
       "sourceKind": "news",
       "isNew": false
-    },
-    {
-      "id": "2162df1a93bc",
-      "title": "【サンブレイク】モンスター一覧と弱点早見表",
-      "url": "https://gamewith.jp/mhrize/article/show/312232",
-      "host": "gamewith.jp",
-      "source": "GameWith",
-      "summary": "",
-      "publishedAt": "2026-11-29T08:46:21.000Z",
-      "image": "https://img.gamewith.jp/article/thumbnail/rectangle/312232.png?date=1648782844",
-      "categories": [
-        "other"
-      ],
-      "series": [
-        "rise"
-      ],
-      "isOfficial": false,
-      "isPR": false,
-      "viaGoogle": false,
-      "sourceKind": "news",
-      "isNew": false
-    },
-    {
-      "id": "405e4984797d",
-      "title": "【サンブレイク】最強武器種ランキング｜全武器評価",
-      "url": "https://gamewith.jp/mhrize/article/show/250447",
-      "host": "gamewith.jp",
-      "source": "GameWith",
-      "summary": "",
-      "publishedAt": "2026-11-29T08:29:12.000Z",
-      "image": "https://img.gamewith.jp/article/thumbnail/rectangle/250447.png?date=1655179066",
-      "categories": [
-        "guide",
-        "sales"
-      ],
-      "series": [
-        "rise"
-      ],
-      "isOfficial": false,
-      "isPR": false,
-      "viaGoogle": false,
-      "sourceKind": "news",
-      "isNew": true
     },
     {
       "id": "d605748fb698",
