@@ -1,18 +1,18 @@
 {
-  "updatedAt": "2026-12-02T03:00:19.930Z",
+  "updatedAt": "2026-12-02T03:30:18.311Z",
   "site": {
     "title": "モンハン速報",
     "tagline": "モンスターハンター関連のニュースを、あちこちから集めてまとめています。",
     "url": "https://mhmatome.gamelab.website/",
     "contactUrl": "https://docs.google.com/forms/d/e/1FAIpQLSesWyhmZ6sRS_ve-c3X2KqF_wC5PK2TgwgQbTKmnQltSlg5Jw/viewform"
   },
-  "total": 68,
+  "total": 71,
   "todayCount": 20,
   "categories": [
     {
       "id": "new",
       "label": "新作・発表",
-      "count": 4
+      "count": 6
     },
     {
       "id": "update",
@@ -27,12 +27,12 @@
     {
       "id": "collab",
       "label": "コラボ",
-      "count": 3
+      "count": 2
     },
     {
       "id": "goods",
       "label": "グッズ・フィギュア",
-      "count": 2
+      "count": 3
     },
     {
       "id": "media",
@@ -42,7 +42,7 @@
     {
       "id": "guide",
       "label": "攻略・データ",
-      "count": 25
+      "count": 26
     },
     {
       "id": "sale",
@@ -62,19 +62,19 @@
     {
       "id": "other",
       "label": "その他",
-      "count": 26
+      "count": 27
     }
   ],
   "series": [
     {
       "id": "wilds",
       "label": "ワイルズ",
-      "count": 25
+      "count": 28
     },
     {
       "id": "rise",
       "label": "ライズ / サンブレイク",
-      "count": 0
+      "count": 3
     },
     {
       "id": "world",
@@ -94,13 +94,13 @@
     {
       "id": "outlanders",
       "label": "アウトランダーズ",
-      "count": 28
+      "count": 27
     }
   ],
   "sources": [
     {
       "name": "GameWith",
-      "count": 42
+      "count": 44
     },
     {
       "name": "ファミ通",
@@ -109,6 +109,10 @@
     {
       "name": "インサイド",
       "count": 3
+    },
+    {
+      "name": "Excite エキサイト",
+      "count": 2
     },
     {
       "name": "GAME Watch",
@@ -140,10 +144,6 @@
     },
     {
       "name": "玩具人 TOY PEOPLE",
-      "count": 1
-    },
-    {
-      "name": "AppMedia",
       "count": 1
     },
     {
@@ -431,13 +431,98 @@
     }
   ],
   "churn": {
-    "previousAt": "2026-12-02T02:30:16.567Z",
-    "previousCount": 71,
-    "newCount": 2
+    "previousAt": "2026-12-02T03:00:19.930Z",
+    "previousCount": 68,
+    "newCount": 6
   },
   "updateGapMin": 30,
-  "nextUpdateAt": "2026-12-02T03:30:19.930Z",
+  "nextUpdateAt": "2026-12-02T04:00:18.311Z",
   "items": [
+    {
+      "id": "27f4df51174b",
+      "title": "モンスターと武器、その存在感を手元に。『モンスターハンターワイルズ』より、新作キーホルダーグッズが登場！",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1JQUVKdy1BT0R0anducDk3YjI0RmFhY3NTMGhyRTNuYXAyc1FBZS1XY2tISmdjRVFxMVhTbnVxcHR0TWNNZ0owNGlwTW1VcnNTRDRnTHh0QmlFYTBRNWg1MFpfLXJRLU5scEN4cFE5aW5YRElKc1E?oc=5",
+      "host": "excite.co.jp",
+      "source": "Excite エキサイト",
+      "summary": "",
+      "publishedAt": "2026-12-02T03:15:00.000Z",
+      "image": "",
+      "categories": [
+        "new",
+        "goods"
+      ],
+      "series": [
+        "wilds"
+      ],
+      "isOfficial": false,
+      "isPR": false,
+      "viaGoogle": true,
+      "sourceKind": "news",
+      "isNew": true
+    },
+    {
+      "id": "c8545a92126c",
+      "title": "アイルーのクレープ屋さんメニューに新作が登場！ 『モンスターハンターワイルズ』から「ヌ・エグドラ」が新たに登場！",
+      "url": "http://www.excite.co.jp/news/article/Prtimes_2026-12-02-13450-6190/",
+      "host": "excite.co.jp",
+      "source": "Excite エキサイト",
+      "summary": "",
+      "publishedAt": "2026-12-02T03:15:00.000Z",
+      "image": "",
+      "categories": [
+        "new"
+      ],
+      "series": [
+        "wilds"
+      ],
+      "isOfficial": false,
+      "isPR": false,
+      "viaGoogle": false,
+      "sourceKind": "news",
+      "isNew": true
+    },
+    {
+      "id": "2a17573b9861",
+      "title": "【アウトランダーズ】ペペの評価とおすすめ最強装備・編成【モンハンアウトランダーズ】",
+      "url": "https://gamewith.jp/mhoutlanders/561564",
+      "host": "gamewith.jp",
+      "source": "GameWith",
+      "summary": "",
+      "publishedAt": "2026-12-02T02:54:24.000Z",
+      "image": "https://img.gamewith.jp/article/thumbnail/rectangle/561564.png?date=1790214134",
+      "categories": [
+        "guide"
+      ],
+      "series": [
+        "outlanders"
+      ],
+      "isOfficial": false,
+      "isPR": false,
+      "viaGoogle": false,
+      "sourceKind": "news",
+      "isNew": false
+    },
+    {
+      "id": "3c93af39972d",
+      "title": "【アウトランダーズ】ミドリの評価とおすすめ最強装備・編成【モンハンアウトランダーズ】",
+      "url": "https://gamewith.jp/mhoutlanders/577465",
+      "host": "gamewith.jp",
+      "source": "GameWith",
+      "summary": "",
+      "publishedAt": "2026-12-02T02:21:14.000Z",
+      "image": "https://img.gamewith.jp/article/thumbnail/rectangle/577465.png?date=1790214699",
+      "categories": [
+        "guide"
+      ],
+      "series": [
+        "outlanders"
+      ],
+      "isOfficial": false,
+      "isPR": false,
+      "viaGoogle": false,
+      "sourceKind": "news",
+      "isNew": false
+    },
     {
       "id": "ae853d1eba91",
       "title": "「モンハン」シリーズのモンスターたちをリアルに再現。カプセルトイ「モンスターハンター 捕獲し隊5」12月第4週発売",
@@ -479,67 +564,25 @@
       "isNew": false
     },
     {
-      "id": "1822a68ef9e9",
-      "title": "【アウトランダーズ】SSRキャラのおすすめ凸数と心得一覧【モンハンアウトランダーズ】",
-      "url": "https://gamewith.jp/mhoutlanders/589366",
-      "host": "gamewith.jp",
-      "source": "GameWith",
+      "id": "cfb0fa6ce0f2",
+      "title": "モンスターハンターワイルズのキーホルダー、12月から発売",
+      "url": "https://news.dellows.jp/1477631/",
+      "host": "news.dellows.jp",
+      "source": "Dellows News",
       "summary": "",
-      "publishedAt": "2026-12-02T01:38:06.000Z",
-      "image": "https://img.gamewith.jp/article/thumbnail/rectangle/589366.png?date=1795178093",
+      "publishedAt": "2026-12-02T02:00:03.000Z",
+      "image": "https://news.dellows.jp/wp-content/uploads/2026/12/1477631_1.jpg",
       "categories": [
-        "guide"
+        "other"
       ],
       "series": [
-        "outlanders"
+        "wilds"
       ],
       "isOfficial": false,
       "isPR": false,
       "viaGoogle": false,
       "sourceKind": "news",
-      "isNew": false
-    },
-    {
-      "id": "c5a9ba790304",
-      "title": "【アウトランダーズ】ブリックスの評価とおすすめ最強装備・編成【モンハンアウトランダーズ】",
-      "url": "https://gamewith.jp/mhoutlanders/577456",
-      "host": "gamewith.jp",
-      "source": "GameWith",
-      "summary": "",
-      "publishedAt": "2026-12-02T01:31:05.000Z",
-      "image": "https://img.gamewith.jp/article/thumbnail/rectangle/577456.png?date=1790214292",
-      "categories": [
-        "guide"
-      ],
-      "series": [
-        "outlanders"
-      ],
-      "isOfficial": false,
-      "isPR": false,
-      "viaGoogle": false,
-      "sourceKind": "news",
-      "isNew": false
-    },
-    {
-      "id": "820def1a7209",
-      "title": "【アウトランダーズ】序盤の効率的な進め方【モンハンアウトランダーズ】",
-      "url": "https://gamewith.jp/mhoutlanders/531932",
-      "host": "gamewith.jp",
-      "source": "GameWith",
-      "summary": "",
-      "publishedAt": "2026-12-02T01:19:08.000Z",
-      "image": "https://img.gamewith.jp/article/thumbnail/rectangle/531932.png?date=1789010047",
-      "categories": [
-        "guide"
-      ],
-      "series": [
-        "outlanders"
-      ],
-      "isOfficial": false,
-      "isPR": false,
-      "viaGoogle": false,
-      "sourceKind": "news",
-      "isNew": false
+      "isNew": true
     },
     {
       "id": "613ca3161d89",
@@ -644,7 +687,7 @@
       "isPR": false,
       "viaGoogle": false,
       "sourceKind": "news",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "dcc60bf853dc",
@@ -710,14 +753,14 @@
       "isNew": false
     },
     {
-      "id": "b0b9c4fb9f93",
-      "title": "【アウトランダーズ】主人公(ヘビィボウガン)の評価とおすすめ最強装備・編成【モンハンアウトランダーズ】",
-      "url": "https://gamewith.jp/mhoutlanders/577467",
+      "id": "820def1a7209",
+      "title": "【アウトランダーズ】序盤の効率的な進め方【モンハンアウトランダーズ】",
+      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5HeDBPaW9ZaFVidHdTTUZlZExtTmgxcFZsd1JydUZzNGNWaDRNZnB3UkU2bGdrWTBQeHloN3NkcmZTNTYxWEZtUWhSanF5SGdn?oc=5",
       "host": "gamewith.jp",
       "source": "GameWith",
       "summary": "",
-      "publishedAt": "2026-12-01T23:36:12.000Z",
-      "image": "https://img.gamewith.jp/article/thumbnail/rectangle/577467.png?date=1790214807",
+      "publishedAt": "2026-12-01T23:03:12.000Z",
+      "image": "",
       "categories": [
         "guide"
       ],
@@ -726,28 +769,7 @@
       ],
       "isOfficial": false,
       "isPR": false,
-      "viaGoogle": false,
-      "sourceKind": "news",
-      "isNew": false
-    },
-    {
-      "id": "ebe0f30bc1c3",
-      "title": "【アウトランダーズ】ルカの評価とおすすめ最強装備・編成【モンハンアウトランダーズ】",
-      "url": "https://gamewith.jp/mhoutlanders/577461",
-      "host": "gamewith.jp",
-      "source": "GameWith",
-      "summary": "",
-      "publishedAt": "2026-12-01T23:18:05.000Z",
-      "image": "https://img.gamewith.jp/article/thumbnail/rectangle/577461.png?date=1790214525",
-      "categories": [
-        "guide"
-      ],
-      "series": [
-        "outlanders"
-      ],
-      "isOfficial": false,
-      "isPR": false,
-      "viaGoogle": false,
+      "viaGoogle": true,
       "sourceKind": "news",
       "isNew": false
     },
@@ -779,27 +801,6 @@
       "summary": "",
       "publishedAt": "2026-12-01T22:40:21.000Z",
       "image": "https://img.gamewith.jp/article/thumbnail/rectangle/583506.png?date=1792581205",
-      "categories": [
-        "guide"
-      ],
-      "series": [
-        "outlanders"
-      ],
-      "isOfficial": false,
-      "isPR": false,
-      "viaGoogle": false,
-      "sourceKind": "news",
-      "isNew": false
-    },
-    {
-      "id": "2a17573b9861",
-      "title": "【アウトランダーズ】ペペの評価とおすすめ最強装備・編成【モンハンアウトランダーズ】",
-      "url": "https://gamewith.jp/mhoutlanders/561564",
-      "host": "gamewith.jp",
-      "source": "GameWith",
-      "summary": "",
-      "publishedAt": "2026-12-01T21:49:10.000Z",
-      "image": "https://img.gamewith.jp/article/thumbnail/rectangle/561564.png?date=1790214134",
       "categories": [
         "guide"
       ],
@@ -916,6 +917,27 @@
       "isNew": false
     },
     {
+      "id": "c5a9ba790304",
+      "title": "【アウトランダーズ】ブリックスの評価とおすすめ最強装備・編成【モンハンアウトランダーズ】",
+      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE96TzdTTHZrY0NiVGU3eDIzdEZCWDR3UDNOVF9URzBHSVJNVnVmcWZ0VlczbEQwaElqQllTQ25RLU82YWZMRzhNWGEyNlV3V1kz?oc=5",
+      "host": "gamewith.jp",
+      "source": "GameWith",
+      "summary": "",
+      "publishedAt": "2026-12-01T13:20:05.000Z",
+      "image": "",
+      "categories": [
+        "guide"
+      ],
+      "series": [
+        "outlanders"
+      ],
+      "isOfficial": false,
+      "isPR": false,
+      "viaGoogle": true,
+      "sourceKind": "news",
+      "isNew": false
+    },
+    {
       "id": "27a4249eeeed",
       "title": "【アウトランダーズ】マドレの評価とおすすめ最強装備・編成【モンハンアウトランダーズ】",
       "url": "https://gamewith.jp/mhoutlanders/577464",
@@ -1000,6 +1022,27 @@
       "isNew": false
     },
     {
+      "id": "ebe0f30bc1c3",
+      "title": "【アウトランダーズ】ルカの評価とおすすめ最強装備・編成【モンハンアウトランダーズ】",
+      "url": "https://gamewith.jp/mhoutlanders/577461",
+      "host": "gamewith.jp",
+      "source": "GameWith",
+      "summary": "",
+      "publishedAt": "2026-12-01T10:56:08.000Z",
+      "image": "https://img.gamewith.jp/article/thumbnail/rectangle/577461.png?date=1790214525",
+      "categories": [
+        "guide"
+      ],
+      "series": [
+        "outlanders"
+      ],
+      "isOfficial": false,
+      "isPR": false,
+      "viaGoogle": false,
+      "sourceKind": "news",
+      "isNew": false
+    },
+    {
       "id": "e97a50c5c638",
       "title": "【アウトランダーズ】主人公(太刀)の評価とおすすめ最強装備・編成【モンハンアウトランダーズ】",
       "url": "https://gamewith.jp/mhoutlanders/577470",
@@ -1008,6 +1051,27 @@
       "summary": "",
       "publishedAt": "2026-12-01T10:40:09.000Z",
       "image": "https://img.gamewith.jp/article/thumbnail/rectangle/577470.png?date=1790214930",
+      "categories": [
+        "guide"
+      ],
+      "series": [
+        "outlanders"
+      ],
+      "isOfficial": false,
+      "isPR": false,
+      "viaGoogle": false,
+      "sourceKind": "news",
+      "isNew": false
+    },
+    {
+      "id": "1822a68ef9e9",
+      "title": "【アウトランダーズ】SSRキャラのおすすめ凸数と心得一覧【モンハンアウトランダーズ】",
+      "url": "https://gamewith.jp/mhoutlanders/589366",
+      "host": "gamewith.jp",
+      "source": "GameWith",
+      "summary": "",
+      "publishedAt": "2026-12-01T10:22:18.000Z",
+      "image": "https://img.gamewith.jp/article/thumbnail/rectangle/589366.png?date=1795178093",
       "categories": [
         "guide"
       ],
@@ -1033,27 +1097,6 @@
         "guide"
       ],
       "series": [],
-      "isOfficial": false,
-      "isPR": false,
-      "viaGoogle": false,
-      "sourceKind": "news",
-      "isNew": false
-    },
-    {
-      "id": "3c93af39972d",
-      "title": "【アウトランダーズ】ミドリの評価とおすすめ最強装備・編成【モンハンアウトランダーズ】",
-      "url": "https://gamewith.jp/mhoutlanders/577465",
-      "host": "gamewith.jp",
-      "source": "GameWith",
-      "summary": "",
-      "publishedAt": "2026-12-01T09:20:12.000Z",
-      "image": "https://img.gamewith.jp/article/thumbnail/rectangle/577465.png?date=1790214699",
-      "categories": [
-        "guide"
-      ],
-      "series": [
-        "outlanders"
-      ],
       "isOfficial": false,
       "isPR": false,
       "viaGoogle": false,
@@ -1216,25 +1259,6 @@
       "series": [
         "outlanders"
       ],
-      "isOfficial": false,
-      "isPR": false,
-      "viaGoogle": false,
-      "sourceKind": "news",
-      "isNew": false
-    },
-    {
-      "id": "cab87a95fafa",
-      "title": "【アークナイツ】モンハンコラボガチャは引くべき？",
-      "url": "https://appmedia.jp/ark_nights/80565130",
-      "host": "appmedia.jp",
-      "source": "AppMedia",
-      "summary": "",
-      "publishedAt": "2026-12-01T05:30:36.000Z",
-      "image": "https://appmedia.jp/wp-content/uploads/2026/11/131146_d1epx.webp",
-      "categories": [
-        "collab"
-      ],
-      "series": [],
       "isOfficial": false,
       "isPR": false,
       "viaGoogle": false,
@@ -1697,18 +1721,20 @@
       "isNew": false
     },
     {
-      "id": "37729cfb22a2",
-      "title": "モンハン部のラジオ -ゆるふわ集会所- に桜ころみん出演 10月29日より配信",
-      "url": "https://news.dellows.jp/931906/",
-      "host": "news.dellows.jp",
-      "source": "Dellows News",
+      "id": "aedfa70656d4",
+      "title": "【サンブレイク】弓の最強装備・おすすめ装備 | アプデ対応",
+      "url": "https://gamewith.jp/mhrize/article/show/349742",
+      "host": "gamewith.jp",
+      "source": "GameWith",
       "summary": "",
-      "publishedAt": "2026-11-29T11:11:18.000Z",
-      "image": "https://news.dellows.jp/wp-content/uploads/2026/10/931906_1.jpg",
+      "publishedAt": "2026-11-29T13:17:03.000Z",
+      "image": "https://img.gamewith.jp/article/thumbnail/rectangle/349742.png?date=1656726283",
       "categories": [
-        "other"
+        "guide"
       ],
-      "series": [],
+      "series": [
+        "rise"
+      ],
       "isOfficial": false,
       "isPR": false,
       "viaGoogle": false,
@@ -1800,6 +1826,27 @@
       "isNew": false
     },
     {
+      "id": "2162df1a93bc",
+      "title": "【サンブレイク】モンスター一覧と弱点早見表",
+      "url": "https://gamewith.jp/mhrize/article/show/312232",
+      "host": "gamewith.jp",
+      "source": "GameWith",
+      "summary": "",
+      "publishedAt": "2026-11-29T08:46:21.000Z",
+      "image": "https://img.gamewith.jp/article/thumbnail/rectangle/312232.png?date=1648782844",
+      "categories": [
+        "other"
+      ],
+      "series": [
+        "rise"
+      ],
+      "isOfficial": false,
+      "isPR": false,
+      "viaGoogle": false,
+      "sourceKind": "news",
+      "isNew": true
+    },
+    {
       "id": "d605748fb698",
       "title": "【アセンダンス】ブーストブレイサーのアクション一覧【モンハンワイルズ】",
       "url": "https://gamewith.jp/mhwilds/574841",
@@ -1819,6 +1866,27 @@
       "viaGoogle": false,
       "sourceKind": "news",
       "isNew": false
+    },
+    {
+      "id": "b7aaa965e804",
+      "title": "【サンブレイク】最強装備・おすすめ装備まとめ",
+      "url": "https://gamewith.jp/mhrize/article/show/348597",
+      "host": "gamewith.jp",
+      "source": "GameWith",
+      "summary": "",
+      "publishedAt": "2026-11-29T07:35:11.000Z",
+      "image": "https://img.gamewith.jp/article/thumbnail/rectangle/348597.png?date=1656806025",
+      "categories": [
+        "guide"
+      ],
+      "series": [
+        "rise"
+      ],
+      "isOfficial": false,
+      "isPR": false,
+      "viaGoogle": false,
+      "sourceKind": "news",
+      "isNew": true
     },
     {
       "id": "40bccce677c8",
