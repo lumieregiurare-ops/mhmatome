@@ -1,13 +1,13 @@
 {
-  "updatedAt": "2026-12-02T00:30:18.920Z",
+  "updatedAt": "2026-12-02T01:00:19.399Z",
   "site": {
     "title": "モンハン速報",
     "tagline": "モンスターハンター関連のニュースを、あちこちから集めてまとめています。",
     "url": "https://mhmatome.gamelab.website/",
     "contactUrl": "https://docs.google.com/forms/d/e/1FAIpQLSesWyhmZ6sRS_ve-c3X2KqF_wC5PK2TgwgQbTKmnQltSlg5Jw/viewform"
   },
-  "total": 75,
-  "todayCount": 10,
+  "total": 73,
+  "todayCount": 9,
   "categories": [
     {
       "id": "new",
@@ -42,7 +42,7 @@
     {
       "id": "guide",
       "label": "攻略・データ",
-      "count": 33
+      "count": 31
     },
     {
       "id": "sale",
@@ -74,7 +74,7 @@
     {
       "id": "rise",
       "label": "ライズ / サンブレイク",
-      "count": 7
+      "count": 6
     },
     {
       "id": "world",
@@ -89,12 +89,12 @@
     {
       "id": "stories",
       "label": "ストーリーズ",
-      "count": 2
+      "count": 0
     },
     {
       "id": "outlanders",
       "label": "アウトランダーズ",
-      "count": 29
+      "count": 30
     }
   ],
   "sources": [
@@ -104,11 +104,7 @@
     },
     {
       "name": "ファミ通",
-      "count": 5
-    },
-    {
-      "name": "AppMedia",
-      "count": 3
+      "count": 6
     },
     {
       "name": "Gamer",
@@ -123,7 +119,7 @@
       "count": 1
     },
     {
-      "name": "PR TIMES",
+      "name": "Infoseek",
       "count": 1
     },
     {
@@ -132,6 +128,10 @@
     },
     {
       "name": "玩具人 TOY PEOPLE",
+      "count": 1
+    },
+    {
+      "name": "AppMedia",
       "count": 1
     },
     {
@@ -165,10 +165,6 @@
     {
       "name": "ふねぽ",
       "count": 1
-    },
-    {
-      "name": "Dellows News",
-      "count": 1
     }
   ],
   "topics": [
@@ -177,7 +173,7 @@
       "title": "「モンハンワイルズ」80%オフクーポンをゲット！ PS5/PS Portal購入キャンペーンが期間限定で開催年末年始にPS5購入検討者は必見！",
       "summary": "ソニー・インタラクティブエンタテインメントは、全国のPlayStation取扱店にてプレイステーション 5本体またはPlayStation Portal購入者にダウンロード版「モンスターハンターワイルズ」の80%オフクーポンを配布するキャンペーンを12月3日より2027年1月10日にかけて開催する。",
       "url": "https://game.watch.impress.co.jp/docs/news/2160716.html",
-      "image": "https://game.watch.impress.co.jp/img/gmw/list/2160/716/1.jpg",
+      "image": "https://cimg.kgl-systems.io/camion/files/famitsu/95678/a8b01ace520d2173abf611188010d36b4.jpg?x=1280",
       "leadSource": "GAME Watch",
       "publishedAt": "2026-12-01T07:48:41.000Z",
       "sourceCount": 6,
@@ -407,12 +403,12 @@
     }
   ],
   "churn": {
-    "previousAt": "2026-12-02T00:00:17.023Z",
-    "previousCount": 76,
+    "previousAt": "2026-12-02T00:30:18.920Z",
+    "previousCount": 75,
     "newCount": 2
   },
   "updateGapMin": 30,
-  "nextUpdateAt": "2026-12-02T01:00:18.920Z",
+  "nextUpdateAt": "2026-12-02T01:30:19.399Z",
   "items": [
     {
       "id": "140b6b8decfd",
@@ -515,7 +511,7 @@
       "isPR": false,
       "viaGoogle": false,
       "sourceKind": "news",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "c2e889543125",
@@ -594,27 +590,6 @@
       ],
       "series": [
         "outlanders"
-      ],
-      "isOfficial": false,
-      "isPR": false,
-      "viaGoogle": false,
-      "sourceKind": "news",
-      "isNew": false
-    },
-    {
-      "id": "d3cd7084b2c3",
-      "title": "【モンハンストーリーズ3】最強装備まとめ【MHST3】",
-      "url": "https://appmedia.jp/mhst3/79849634",
-      "host": "appmedia.jp",
-      "source": "AppMedia",
-      "summary": "",
-      "publishedAt": "2026-12-01T17:39:09.000Z",
-      "image": "https://appmedia.jp/wp-content/uploads/2026/03/174453_f690s.webp",
-      "categories": [
-        "guide"
-      ],
-      "series": [
-        "stories"
       ],
       "isOfficial": false,
       "isPR": false,
@@ -850,6 +825,27 @@
       "isNew": false
     },
     {
+      "id": "dbbba9de3bfa",
+      "title": "みんな狩友になろう！ 12月3日(木)よる8時スタート！ カプコンTV!!Nintendo Switch 2 版 『モンスターハンターワイルズ』発売直前特集！",
+      "url": "https://news.infoseek.co.jp/article/prtimes_000006170_000013450/",
+      "host": "news.infoseek.co.jp",
+      "source": "Infoseek",
+      "summary": "",
+      "publishedAt": "2026-12-01T11:15:23.000Z",
+      "image": "https://media.image.infoseek.co.jp/isnews/pc/img/noimage_203x120_busi-econ-1.0.png",
+      "categories": [
+        "other"
+      ],
+      "series": [
+        "wilds"
+      ],
+      "isOfficial": false,
+      "isPR": false,
+      "viaGoogle": false,
+      "sourceKind": "news",
+      "isNew": false
+    },
+    {
       "id": "ebe0f30bc1c3",
       "title": "【アウトランダーズ】ルカの評価とおすすめ最強装備・編成【モンハンアウトランダーズ】",
       "url": "https://gamewith.jp/mhoutlanders/577461",
@@ -990,27 +986,6 @@
       ],
       "isOfficial": false,
       "isPR": false,
-      "viaGoogle": false,
-      "sourceKind": "news",
-      "isNew": false
-    },
-    {
-      "id": "dbbba9de3bfa",
-      "title": "みんな狩友になろう！ 12月3日(木)よる8時スタート！ カプコンTV!!Nintendo Switch 2 版 『モンスターハンターワイルズ』発売直前特集！",
-      "url": "https://prtimes.jp/main/html/rd/p/000006170.000013450.html",
-      "host": "prtimes.jp",
-      "source": "PR TIMES",
-      "summary": "",
-      "publishedAt": "2026-12-01T08:06:17.000Z",
-      "image": "https://prcdn.freetls.fastly.net/release_image/13450/6170/13450-6170-7078079006a62993ce939c39942afcaf-1920x1080.jpg?format=jpeg&auto=webp&fit=bounds&width=2400&height=1260",
-      "categories": [
-        "other"
-      ],
-      "series": [
-        "wilds"
-      ],
-      "isOfficial": false,
-      "isPR": true,
       "viaGoogle": false,
       "sourceKind": "news",
       "isNew": false
@@ -1349,7 +1324,7 @@
       "source": "GAME Watch",
       "summary": "ソニー・インタラクティブエンタテインメントは、全国のPlayStation取扱店にてプレイステーション 5本体またはPlayStation Portal購入者にダウンロード版「モンスターハンターワイルズ」の80%オフクーポンを配布するキャンペーンを12月3日より2027年1月10日にかけて開催する。",
       "publishedAt": "2026-12-01T01:55:39.000Z",
-      "image": "https://game.watch.impress.co.jp/img/gmw/list/2160/716/1.jpg",
+      "image": "",
       "categories": [
         "event"
       ],
@@ -1458,27 +1433,6 @@
         "other"
       ],
       "series": [],
-      "isOfficial": false,
-      "isPR": false,
-      "viaGoogle": false,
-      "sourceKind": "news",
-      "isNew": false
-    },
-    {
-      "id": "fbd709240fd8",
-      "title": "【モンハンストーリーズ2】レベル上げにおすすめの方法・手順まとめ【MHST2】",
-      "url": "https://appmedia.jp/mhst2/6648013",
-      "host": "appmedia.jp",
-      "source": "AppMedia",
-      "summary": "",
-      "publishedAt": "2026-11-30T22:00:56.000Z",
-      "image": "https://appmedia.jp/wp-content/uploads/2021/07/cfd34185d634df738c4a56e4eec83502.jpg",
-      "categories": [
-        "guide"
-      ],
-      "series": [
-        "stories"
-      ],
       "isOfficial": false,
       "isPR": false,
       "viaGoogle": false,
@@ -1610,6 +1564,27 @@
       "isNew": false
     },
     {
+      "id": "da6774683cf4",
+      "title": "【アウトランダーズ】リセマラのやり方と所要時間｜何連引ける？【モンハンアウトランダーズ】",
+      "url": "https://gamewith.jp/mhoutlanders/531931",
+      "host": "gamewith.jp",
+      "source": "GameWith",
+      "summary": "",
+      "publishedAt": "2026-11-30T00:55:13.000Z",
+      "image": "https://img.gamewith.jp/article/thumbnail/rectangle/531931.png?date=1793082187",
+      "categories": [
+        "other"
+      ],
+      "series": [
+        "outlanders"
+      ],
+      "isOfficial": false,
+      "isPR": false,
+      "viaGoogle": false,
+      "sourceKind": "news",
+      "isNew": true
+    },
+    {
       "id": "411bb4076b94",
       "title": "【アセンダンス】アラケータの最新情報【モンハンワイルズ】",
       "url": "https://gamewith.jp/mhwilds/575038",
@@ -1715,25 +1690,6 @@
       "isNew": false
     },
     {
-      "id": "37729cfb22a2",
-      "title": "モンハン部のラジオ -ゆるふわ集会所- に桜ころみん出演 10月29日より配信",
-      "url": "https://news.dellows.jp/931906/",
-      "host": "news.dellows.jp",
-      "source": "Dellows News",
-      "summary": "",
-      "publishedAt": "2026-11-29T11:11:18.000Z",
-      "image": "https://news.dellows.jp/wp-content/uploads/2026/10/931906_1.jpg",
-      "categories": [
-        "other"
-      ],
-      "series": [],
-      "isOfficial": false,
-      "isPR": false,
-      "viaGoogle": false,
-      "sourceKind": "news",
-      "isNew": true
-    },
-    {
       "id": "4cd467a24cc4",
       "title": "【アセンダンス】双剣の操作と新要素・ブーストアクション【モンハンワイルズ】",
       "url": "https://gamewith.jp/mhwilds/577734",
@@ -1774,6 +1730,25 @@
       "viaGoogle": false,
       "sourceKind": "news",
       "isNew": false
+    },
+    {
+      "id": "91586cd81f91",
+      "title": "『モンスターハンター』バンタン文化祭2026に潜入。謎解きクエストでジンオウガ討伐に挑戦、アイルーの3Dラテアートは思わず撮りたくなるかわいさ",
+      "url": "https://www.famitsu.com/article/images/202611/94080/935498",
+      "host": "famitsu.com",
+      "source": "ファミ通",
+      "summary": "",
+      "publishedAt": "2026-11-29T09:04:00.000Z",
+      "image": "https://cimg.kgl-systems.io/camion/files/famitsu/94080/a129e458698c4745a32d44582161b51d8.jpg?x=1280",
+      "categories": [
+        "other"
+      ],
+      "series": [],
+      "isOfficial": false,
+      "isPR": false,
+      "viaGoogle": false,
+      "sourceKind": "news",
+      "isNew": true
     },
     {
       "id": "7551a2f7376b",
@@ -1934,27 +1909,6 @@
       "image": "https://img.gamewith.jp/article/thumbnail/rectangle/349741.png?date=1656726276",
       "categories": [
         "guide"
-      ],
-      "series": [
-        "rise"
-      ],
-      "isOfficial": false,
-      "isPR": false,
-      "viaGoogle": false,
-      "sourceKind": "news",
-      "isNew": false
-    },
-    {
-      "id": "bedfdcfcec77",
-      "title": "【モンハンライズ】モンスター一覧｜弱点早見表",
-      "url": "https://gamewith.jp/mhrize/article/show/250249",
-      "host": "gamewith.jp",
-      "source": "GameWith",
-      "summary": "",
-      "publishedAt": "2026-11-29T00:43:08.000Z",
-      "image": "https://img.gamewith.jp/article/thumbnail/rectangle/250249.png?date=1610017057",
-      "categories": [
-        "other"
       ],
       "series": [
         "rise"
