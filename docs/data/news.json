@@ -1,13 +1,13 @@
 {
-  "updatedAt": "2026-12-04T23:00:16.397Z",
+  "updatedAt": "2026-12-04T23:30:16.298Z",
   "site": {
     "title": "モンハン速報",
     "tagline": "モンスターハンター関連のニュースを、あちこちから集めてまとめています。",
     "url": "https://mhmatome.gamelab.website/",
     "contactUrl": "https://docs.google.com/forms/d/e/1FAIpQLSesWyhmZ6sRS_ve-c3X2KqF_wC5PK2TgwgQbTKmnQltSlg5Jw/viewform"
   },
-  "total": 88,
-  "todayCount": 10,
+  "total": 87,
+  "todayCount": 11,
   "categories": [
     {
       "id": "new",
@@ -62,14 +62,14 @@
     {
       "id": "other",
       "label": "その他",
-      "count": 42
+      "count": 41
     }
   ],
   "series": [
     {
       "id": "wilds",
       "label": "ワイルズ",
-      "count": 56
+      "count": 55
     },
     {
       "id": "rise",
@@ -100,7 +100,7 @@
   "sources": [
     {
       "name": "GameWith",
-      "count": 34
+      "count": 33
     },
     {
       "name": "AppBank",
@@ -191,10 +191,6 @@
       "count": 1
     },
     {
-      "name": "SmartNews",
-      "count": 1
-    },
-    {
       "name": "4Gamer.net",
       "count": 1
     },
@@ -212,6 +208,10 @@
     },
     {
       "name": "ニコニコニュース",
+      "count": 1
+    },
+    {
+      "name": "ソニーが基本的に好き。",
       "count": 1
     },
     {
@@ -313,8 +313,8 @@
       "image": "https://www.inside-games.jp/imgs/rss/1815121.jpg",
       "leadSource": "インサイド",
       "publishedAt": "2026-12-04T08:45:03.000Z",
-      "sourceCount": 8,
-      "articleCount": 10,
+      "sourceCount": 7,
+      "articleCount": 9,
       "categories": [
         "collab",
         "goods"
@@ -361,13 +361,6 @@
           "isPR": false
         },
         {
-          "title": "『モンハンワイルズ』Switch 2版が26年12月4日発売 | スマートニュース",
-          "url": "https://news.google.com/rss/articles/CBMiywJBVV95cUxPMnZrSG1zeEVDSzBEdnptYWFJa3N6TERfM2RJMjRmR0lSN05KdnJIR25kdzdlX2NpaTJNLUZubGlWcUxSQnNNQ3BfR2JtLVdCdm1kTXBKZHUxUWNGbkVtNE1uTUJDMVhFNm1YWGxSYnVMODg3dTdPa3JWZWU3Y1cyZWtkalNNNDRNdmhaWHVOQ2FNRlVlemNscXBwOWpxYzFvUkozeTVMOW1UX1dEUGFQT0dSY25mY055amlWdlNjR0NReTVsLUJCZlQ4bFhJRERFU3BYRHNpQ3dadHp2YVpTOVJvUmtnRUt6enlqbzl2OGZDRmU4VnRkUlBOV3p4RVdfT0g3Z0FoX3hsRXlNY2hEWTB0em9XUkctV2NTQzR4eEpwdVhzTV9FT2JoMlFiaUJaU0J3blZTYm9HeEFWMTFMcFMycjlfQ0JlRDJv?oc=5",
-          "source": "SmartNews",
-          "publishedAt": "2026-12-02T20:19:00.000Z",
-          "isPR": false
-        },
-        {
           "title": "オトモアイルーとブービーバードが一緒に冒険！ CHUMS×『モンスターハンターワイルズ』コラボアイテムが12月4日発売",
           "url": "https://nijimen.kusuguru.co.jp/topics/674612",
           "source": "にじめん",
@@ -379,6 +372,13 @@
           "url": "https://www.inside-games.jp/article/img/2026/12/02/191970/1815121.html",
           "source": "インサイド",
           "publishedAt": "2026-12-02T09:40:03.000Z",
+          "isPR": false
+        },
+        {
+          "title": "【モンハンワイルズ】サイドミッション一覧と解放条件【モンスターハンターワイルズ】",
+          "url": "https://gamewith.jp/mhwilds/485962",
+          "source": "GameWith",
+          "publishedAt": "2026-12-02T09:33:13.000Z",
           "isPR": false
         }
       ]
@@ -625,13 +625,34 @@
     }
   ],
   "churn": {
-    "previousAt": "2026-12-04T22:30:27.841Z",
-    "previousCount": 89,
-    "newCount": 0
+    "previousAt": "2026-12-04T23:00:16.397Z",
+    "previousCount": 88,
+    "newCount": 1
   },
   "updateGapMin": 30,
-  "nextUpdateAt": "2026-12-04T23:30:16.397Z",
+  "nextUpdateAt": "2026-12-05T00:00:16.298Z",
   "items": [
+    {
+      "id": "77da0335dfe1",
+      "title": "【アウトランダーズ】ネルギガンテ襲来の進め方と報酬【モンハンアウトランダーズ】",
+      "url": "https://gamewith.jp/mhoutlanders/590065",
+      "host": "gamewith.jp",
+      "source": "GameWith",
+      "summary": "",
+      "publishedAt": "2026-12-04T23:23:07.000Z",
+      "image": "https://img.gamewith.jp/article/thumbnail/rectangle/590065.png?date=1795506964",
+      "categories": [
+        "other"
+      ],
+      "series": [
+        "outlanders"
+      ],
+      "isOfficial": false,
+      "isPR": false,
+      "viaGoogle": false,
+      "sourceKind": "news",
+      "isNew": false
+    },
     {
       "id": "fcfbdfec24c4",
       "title": "「モンスターハンターワイルズ」オンラインくじがSwitch2版の発売を記念して再販売！メガBIGサイズになったオトモアイルーのぬいぐるみなどがラインナップ",
@@ -1223,27 +1244,6 @@
       "isNew": false
     },
     {
-      "id": "77da0335dfe1",
-      "title": "【アウトランダーズ】ネルギガンテ襲来の進め方と報酬【モンハンアウトランダーズ】",
-      "url": "https://gamewith.jp/mhoutlanders/590065",
-      "host": "gamewith.jp",
-      "source": "GameWith",
-      "summary": "",
-      "publishedAt": "2026-12-04T09:46:04.000Z",
-      "image": "https://img.gamewith.jp/article/thumbnail/rectangle/590065.png?date=1795506964",
-      "categories": [
-        "other"
-      ],
-      "series": [
-        "outlanders"
-      ],
-      "isOfficial": false,
-      "isPR": false,
-      "viaGoogle": false,
-      "sourceKind": "news",
-      "isNew": false
-    },
-    {
       "id": "01b344a670ac",
       "title": "全長約45cmのオトモアイルーぬいぐるみが目玉 『モンハンワイルズ』カプくじオンライン再販",
       "url": "https://realsound.jp/tech/2026/12/post-2604404.html",
@@ -1768,7 +1768,7 @@
       "source": "GAME Watch",
       "summary": "",
       "publishedAt": "2026-12-03T15:00:00.000Z",
-      "image": "",
+      "image": "https://game.watch.impress.co.jp/img/gmw/list/2161/006/022.jpg",
       "categories": [
         "other"
       ],
@@ -1789,7 +1789,7 @@
       "source": "GAME Watch",
       "summary": "",
       "publishedAt": "2026-12-03T15:00:00.000Z",
-      "image": "",
+      "image": "https://game.watch.impress.co.jp/img/gmw/list/2161/028/002.jpg",
       "categories": [
         "other"
       ],
@@ -1852,7 +1852,7 @@
       "source": "ワイルズ公式（Steam）",
       "summary": "You must install the latest version of Monster Hunter Wilds in order to play online multiplayer and access downloadable content. Release Date Thursday December…",
       "publishedAt": "2026-12-03T10:00:08.000Z",
-      "image": "https://clan.akamai.steamstatic.com/images/44795648/0b4b74330c432d00d808cace19883d2a6c7d7433.jpg",
+      "image": "https://clan.fastly.steamstatic.com/images/44795648/0b4b74330c432d00d808cace19883d2a6c7d7433.jpg",
       "categories": [
         "update"
       ],
@@ -1897,27 +1897,6 @@
       "image": "https://img.gamewith.jp/article/thumbnail/rectangle/571203.png?date=1794182530",
       "categories": [
         "new"
-      ],
-      "series": [
-        "wilds"
-      ],
-      "isOfficial": false,
-      "isPR": false,
-      "viaGoogle": false,
-      "sourceKind": "news",
-      "isNew": false
-    },
-    {
-      "id": "e08e6c8ea2a8",
-      "title": "【アセンダンス】クシャルダオラの最新情報まとめ【モンハンワイルズ】",
-      "url": "https://gamewith.jp/mhwilds/563104",
-      "host": "gamewith.jp",
-      "source": "GameWith",
-      "summary": "",
-      "publishedAt": "2026-12-03T03:27:07.000Z",
-      "image": "https://img.gamewith.jp/article/thumbnail/rectangle/563104.png?date=1789770630",
-      "categories": [
-        "other"
       ],
       "series": [
         "wilds"
@@ -1999,7 +1978,7 @@
       "source": "ワイルズ公式（Steam）",
       "summary": "The game will undergo maintenance for Update Ver. 1.043 in preparation for the Nintendo Switch 2 launch. Please note that during maintenance, you will be unabl…",
       "publishedAt": "2026-12-03T00:04:52.000Z",
-      "image": "https://clan.akamai.steamstatic.com/images/44795648/469f524b3de1fd27b498705240de8eaff793f69f.png",
+      "image": "https://clan.fastly.steamstatic.com/images/44795648/469f524b3de1fd27b498705240de8eaff793f69f.png",
       "categories": [
         "update"
       ],
@@ -2030,27 +2009,6 @@
       "isOfficial": false,
       "isPR": false,
       "viaGoogle": false,
-      "sourceKind": "news",
-      "isNew": false
-    },
-    {
-      "id": "6949f9d16144",
-      "title": "『モンハンワイルズ』Switch 2版が26年12月4日発売 | スマートニュース",
-      "url": "https://news.google.com/rss/articles/CBMiywJBVV95cUxPMnZrSG1zeEVDSzBEdnptYWFJa3N6TERfM2RJMjRmR0lSN05KdnJIR25kdzdlX2NpaTJNLUZubGlWcUxSQnNNQ3BfR2JtLVdCdm1kTXBKZHUxUWNGbkVtNE1uTUJDMVhFNm1YWGxSYnVMODg3dTdPa3JWZWU3Y1cyZWtkalNNNDRNdmhaWHVOQ2FNRlVlemNscXBwOWpxYzFvUkozeTVMOW1UX1dEUGFQT0dSY25mY055amlWdlNjR0NReTVsLUJCZlQ4bFhJRERFU3BYRHNpQ3dadHp2YVpTOVJvUmtnRUt6enlqbzl2OGZDRmU4VnRkUlBOV3p4RVdfT0g3Z0FoX3hsRXlNY2hEWTB0em9XUkctV2NTQzR4eEpwdVhzTV9FT2JoMlFiaUJaU0J3blZTYm9HeEFWMTFMcFMycjlfQ0JlRDJv?oc=5",
-      "host": "smartnews.com",
-      "source": "SmartNews",
-      "summary": "",
-      "publishedAt": "2026-12-02T20:19:00.000Z",
-      "image": "",
-      "categories": [
-        "other"
-      ],
-      "series": [
-        "wilds"
-      ],
-      "isOfficial": false,
-      "isPR": false,
-      "viaGoogle": true,
       "sourceKind": "news",
       "isNew": false
     },
@@ -2263,6 +2221,27 @@
       "viaGoogle": false,
       "sourceKind": "news",
       "isNew": false
+    },
+    {
+      "id": "4aca77857e9d",
+      "title": "PS5本体・PS Portalの購入で『モンスターハンターワイルズ』が998円になる80%OFFクーポンプレゼントを12月3日(木)から開始。",
+      "url": "https://kunkoku.jp/ps5-psportal-mhwilds.html",
+      "host": "kunkoku.jp",
+      "source": "ソニーが基本的に好き。",
+      "summary": "",
+      "publishedAt": "2026-12-02T10:03:36.000Z",
+      "image": "https://kunkoku.jp/wp-content/uploads/2026/12/261201m01.jpg",
+      "categories": [
+        "other"
+      ],
+      "series": [
+        "wilds"
+      ],
+      "isOfficial": false,
+      "isPR": false,
+      "viaGoogle": false,
+      "sourceKind": "news",
+      "isNew": true
     },
     {
       "id": "f021da8da107",
