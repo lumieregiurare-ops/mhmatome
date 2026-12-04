@@ -1,18 +1,18 @@
 {
-  "updatedAt": "2026-12-04T09:00:19.007Z",
+  "updatedAt": "2026-12-04T09:30:16.308Z",
   "site": {
     "title": "モンハン速報",
     "tagline": "モンスターハンター関連のニュースを、あちこちから集めてまとめています。",
     "url": "https://mhmatome.gamelab.website/",
     "contactUrl": "https://docs.google.com/forms/d/e/1FAIpQLSesWyhmZ6sRS_ve-c3X2KqF_wC5PK2TgwgQbTKmnQltSlg5Jw/viewform"
   },
-  "total": 8,
-  "todayCount": 6,
+  "total": 93,
+  "todayCount": 50,
   "categories": [
     {
       "id": "new",
       "label": "新作・発表",
-      "count": 1
+      "count": 8
     },
     {
       "id": "update",
@@ -22,17 +22,17 @@
     {
       "id": "event",
       "label": "イベント・クエスト",
-      "count": 0
+      "count": 3
     },
     {
       "id": "collab",
       "label": "コラボ",
-      "count": 1
+      "count": 9
     },
     {
       "id": "goods",
       "label": "グッズ・フィギュア",
-      "count": 1
+      "count": 7
     },
     {
       "id": "media",
@@ -42,7 +42,7 @@
     {
       "id": "guide",
       "label": "攻略・データ",
-      "count": 0
+      "count": 23
     },
     {
       "id": "sale",
@@ -57,19 +57,19 @@
     {
       "id": "sales",
       "label": "売上・記録",
-      "count": 0
+      "count": 1
     },
     {
       "id": "other",
       "label": "その他",
-      "count": 3
+      "count": 44
     }
   ],
   "series": [
     {
       "id": "wilds",
       "label": "ワイルズ",
-      "count": 7
+      "count": 61
     },
     {
       "id": "rise",
@@ -84,7 +84,7 @@
     {
       "id": "now",
       "label": "Now",
-      "count": 0
+      "count": 3
     },
     {
       "id": "stories",
@@ -94,16 +94,44 @@
     {
       "id": "outlanders",
       "label": "アウトランダーズ",
-      "count": 0
+      "count": 21
     }
   ],
   "sources": [
     {
+      "name": "GameWith",
+      "count": 33
+    },
+    {
+      "name": "Yahoo!ニュース",
+      "count": 7
+    },
+    {
+      "name": "AppBank",
+      "count": 4
+    },
+    {
+      "name": "Gamer",
+      "count": 4
+    },
+    {
       "name": "インサイド",
-      "count": 2
+      "count": 3
+    },
+    {
+      "name": "PR TIMES",
+      "count": 3
+    },
+    {
+      "name": "GAME Watch",
+      "count": 3
     },
     {
       "name": "4Gamer",
+      "count": 2
+    },
+    {
+      "name": "電ファミニコゲーマー",
       "count": 2
     },
     {
@@ -111,23 +139,598 @@
       "count": 2
     },
     {
+      "name": "ファミ通",
+      "count": 2
+    },
+    {
+      "name": "Dellows News",
+      "count": 2
+    },
+    {
+      "name": "Excite エキサイト",
+      "count": 2
+    },
+    {
+      "name": "Nintendo Switch 情報ブログ",
+      "count": 1
+    },
+    {
+      "name": "https://kabu-ir.com/",
+      "count": 1
+    },
+    {
+      "name": "ニコニコニュース",
+      "count": 1
+    },
+    {
       "name": "Game*Spark",
       "count": 1
     },
     {
-      "name": "電ファミニコゲーマー",
+      "name": "Hypebeast",
+      "count": 1
+    },
+    {
+      "name": "au Webポータル",
+      "count": 1
+    },
+    {
+      "name": "財経新聞",
+      "count": 1
+    },
+    {
+      "name": "Nintendo",
+      "count": 1
+    },
+    {
+      "name": "ｄメニューニュース",
+      "count": 1
+    },
+    {
+      "name": "共同通信PRワイヤー",
+      "count": 1
+    },
+    {
+      "name": "SmartNews",
+      "count": 1
+    },
+    {
+      "name": "4Gamer.net",
+      "count": 1
+    },
+    {
+      "name": "電撃オンライン",
+      "count": 1
+    },
+    {
+      "name": "ASCII.jp",
+      "count": 1
+    },
+    {
+      "name": "にじめん",
+      "count": 1
+    },
+    {
+      "name": "玩具人 TOY PEOPLE",
+      "count": 1
+    },
+    {
+      "name": "Infoseek",
+      "count": 1
+    },
+    {
+      "name": "ソニーが基本的に好き。",
+      "count": 1
+    },
+    {
+      "name": "Saiga NAK",
+      "count": 1
+    },
+    {
+      "name": "ライフハッカー",
+      "count": 1
+    },
+    {
+      "name": "게임메카",
+      "count": 1
+    },
+    {
+      "name": "宣伝会議",
+      "count": 1
+    },
+    {
+      "name": "ソニーショップ テックスタッフ",
+      "count": 1
+    },
+    {
+      "name": "ガジェット通信",
       "count": 1
     }
   ],
-  "topics": [],
+  "topics": [
+    {
+      "id": "526056ae0651",
+      "title": "Nintendo Switch 2版「モンスターハンターワイルズ」，本日発売。携帯モードとTVモードに対応し，いつでもどこでも楽しめる",
+      "summary": "カプコンは本日（2026年12月4日），NintendoSwitch2版「モンスターハンターワイルズ」を発売した。今回発売されたSwitch2版は，ゲーム機本体を持ち運び，好きな場所で遊べる携帯モードと，テレビにつないで遊ぶTVモードがサポートされ，さまざまなスタイルでゲームを楽しめる。",
+      "url": "https://www.4gamer.net/games/014/G101402/20261204038/",
+      "image": "https://www.4gamer.net/games/014/G101402/20261204038/SS/019.jpg",
+      "leadSource": "4Gamer",
+      "publishedAt": "2026-12-04T08:42:58.000Z",
+      "sourceCount": 8,
+      "articleCount": 8,
+      "categories": [
+        "other"
+      ],
+      "keywords": [
+        "モンスターハンターワイルズ",
+        "発売",
+        "ローカル"
+      ],
+      "articles": [
+        {
+          "title": "カプコン、「モンスターハンターワイルズ」のＳｗｉｔｃｈ ２版を発売、最大４人のローカル通信に対応 - https://kabu-ir.com/",
+          "url": "https://kabu-ir.com/article/522203808.html",
+          "source": "https://kabu-ir.com/",
+          "publishedAt": "2026-12-04T08:20:34.000Z",
+          "isPR": false
+        },
+        {
+          "title": "Switch 2版「モンスターハンターワイルズ」が発売！最大4人のローカル通信や携帯モードなどさまざまなスタイルで狩りを楽しもう",
+          "url": "https://www.gamer.ne.jp/news/202612040035/",
+          "source": "Gamer",
+          "publishedAt": "2026-12-04T06:26:00.000Z",
+          "isPR": false
+        },
+        {
+          "title": "ローカル通信マルチプレイにも対応！『モンスターハンターワイルズ』Switch2版が発売！",
+          "url": "https://gamewith.jp/gamedb/10569/articles/66773",
+          "source": "GameWith",
+          "publishedAt": "2026-12-04T05:49:09.000Z",
+          "isPR": false
+        },
+        {
+          "title": "Nintendo Switch 2 版『モンスターハンターワイルズ』が本日12月4日（金）に発売。「ローカル通信」で近くの人と最大4人でマルチプレイなど様々なプレイスタイルを楽しもう！",
+          "url": "https://prtimes.jp/main/html/rd/p/000006197.000013450.html",
+          "source": "PR TIMES",
+          "publishedAt": "2026-12-04T05:41:39.000Z",
+          "isPR": true
+        },
+        {
+          "title": "Nintendo Switch 2 で新たな狩猟の世界へ。『モンスターハンターワイルズ』が本日発売。",
+          "url": "https://www.nintendo.com/jp/topics/article/b62a634b-97db-47ca-af94-5dd83b650bcb",
+          "source": "Nintendo",
+          "publishedAt": "2026-12-04T01:06:00.000Z",
+          "isPR": false
+        },
+        {
+          "title": "「モンスターハンターワイルズ」Switch2版が本日発売。いつでもどこでもハンティングアクションが楽しめる",
+          "url": "https://game.watch.impress.co.jp/docs/news/2161006.html",
+          "source": "GAME Watch",
+          "publishedAt": "2026-12-03T15:00:00.000Z",
+          "isPR": false
+        },
+        {
+          "title": "Switch2版『モンハンワイルズ』は買い？ 快適さや画質を検証。ローカル通信にも注目",
+          "url": "https://dengekionline.com/article/202612/95908",
+          "source": "電撃オンライン",
+          "publishedAt": "2026-12-02T15:00:00.000Z",
+          "isPR": false
+        }
+      ]
+    },
+    {
+      "id": "077a6e16f609",
+      "title": "『モンハンワイルズ』オンラインくじが12月4日より再販売！約45cmの「オトモアイルー」ぬいぐるみや簡易キャンプ型きんちゃくなどラインナップ",
+      "summary": "S賞には全長約45cmの「カプころんメガBIGぬいぐるみ オトモアイルー（ワイルズ）」がラインナップされており、10連セットは1回分お得に購入できます。",
+      "url": "https://www.inside-games.jp/article/2026/12/04/192102.html",
+      "image": "https://www.inside-games.jp/imgs/rss/1816424.png",
+      "leadSource": "インサイド",
+      "publishedAt": "2026-12-04T09:20:02.000Z",
+      "sourceCount": 7,
+      "articleCount": 14,
+      "categories": [
+        "goods",
+        "other"
+      ],
+      "keywords": [
+        "ワイルズ",
+        "モンハンワイルズ",
+        "モンスターハンターワイルズ"
+      ],
+      "articles": [
+        {
+          "title": "「モンスターハンターワイルズ」オンラインくじがSwitch2版の発売を記念して再販売！メガBIGサイズになったオトモアイルーのぬいぐるみなどがラインナップ",
+          "url": "https://www.gamer.ne.jp/news/202612040044/",
+          "source": "Gamer",
+          "publishedAt": "2026-12-04T08:14:13.000Z",
+          "isPR": false
+        },
+        {
+          "title": "大好評を博した『モンスターハンターワイルズ』オンラインくじが、Nintendo Switch(TM)2",
+          "url": "https://news.nicovideo.jp/watch/nw20086274?news_ref",
+          "source": "ニコニコニュース",
+          "publishedAt": "2026-12-04T07:45:25.000Z",
+          "isPR": false
+        },
+        {
+          "title": "Nintendo Switch 2版「モンスターハンターワイルズ」が発売！本体を持ち寄って仲間と一狩りいこう",
+          "url": "https://article.auone.jp/7979d323-4fac-4309-bb09-2f5d491fc481",
+          "source": "au Webポータル",
+          "publishedAt": "2026-12-04T03:34:23.000Z",
+          "isPR": false
+        },
+        {
+          "title": "画像ページ[2/14] 『モンハンワイルズ』オンラインくじがSwitch 2版発売記念で再販売、S賞はメガBIGアイルーぬいぐるみ",
+          "url": "https://news.denfaminicogamer.jp/news/2612042u/attachment/sub2-4825",
+          "source": "電ファミニコゲーマー",
+          "publishedAt": "2026-12-04T02:52:06.000Z",
+          "isPR": false
+        },
+        {
+          "title": "『モンハンワイルズ』全長約45cmの“メガBIG”オトモアイルーぬいぐるみが当たるオンラインくじがSwitch 2版発売を記念して再販。「簡易キャンプ型きんちゃく」など作中アイテムを模した全21種",
+          "url": "https://news.denfaminicogamer.jp/news/2612042u",
+          "source": "電ファミニコゲーマー",
+          "publishedAt": "2026-12-04T02:46:53.000Z",
+          "isPR": false
+        },
+        {
+          "title": "【モンハンワイルズ】Switch2版の発売日と最新情報｜クロスプレイはできる？【モンスターハンターワイルズ】",
+          "url": "https://gamewith.jp/mhwilds/563066",
+          "source": "GameWith",
+          "publishedAt": "2026-12-03T19:49:11.000Z",
+          "isPR": false
+        },
+        {
+          "title": "【モンハンワイルズ】序盤体験版のはどこまで遊べる？引き継ぎ方法【モンスターハンターワイルズ】",
+          "url": "https://gamewith.jp/mhwilds/571203",
+          "source": "GameWith",
+          "publishedAt": "2026-12-03T04:38:12.000Z",
+          "isPR": false
+        },
+        {
+          "title": "【アセンダンス】クシャルダオラの最新情報まとめ【モンハンワイルズ】",
+          "url": "https://gamewith.jp/mhwilds/563104",
+          "source": "GameWith",
+          "publishedAt": "2026-12-03T03:27:07.000Z",
+          "isPR": false
+        }
+      ]
+    },
+    {
+      "id": "ced85e520ef4",
+      "title": "『モンハンワイルズ』がアウトドアブランド「CHUMS」とコラボ！可愛らしいデザインに注目",
+      "summary": "アウトドア・カジュアルブランド「CHUMS（チャムス）」と『モンスターハンターワイルズ』のコラボアイテムが発売！",
+      "url": "https://www.inside-games.jp/article/2026/12/04/192097.html",
+      "image": "https://www.inside-games.jp/imgs/rss/1815121.jpg",
+      "leadSource": "インサイド",
+      "publishedAt": "2026-12-04T08:45:03.000Z",
+      "sourceCount": 7,
+      "articleCount": 8,
+      "categories": [
+        "collab",
+        "goods"
+      ],
+      "keywords": [
+        "chums",
+        "コラボ",
+        "モンスターハンターワイルズ"
+      ],
+      "articles": [
+        {
+          "title": "『モンスターハンターワイルズ』とのコラボレーション「CHUMS xモンスターハンターワイルズ」",
+          "url": "https://prtimes.jp/main/html/rd/p/000000084.000130313.html",
+          "source": "PR TIMES",
+          "publishedAt": "2026-12-04T05:25:08.000Z",
+          "isPR": true
+        },
+        {
+          "title": "CHUMS が『モンスターハンターワイルズ』とコラボ ── ブービーバードとアイルーを描いた全8型",
+          "url": "https://hypebeast.com/jp/2026/12/chums-monster-hunter-wilds-collaboration-info",
+          "source": "Hypebeast",
+          "publishedAt": "2026-12-04T03:36:45.000Z",
+          "isPR": false
+        },
+        {
+          "title": "CHUMS×『モンスターハンターワイルズ』コラボが登場！ Tシャツやパーカーなど全8種が12月4日発売",
+          "url": "https://www.appbank.net/2026/12/04/iphone-news/3187428.php",
+          "source": "AppBank",
+          "publishedAt": "2026-12-04T02:14:46.000Z",
+          "isPR": false
+        },
+        {
+          "title": "『モンスターハンターワイルズ』とCHUMSがコラボ ブービーバードとオトモアイルーが共演（リアルサウンド）",
+          "url": "https://news.yahoo.co.jp/articles/5e4733023df2b5612479556b79189b519bb79db9",
+          "source": "Yahoo!ニュース",
+          "publishedAt": "2026-12-03T05:00:36.000Z",
+          "isPR": false
+        },
+        {
+          "title": "『モンハンワイルズ』Switch 2版が26年12月4日発売 | スマートニュース",
+          "url": "https://news.google.com/rss/articles/CBMiywJBVV95cUxPMnZrSG1zeEVDSzBEdnptYWFJa3N6TERfM2RJMjRmR0lSN05KdnJIR25kdzdlX2NpaTJNLUZubGlWcUxSQnNNQ3BfR2JtLVdCdm1kTXBKZHUxUWNGbkVtNE1uTUJDMVhFNm1YWGxSYnVMODg3dTdPa3JWZWU3Y1cyZWtkalNNNDRNdmhaWHVOQ2FNRlVlemNscXBwOWpxYzFvUkozeTVMOW1UX1dEUGFQT0dSY25mY055amlWdlNjR0NReTVsLUJCZlQ4bFhJRERFU3BYRHNpQ3dadHp2YVpTOVJvUmtnRUt6enlqbzl2OGZDRmU4VnRkUlBOV3p4RVdfT0g3Z0FoX3hsRXlNY2hEWTB0em9XUkctV2NTQzR4eEpwdVhzTV9FT2JoMlFiaUJaU0J3blZTYm9HeEFWMTFMcFMycjlfQ0JlRDJv?oc=5",
+          "source": "SmartNews",
+          "publishedAt": "2026-12-02T20:19:00.000Z",
+          "isPR": false
+        },
+        {
+          "title": "オトモアイルーとブービーバードが一緒に冒険！ CHUMS×『モンスターハンターワイルズ』コラボアイテムが12月4日発売",
+          "url": "https://nijimen.kusuguru.co.jp/topics/674612",
+          "source": "にじめん",
+          "publishedAt": "2026-12-02T13:39:00.000Z",
+          "isPR": false
+        },
+        {
+          "title": "『モンハンワイルズ』がアウトドアブランド「CHUMS」とコラボ！ブービーバード＆オトモアイルーがセクレトに乗って冒険へ",
+          "url": "https://news.yahoo.co.jp/articles/51ad55156541092d2c89f8e9394f174ddedb2d67",
+          "source": "Yahoo!ニュース",
+          "publishedAt": "2026-12-02T09:40:03.000Z",
+          "isPR": false
+        }
+      ]
+    },
+    {
+      "id": "dca41844eab0",
+      "title": "CAPCOM STOREに『モンスターハンターワイルズ』のモンスター＆アーティア武器キーホルダー登場！ 狩りの相棒をいつでも持ち歩こう",
+      "summary": "",
+      "url": "https://www.toy-people.com/jp/?p",
+      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261202-00000024-isd-000-1-view.jpg?exp=10800",
+      "leadSource": "玩具人 TOY PEOPLE",
+      "publishedAt": "2026-12-02T13:06:28.000Z",
+      "sourceCount": 5,
+      "articleCount": 5,
+      "categories": [
+        "other",
+        "new"
+      ],
+      "keywords": [
+        "モンスター",
+        "キーホルダー",
+        "モンスターハンターワイルズ"
+      ],
+      "articles": [
+        {
+          "title": "「モンスターハンターワイルズ」の新作キーホルダーが登場！モンスターアイコンやアーティア武器をモチーフにした全20種",
+          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5mV1hGZFYtbzAwWVdWVTJDdTZUV3JWeUEtWmRNdFlzc0IyaGtwS0hQLUVDZHFNRXphOUc5ZnFnLS1NMHZpZlhpT2VLaHBQajRqcjdya2M5Y1RKMlloQ1dlaG1kamdRaWtWWTljWXM1YmJQMjlJdy1UaNIBfkFVX3lxTFBaZndhY01PM1hrcE9pOGZ3a2RDMzBQa09zVmgtdU5HS1hRNVBiYzBjb1RQZWFtVFRxel8teEdmVjc0b01hQ3ZEaDVnY25hTlRINEhhbmNCZWROd1ZnRXZ1NnY5YzlrTi1OdUhhNVBfVHNwUzZRTWNDUTVnTFEtZw?oc=5",
+          "source": "Saiga NAK",
+          "publishedAt": "2026-12-02T08:40:47.000Z",
+          "isPR": false
+        },
+        {
+          "title": "『モンハンワイルズ』新作キーホルダーがクール！モンスターアイコン全6種、アーティア武器全14種がラインナップ（インサイド）",
+          "url": "https://news.yahoo.co.jp/articles/903271d959256f98f019ffc9333b58f95a9f22d4",
+          "source": "Yahoo!ニュース",
+          "publishedAt": "2026-12-02T07:15:02.000Z",
+          "isPR": false
+        },
+        {
+          "title": "モンスターと武器、その存在感を手元に。『モンスターハンターワイルズ』より、新作キーホルダーグッズが登場！",
+          "url": "http://www.excite.co.jp/news/article/Prtimes_2026-12-02-13450-6189/",
+          "source": "Excite エキサイト",
+          "publishedAt": "2026-12-02T03:15:00.000Z",
+          "isPR": false
+        },
+        {
+          "title": "モンスターハンターワイルズのキーホルダー、12月から発売",
+          "url": "https://news.dellows.jp/1477631/",
+          "source": "Dellows News",
+          "publishedAt": "2026-12-02T02:00:03.000Z",
+          "isPR": false
+        }
+      ]
+    },
+    {
+      "id": "c54329754f89",
+      "title": "『モンハンNow』シーズン12が12月17日開幕！ タマミツネ希少種やエスピナス、新機能「装備マスタリー」が登場",
+      "summary": "",
+      "url": "https://www.appbank.net/2026/12/03/game/3186768.php",
+      "image": "https://www.appbank.net/wp-content/uploads/2026/12/press-1a22cacaf9a7-img001-key-visual-69a1844109465691_261201_22_30_jst_season12_wave1_content_update_kv-762728c511.webp",
+      "leadSource": "AppBank",
+      "publishedAt": "2026-12-02T22:40:35.000Z",
+      "sourceCount": 4,
+      "articleCount": 4,
+      "categories": [
+        "guide",
+        "other"
+      ],
+      "keywords": [
+        "now",
+        "シーズン",
+        "タマミツネ"
+      ],
+      "articles": [
+        {
+          "title": "タマミツネ希少種登場、モンスターハンター Now シーズン12予告",
+          "url": "https://www.gamemeca.com/ja/mv.php?gid",
+          "source": "게임메카",
+          "publishedAt": "2026-12-02T07:15:46.000Z",
+          "isPR": false
+        },
+        {
+          "title": "『モンハンNow』タマミツネ希少種襲来!! ディノバルド亜種や次元変異エスピナスなどが登場するシーズン12モンスターガイド",
+          "url": "https://getnews.jp/archives/3759132",
+          "source": "ガジェット通信",
+          "publishedAt": "2026-12-01T14:00:03.000Z",
+          "isPR": false
+        },
+        {
+          "title": "「モンスターハンターNow」シーズン12「狐火躍る妖しきムーンライト」が12月17日より開幕！タマミツネ希少種、ダイミョウザザミ、ディノバルド亜種が初登場",
+          "url": "https://www.gamer.ne.jp/news/202612010055/",
+          "source": "Gamer",
+          "publishedAt": "2026-12-01T13:30:00.000Z",
+          "isPR": false
+        }
+      ]
+    },
+    {
+      "id": "914b588a5223",
+      "title": "ソニー、PS5本体やPS Portal購入で「モンハンワイルズ」が“千円以下”で買えるキャンペーン 大型アプデ配信前に呼び込み",
+      "summary": "",
+      "url": "https://news.infoseek.co.jp/amp/article/otakulab_216256/",
+      "image": "https://media.image.infoseek.co.jp/isnews/photos/otakulab/otakulab_216256_0-enlarge.jpg",
+      "leadSource": "Infoseek",
+      "publishedAt": "2026-12-02T12:01:33.000Z",
+      "sourceCount": 4,
+      "articleCount": 4,
+      "categories": [
+        "event",
+        "other"
+      ],
+      "keywords": [
+        "購入",
+        "ps5",
+        "portal"
+      ],
+      "articles": [
+        {
+          "title": "PS5本体・PS Portalの購入で『モンスターハンターワイルズ』が998円になる80%OFFクーポンプレゼントを12月3日(木)から開始。",
+          "url": "https://kunkoku.jp/ps5-psportal-mhwilds.html",
+          "source": "ソニーが基本的に好き。",
+          "publishedAt": "2026-12-02T10:03:36.000Z",
+          "isPR": false
+        },
+        {
+          "title": "Switch 2版『モンハンワイルズ』が来週発売、事前購入で14%OFF",
+          "url": "https://www.lifehacker.jp/article/2611-switch2-mh-wilds-sale/",
+          "source": "ライフハッカー",
+          "publishedAt": "2026-12-02T08:00:00.000Z",
+          "isPR": false
+        },
+        {
+          "title": "PS5やPlayStation Portal購入で『モンスターハンターワイルズ』が80％OFF！ 12月3日からキャンペーン開催",
+          "url": "https://tecstaff.jp/2026-12-2-ps5-psportal-mhw-campaign.html",
+          "source": "ソニーショップ テックスタッフ",
+          "publishedAt": "2026-12-02T04:26:26.000Z",
+          "isPR": false
+        }
+      ]
+    },
+    {
+      "id": "e516e7b0e3bf",
+      "title": "『Nintendo Switch 2（日本語・国内専用） モンスターハンターワイルズ セット』が発売開始！",
+      "summary": "",
+      "url": "https://ninten-switch.com/monster-hunter-w-set-for-switch-2-hanbai",
+      "image": "https://ninten-switch.com/wp-content/uploads/2026/09/monster-hunter-w-set-for-switch-2-yoyaku1.png",
+      "leadSource": "Nintendo Switch 情報ブログ",
+      "publishedAt": "2026-12-04T08:34:48.000Z",
+      "sourceCount": 2,
+      "articleCount": 2,
+      "categories": [
+        "other"
+      ],
+      "keywords": [
+        "セット",
+        "日本語",
+        "国内専用"
+      ],
+      "articles": [
+        {
+          "title": "「Nintendo Switch 2（日本語・国内専用）」と「モンハンワイルズ」のセットが本日発売（GAME Watch）",
+          "url": "https://news.yahoo.co.jp/articles/71f1f5cf56a048a13c48829fb100d1e0d3d7d920",
+          "source": "Yahoo!ニュース",
+          "publishedAt": "2026-12-03T15:00:00.000Z",
+          "isPR": false
+        }
+      ]
+    },
+    {
+      "id": "197d12eee359",
+      "title": "「アイルーのクレープ屋さん」に新作クレープが12月4日から登場！「モンハンワイルズ」のヌ・エグドラがモチーフに（Saiga NAK）",
+      "summary": "",
+      "url": "https://topics.smt.docomo.ne.jp/article/funglr_games/trend/funglr_games-202612342099",
+      "image": "https://img.topics.smt.news.goo.ne.jp/picture/funglr_games/m_funglr_games-202612342099.jpg",
+      "leadSource": "ｄメニューニュース",
+      "publishedAt": "2026-12-03T22:53:20.000Z",
+      "sourceCount": 2,
+      "articleCount": 2,
+      "categories": [
+        "new",
+        "other"
+      ],
+      "keywords": [
+        "モンハンワイルズ",
+        "アイルー",
+        "クレープ"
+      ],
+      "articles": [
+        {
+          "title": "『モンハンワイルズ』の黒い炎「ヌ・エグドラ」がクレープに！ アイルーのクレープ屋さんで12月4日発売",
+          "url": "https://www.appbank.net/2026/12/03/casual-food/3187172.php",
+          "source": "AppBank",
+          "publishedAt": "2026-12-03T14:08:09.000Z",
+          "isPR": false
+        }
+      ]
+    }
+  ],
   "churn": {
-    "previousAt": "2026-12-04T08:30:16.210Z",
-    "previousCount": 87,
-    "newCount": 2
+    "previousAt": "2026-12-04T09:00:19.007Z",
+    "previousCount": 8,
+    "newCount": 85
   },
   "updateGapMin": 30,
-  "nextUpdateAt": "2026-12-04T09:30:19.007Z",
+  "nextUpdateAt": "2026-12-04T10:00:16.308Z",
   "items": [
+    {
+      "id": "077a6e16f609",
+      "title": "『モンハンワイルズ』オンラインくじが12月4日より再販売！約45cmの「オトモアイルー」ぬいぐるみや簡易キャンプ型きんちゃくなどラインナップ",
+      "url": "https://www.inside-games.jp/article/2026/12/04/192102.html",
+      "host": "inside-games.jp",
+      "source": "インサイド",
+      "summary": "S賞には全長約45cmの「カプころんメガBIGぬいぐるみ オトモアイルー（ワイルズ）」がラインナップされており、10連セットは1回分お得に購入できます。",
+      "publishedAt": "2026-12-04T09:20:02.000Z",
+      "image": "https://www.inside-games.jp/imgs/rss/1816424.png",
+      "categories": [
+        "goods"
+      ],
+      "series": [
+        "wilds"
+      ],
+      "isOfficial": false,
+      "isPR": false,
+      "viaGoogle": false,
+      "sourceKind": "news",
+      "isNew": true
+    },
+    {
+      "id": "d4aae8c2bbe6",
+      "title": "カプコンTV!!がSwitch 2版『モンハンワイルズ』発売前特集！ 三人称とザ・たっちが12月3日出演",
+      "url": "https://www.appbank.net/2026/12/04/game/3188584.php",
+      "host": "appbank.net",
+      "source": "AppBank",
+      "summary": "",
+      "publishedAt": "2026-12-04T09:15:22.000Z",
+      "image": "https://www.appbank.net/wp-content/uploads/2026/12/20261203_113359_636_01.webp",
+      "categories": [
+        "other"
+      ],
+      "series": [
+        "wilds"
+      ],
+      "isOfficial": false,
+      "isPR": false,
+      "viaGoogle": false,
+      "sourceKind": "news",
+      "isNew": true
+    },
+    {
+      "id": "01cc21007b75",
+      "title": "バンタン文化祭 2026×「モンスターハンター」初コラボで来場者数は前年比140％以上に―回遊型の謎解きやモンハン飯、全校コンペのTシャツが全国5校で展開",
+      "url": "https://www.gamer.ne.jp/news/202612040050/",
+      "host": "gamer.ne.jp",
+      "source": "Gamer",
+      "summary": "",
+      "publishedAt": "2026-12-04T08:47:00.000Z",
+      "image": "",
+      "categories": [
+        "collab",
+        "goods"
+      ],
+      "series": [],
+      "isOfficial": false,
+      "isPR": false,
+      "viaGoogle": false,
+      "sourceKind": "news",
+      "isNew": true
+    },
     {
       "id": "ced85e520ef4",
       "title": "『モンハンワイルズ』がアウトドアブランド「CHUMS」とコラボ！可愛らしいデザインに注目",
@@ -147,7 +750,7 @@
       "isPR": false,
       "viaGoogle": false,
       "sourceKind": "news",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "526056ae0651",
@@ -158,6 +761,130 @@
       "summary": "カプコンは本日（2026年12月4日），NintendoSwitch2版「モンスターハンターワイルズ」を発売した。今回発売されたSwitch2版は，ゲーム機本体を持ち運び，好きな場所で遊べる携帯モードと，テレビにつないで遊ぶTVモードがサポートされ，さまざまなスタイルでゲームを楽しめる。",
       "publishedAt": "2026-12-04T08:42:58.000Z",
       "image": "https://www.4gamer.net/games/014/G101402/20261204038/SS/019.jpg",
+      "categories": [
+        "other"
+      ],
+      "series": [
+        "wilds"
+      ],
+      "isOfficial": false,
+      "isPR": false,
+      "viaGoogle": false,
+      "sourceKind": "news",
+      "isNew": false
+    },
+    {
+      "id": "e516e7b0e3bf",
+      "title": "『Nintendo Switch 2（日本語・国内専用） モンスターハンターワイルズ セット』が発売開始！",
+      "url": "https://ninten-switch.com/monster-hunter-w-set-for-switch-2-hanbai",
+      "host": "ninten-switch.com",
+      "source": "Nintendo Switch 情報ブログ",
+      "summary": "",
+      "publishedAt": "2026-12-04T08:34:48.000Z",
+      "image": "https://ninten-switch.com/wp-content/uploads/2026/09/monster-hunter-w-set-for-switch-2-yoyaku1.png",
+      "categories": [
+        "other"
+      ],
+      "series": [
+        "wilds"
+      ],
+      "isOfficial": false,
+      "isPR": false,
+      "viaGoogle": false,
+      "sourceKind": "news",
+      "isNew": true
+    },
+    {
+      "id": "f9dbef7a2b38",
+      "title": "カプコン、「モンスターハンターワイルズ」のＳｗｉｔｃｈ ２版を発売、最大４人のローカル通信に対応 - https://kabu-ir.com/",
+      "url": "https://kabu-ir.com/article/522203808.html",
+      "host": "kabu-ir.com",
+      "source": "https://kabu-ir.com/",
+      "summary": "",
+      "publishedAt": "2026-12-04T08:20:34.000Z",
+      "image": "",
+      "categories": [
+        "other"
+      ],
+      "series": [
+        "wilds"
+      ],
+      "isOfficial": false,
+      "isPR": false,
+      "viaGoogle": false,
+      "sourceKind": "news",
+      "isNew": true
+    },
+    {
+      "id": "fcfbdfec24c4",
+      "title": "「モンスターハンターワイルズ」オンラインくじがSwitch2版の発売を記念して再販売！メガBIGサイズになったオトモアイルーのぬいぐるみなどがラインナップ",
+      "url": "https://www.gamer.ne.jp/news/202612040044/",
+      "host": "gamer.ne.jp",
+      "source": "Gamer",
+      "summary": "",
+      "publishedAt": "2026-12-04T08:14:13.000Z",
+      "image": "",
+      "categories": [
+        "goods"
+      ],
+      "series": [
+        "wilds"
+      ],
+      "isOfficial": false,
+      "isPR": false,
+      "viaGoogle": false,
+      "sourceKind": "news",
+      "isNew": true
+    },
+    {
+      "id": "820def1a7209",
+      "title": "【アウトランダーズ】序盤の効率的な進め方【モンハンアウトランダーズ】",
+      "url": "https://gamewith.jp/mhoutlanders/531932",
+      "host": "gamewith.jp",
+      "source": "GameWith",
+      "summary": "",
+      "publishedAt": "2026-12-04T08:09:52.000Z",
+      "image": "https://img.gamewith.jp/article/thumbnail/rectangle/531932.png?date=1789010047",
+      "categories": [
+        "guide"
+      ],
+      "series": [
+        "outlanders"
+      ],
+      "isOfficial": false,
+      "isPR": false,
+      "viaGoogle": false,
+      "sourceKind": "news",
+      "isNew": true
+    },
+    {
+      "id": "7358f5d91238",
+      "title": "あまりの威力に“ぶっ壊れ”の声も…歴代『モンハン』使って驚いた「強力すぎた武器」たち（ふたまん＋）",
+      "url": "https://news.yahoo.co.jp/articles/de78c56814867e280a17a58a0259925f3e4592ee",
+      "host": "news.yahoo.co.jp",
+      "source": "Yahoo!ニュース",
+      "summary": "",
+      "publishedAt": "2026-12-04T08:00:32.000Z",
+      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261204-00132782-futaman-000-1-view.jpg?exp=10800",
+      "categories": [
+        "other"
+      ],
+      "series": [],
+      "isOfficial": false,
+      "isPR": false,
+      "viaGoogle": false,
+      "sourceKind": "news",
+      "isNew": true
+    },
+    {
+      "id": "d6347b1193ef",
+      "title": "大好評を博した『モンスターハンターワイルズ』オンラインくじが、Nintendo Switch(TM)2",
+      "url": "https://news.nicovideo.jp/watch/nw20086274?news_ref",
+      "host": "news.nicovideo.jp",
+      "source": "ニコニコニュース",
+      "summary": "",
+      "publishedAt": "2026-12-04T07:45:25.000Z",
+      "image": "",
       "categories": [
         "other"
       ],
@@ -192,6 +919,300 @@
       "isNew": false
     },
     {
+      "id": "c2e889543125",
+      "title": "【アウトランダーズ】絵装の厳選方法とおすすめ効果【モンハンアウトランダーズ】",
+      "url": "https://gamewith.jp/mhoutlanders/575851",
+      "host": "gamewith.jp",
+      "source": "GameWith",
+      "summary": "",
+      "publishedAt": "2026-12-04T07:42:05.000Z",
+      "image": "https://img.gamewith.jp/article/thumbnail/rectangle/575851.png?date=1789454673",
+      "categories": [
+        "guide"
+      ],
+      "series": [
+        "outlanders"
+      ],
+      "isOfficial": false,
+      "isPR": false,
+      "viaGoogle": false,
+      "sourceKind": "news",
+      "isNew": true
+    },
+    {
+      "id": "dcc60bf853dc",
+      "title": "【アウトランダーズ】スティリアの評価とおすすめ最強装備・編成【モンハンアウトランダーズ】",
+      "url": "https://gamewith.jp/mhoutlanders/588284",
+      "host": "gamewith.jp",
+      "source": "GameWith",
+      "summary": "",
+      "publishedAt": "2026-12-04T07:32:13.000Z",
+      "image": "https://img.gamewith.jp/article/thumbnail/rectangle/588284.png?date=1795762525",
+      "categories": [
+        "guide"
+      ],
+      "series": [
+        "outlanders"
+      ],
+      "isOfficial": false,
+      "isPR": false,
+      "viaGoogle": false,
+      "sourceKind": "news",
+      "isNew": true
+    },
+    {
+      "id": "9ad974a0f0ba",
+      "title": "【アウトランダーズ】主人公(弓)の評価とおすすめ最強装備・編成【モンハンアウトランダーズ】",
+      "url": "https://gamewith.jp/mhoutlanders/577466",
+      "host": "gamewith.jp",
+      "source": "GameWith",
+      "summary": "",
+      "publishedAt": "2026-12-04T07:08:11.000Z",
+      "image": "https://img.gamewith.jp/article/thumbnail/rectangle/577466.png?date=1790214739",
+      "categories": [
+        "guide"
+      ],
+      "series": [
+        "outlanders"
+      ],
+      "isOfficial": false,
+      "isPR": false,
+      "viaGoogle": false,
+      "sourceKind": "news",
+      "isNew": true
+    },
+    {
+      "id": "32957bedf320",
+      "title": "【アウトランダーズ】エンショウの評価とおすすめ最強装備・編成【モンハンアウトランダーズ】",
+      "url": "https://gamewith.jp/mhoutlanders/577460",
+      "host": "gamewith.jp",
+      "source": "GameWith",
+      "summary": "",
+      "publishedAt": "2026-12-04T07:00:33.000Z",
+      "image": "https://img.gamewith.jp/article/thumbnail/rectangle/577460.png?date=1790214483",
+      "categories": [
+        "guide"
+      ],
+      "series": [
+        "outlanders"
+      ],
+      "isOfficial": false,
+      "isPR": false,
+      "viaGoogle": false,
+      "sourceKind": "news",
+      "isNew": true
+    },
+    {
+      "id": "3f0f828f5436",
+      "title": "【アウトランダーズ】アケニアの評価とおすすめ最強装備・編成【モンハンアウトランダーズ】",
+      "url": "https://gamewith.jp/mhoutlanders/577458",
+      "host": "gamewith.jp",
+      "source": "GameWith",
+      "summary": "",
+      "publishedAt": "2026-12-04T06:31:17.000Z",
+      "image": "https://img.gamewith.jp/article/thumbnail/rectangle/577458.png?date=1790214381",
+      "categories": [
+        "guide"
+      ],
+      "series": [
+        "outlanders"
+      ],
+      "isOfficial": false,
+      "isPR": false,
+      "viaGoogle": false,
+      "sourceKind": "news",
+      "isNew": true
+    },
+    {
+      "id": "1cb2e8a44636",
+      "title": "Switch 2版「モンスターハンターワイルズ」が発売！最大4人のローカル通信や携帯モードなどさまざまなスタイルで狩りを楽しもう",
+      "url": "https://www.gamer.ne.jp/news/202612040035/",
+      "host": "gamer.ne.jp",
+      "source": "Gamer",
+      "summary": "",
+      "publishedAt": "2026-12-04T06:26:00.000Z",
+      "image": "",
+      "categories": [
+        "other"
+      ],
+      "series": [
+        "wilds"
+      ],
+      "isOfficial": false,
+      "isPR": false,
+      "viaGoogle": false,
+      "sourceKind": "news",
+      "isNew": true
+    },
+    {
+      "id": "e97a50c5c638",
+      "title": "【アウトランダーズ】主人公(太刀)の評価とおすすめ最強装備・編成【モンハンアウトランダーズ】",
+      "url": "https://gamewith.jp/mhoutlanders/577470",
+      "host": "gamewith.jp",
+      "source": "GameWith",
+      "summary": "",
+      "publishedAt": "2026-12-04T06:07:12.000Z",
+      "image": "https://img.gamewith.jp/article/thumbnail/rectangle/577470.png?date=1790214930",
+      "categories": [
+        "guide"
+      ],
+      "series": [
+        "outlanders"
+      ],
+      "isOfficial": false,
+      "isPR": false,
+      "viaGoogle": false,
+      "sourceKind": "news",
+      "isNew": true
+    },
+    {
+      "id": "27a4249eeeed",
+      "title": "【アウトランダーズ】マドレの評価とおすすめ最強装備・編成【モンハンアウトランダーズ】",
+      "url": "https://gamewith.jp/mhoutlanders/577464",
+      "host": "gamewith.jp",
+      "source": "GameWith",
+      "summary": "",
+      "publishedAt": "2026-12-04T06:01:15.000Z",
+      "image": "https://img.gamewith.jp/article/thumbnail/rectangle/577464.png?date=1790214658",
+      "categories": [
+        "guide"
+      ],
+      "series": [
+        "outlanders"
+      ],
+      "isOfficial": false,
+      "isPR": false,
+      "viaGoogle": false,
+      "sourceKind": "news",
+      "isNew": true
+    },
+    {
+      "id": "1822a68ef9e9",
+      "title": "【アウトランダーズ】SSRキャラのおすすめ凸数と心得一覧【モンハンアウトランダーズ】",
+      "url": "https://gamewith.jp/mhoutlanders/589366",
+      "host": "gamewith.jp",
+      "source": "GameWith",
+      "summary": "",
+      "publishedAt": "2026-12-04T05:51:16.000Z",
+      "image": "https://img.gamewith.jp/article/thumbnail/rectangle/589366.png?date=1795178093",
+      "categories": [
+        "guide"
+      ],
+      "series": [
+        "outlanders"
+      ],
+      "isOfficial": false,
+      "isPR": false,
+      "viaGoogle": false,
+      "sourceKind": "news",
+      "isNew": true
+    },
+    {
+      "id": "21de9b7fb3e2",
+      "title": "【アウトランダーズ】リュウノスケの評価とおすすめ最強装備・編成【モンハンアウトランダーズ】",
+      "url": "https://gamewith.jp/mhoutlanders/577455",
+      "host": "gamewith.jp",
+      "source": "GameWith",
+      "summary": "",
+      "publishedAt": "2026-12-04T05:51:00.000Z",
+      "image": "https://img.gamewith.jp/article/thumbnail/rectangle/577455.png?date=1790214244",
+      "categories": [
+        "guide"
+      ],
+      "series": [
+        "outlanders"
+      ],
+      "isOfficial": false,
+      "isPR": false,
+      "viaGoogle": false,
+      "sourceKind": "news",
+      "isNew": true
+    },
+    {
+      "id": "24484d2a1bbd",
+      "title": "【アウトランダーズ】ロードの評価とおすすめ最強装備・編成【モンハンアウトランダーズ】",
+      "url": "https://gamewith.jp/mhoutlanders/583506",
+      "host": "gamewith.jp",
+      "source": "GameWith",
+      "summary": "",
+      "publishedAt": "2026-12-04T05:50:46.000Z",
+      "image": "https://img.gamewith.jp/article/thumbnail/rectangle/583506.png?date=1792581205",
+      "categories": [
+        "guide"
+      ],
+      "series": [
+        "outlanders"
+      ],
+      "isOfficial": false,
+      "isPR": false,
+      "viaGoogle": false,
+      "sourceKind": "news",
+      "isNew": true
+    },
+    {
+      "id": "5bc4e64ab202",
+      "title": "ローカル通信マルチプレイにも対応！『モンスターハンターワイルズ』Switch2版が発売！",
+      "url": "https://gamewith.jp/gamedb/10569/articles/66773",
+      "host": "gamewith.jp",
+      "source": "GameWith",
+      "summary": "",
+      "publishedAt": "2026-12-04T05:49:09.000Z",
+      "image": "https://img.gamewith.jp/article/thumbnail/gamearticle/10569/rectangle/66773.png?t=1796363471",
+      "categories": [
+        "other"
+      ],
+      "series": [
+        "wilds"
+      ],
+      "isOfficial": false,
+      "isPR": false,
+      "viaGoogle": false,
+      "sourceKind": "news",
+      "isNew": true
+    },
+    {
+      "id": "2eaa4033eddc",
+      "title": "Nintendo Switch 2 版『モンスターハンターワイルズ』が本日12月4日（金）に発売。「ローカル通信」で近くの人と最大4人でマルチプレイなど様々なプレイスタイルを楽しもう！",
+      "url": "https://prtimes.jp/main/html/rd/p/000006197.000013450.html",
+      "host": "prtimes.jp",
+      "source": "PR TIMES",
+      "summary": "",
+      "publishedAt": "2026-12-04T05:41:39.000Z",
+      "image": "https://prcdn.freetls.fastly.net/release_image/13450/6197/13450-6197-dddc1f5938194a45e3f5b6a5ad60b41e-1920x1080.jpg?format=jpeg&auto=webp&fit=bounds&width=2400&height=1260",
+      "categories": [
+        "other"
+      ],
+      "series": [
+        "wilds"
+      ],
+      "isOfficial": false,
+      "isPR": true,
+      "viaGoogle": false,
+      "sourceKind": "news",
+      "isNew": true
+    },
+    {
+      "id": "750777e75d91",
+      "title": "『モンスターハンターワイルズ』とのコラボレーション「CHUMS xモンスターハンターワイルズ」",
+      "url": "https://prtimes.jp/main/html/rd/p/000000084.000130313.html",
+      "host": "prtimes.jp",
+      "source": "PR TIMES",
+      "summary": "",
+      "publishedAt": "2026-12-04T05:25:08.000Z",
+      "image": "https://prcdn.freetls.fastly.net/release_image/130313/84/130313-84-14cf632bb8b0197445b0a497a985fd35-2500x1406.jpg?format=jpeg&auto=webp&fit=bounds&width=2400&height=1260",
+      "categories": [
+        "collab"
+      ],
+      "series": [
+        "wilds"
+      ],
+      "isOfficial": false,
+      "isPR": true,
+      "viaGoogle": false,
+      "sourceKind": "news",
+      "isNew": true
+    },
+    {
       "id": "2bfb4d991245",
       "title": "「モンスターハンター」と「どうぶつの森」を融合！？ “ほのぼの系ソウルライク”「Apomo District」，2027年に発売",
       "url": "https://www.4gamer.net/games/063/G106394/20261204022/",
@@ -209,6 +1230,235 @@
       "viaGoogle": false,
       "sourceKind": "news",
       "isNew": false
+    },
+    {
+      "id": "88c9aff476be",
+      "title": "【アウトランダーズ】ネルギガンテの弱点と攻略【モンハンアウトランダーズ】",
+      "url": "https://gamewith.jp/mhoutlanders/588204",
+      "host": "gamewith.jp",
+      "source": "GameWith",
+      "summary": "",
+      "publishedAt": "2026-12-04T04:23:14.000Z",
+      "image": "https://img.gamewith.jp/article/thumbnail/rectangle/588204.png?date=1794992723",
+      "categories": [
+        "guide"
+      ],
+      "series": [
+        "outlanders"
+      ],
+      "isOfficial": false,
+      "isPR": false,
+      "viaGoogle": false,
+      "sourceKind": "news",
+      "isNew": true
+    },
+    {
+      "id": "e6d79acfa4bd",
+      "title": "アセンダンス攻略｜モンハンアセンダンスの最新情報",
+      "url": "https://gamewith.jp/mhwilds/563096",
+      "host": "gamewith.jp",
+      "source": "GameWith",
+      "summary": "",
+      "publishedAt": "2026-12-04T04:22:11.000Z",
+      "image": "https://img.gamewith.jp/article/thumbnail/rectangle/563096.png?date=1789769608",
+      "categories": [
+        "guide"
+      ],
+      "series": [],
+      "isOfficial": false,
+      "isPR": false,
+      "viaGoogle": false,
+      "sourceKind": "news",
+      "isNew": true
+    },
+    {
+      "id": "140b6b8decfd",
+      "title": "【アウトランダーズ】クレスの評価とおすすめ最強装備・編成【モンハンアウトランダーズ】",
+      "url": "https://gamewith.jp/mhoutlanders/577459",
+      "host": "gamewith.jp",
+      "source": "GameWith",
+      "summary": "",
+      "publishedAt": "2026-12-04T04:15:07.000Z",
+      "image": "https://img.gamewith.jp/article/thumbnail/rectangle/577459.png?date=1790214418",
+      "categories": [
+        "guide"
+      ],
+      "series": [
+        "outlanders"
+      ],
+      "isOfficial": false,
+      "isPR": false,
+      "viaGoogle": false,
+      "sourceKind": "news",
+      "isNew": true
+    },
+    {
+      "id": "27c9fc4d4dbe",
+      "title": "【アウトランダーズ】フィーヤの評価とおすすめ最強装備・編成【モンハンアウトランダーズ】",
+      "url": "https://gamewith.jp/mhoutlanders/586524",
+      "host": "gamewith.jp",
+      "source": "GameWith",
+      "summary": "",
+      "publishedAt": "2026-12-04T04:09:13.000Z",
+      "image": "https://img.gamewith.jp/article/thumbnail/rectangle/586524.png?date=1795762138",
+      "categories": [
+        "guide"
+      ],
+      "series": [
+        "outlanders"
+      ],
+      "isOfficial": false,
+      "isPR": false,
+      "viaGoogle": false,
+      "sourceKind": "news",
+      "isNew": true
+    },
+    {
+      "id": "77da0335dfe1",
+      "title": "【アウトランダーズ】ネルギガンテ襲来の進め方と報酬【モンハンアウトランダーズ】",
+      "url": "https://gamewith.jp/mhoutlanders/590065",
+      "host": "gamewith.jp",
+      "source": "GameWith",
+      "summary": "",
+      "publishedAt": "2026-12-04T03:46:35.000Z",
+      "image": "https://img.gamewith.jp/article/thumbnail/rectangle/590065.png?date=1795506964",
+      "categories": [
+        "other"
+      ],
+      "series": [
+        "outlanders"
+      ],
+      "isOfficial": false,
+      "isPR": false,
+      "viaGoogle": false,
+      "sourceKind": "news",
+      "isNew": true
+    },
+    {
+      "id": "c5a9ba790304",
+      "title": "【アウトランダーズ】ブリックスの評価とおすすめ最強装備・編成【モンハンアウトランダーズ】",
+      "url": "https://gamewith.jp/mhoutlanders/577456",
+      "host": "gamewith.jp",
+      "source": "GameWith",
+      "summary": "",
+      "publishedAt": "2026-12-04T03:41:25.000Z",
+      "image": "https://img.gamewith.jp/article/thumbnail/rectangle/577456.png?date=1790214292",
+      "categories": [
+        "guide"
+      ],
+      "series": [
+        "outlanders"
+      ],
+      "isOfficial": false,
+      "isPR": false,
+      "viaGoogle": false,
+      "sourceKind": "news",
+      "isNew": true
+    },
+    {
+      "id": "463596d74806",
+      "title": "CHUMS が『モンスターハンターワイルズ』とコラボ ── ブービーバードとアイルーを描いた全8型",
+      "url": "https://hypebeast.com/jp/2026/12/chums-monster-hunter-wilds-collaboration-info",
+      "host": "hypebeast.com",
+      "source": "Hypebeast",
+      "summary": "",
+      "publishedAt": "2026-12-04T03:36:45.000Z",
+      "image": "",
+      "categories": [
+        "collab"
+      ],
+      "series": [
+        "wilds"
+      ],
+      "isOfficial": false,
+      "isPR": false,
+      "viaGoogle": false,
+      "sourceKind": "news",
+      "isNew": true
+    },
+    {
+      "id": "0ab00378998a",
+      "title": "Nintendo Switch 2版「モンスターハンターワイルズ」が発売！本体を持ち寄って仲間と一狩りいこう",
+      "url": "https://article.auone.jp/7979d323-4fac-4309-bb09-2f5d491fc481",
+      "host": "article.auone.jp",
+      "source": "au Webポータル",
+      "summary": "",
+      "publishedAt": "2026-12-04T03:34:23.000Z",
+      "image": "https://portal.auone.jp/media/thumbnails/2026/12/04/https___news_jp_i_1501426883002073229_w1200.webp",
+      "categories": [
+        "other"
+      ],
+      "series": [
+        "wilds"
+      ],
+      "isOfficial": false,
+      "isPR": false,
+      "viaGoogle": false,
+      "sourceKind": "news",
+      "isNew": true
+    },
+    {
+      "id": "b0b9c4fb9f93",
+      "title": "【アウトランダーズ】主人公(ヘビィボウガン)の評価とおすすめ最強装備・編成【モンハンアウトランダーズ】",
+      "url": "https://gamewith.jp/mhoutlanders/577467",
+      "host": "gamewith.jp",
+      "source": "GameWith",
+      "summary": "",
+      "publishedAt": "2026-12-04T03:33:09.000Z",
+      "image": "https://img.gamewith.jp/article/thumbnail/rectangle/577467.png?date=1790214807",
+      "categories": [
+        "guide"
+      ],
+      "series": [
+        "outlanders"
+      ],
+      "isOfficial": false,
+      "isPR": false,
+      "viaGoogle": false,
+      "sourceKind": "news",
+      "isNew": true
+    },
+    {
+      "id": "3c93af39972d",
+      "title": "【アウトランダーズ】ミドリの評価とおすすめ最強装備・編成【モンハンアウトランダーズ】",
+      "url": "https://gamewith.jp/mhoutlanders/577465",
+      "host": "gamewith.jp",
+      "source": "GameWith",
+      "summary": "",
+      "publishedAt": "2026-12-04T03:02:07.000Z",
+      "image": "https://img.gamewith.jp/article/thumbnail/rectangle/577465.png?date=1790214699",
+      "categories": [
+        "guide"
+      ],
+      "series": [
+        "outlanders"
+      ],
+      "isOfficial": false,
+      "isPR": false,
+      "viaGoogle": false,
+      "sourceKind": "news",
+      "isNew": true
+    },
+    {
+      "id": "ee2252cd3c12",
+      "title": "画像ページ[2/14] 『モンハンワイルズ』オンラインくじがSwitch 2版発売記念で再販売、S賞はメガBIGアイルーぬいぐるみ",
+      "url": "https://news.denfaminicogamer.jp/news/2612042u/attachment/sub2-4825",
+      "host": "news.denfaminicogamer.jp",
+      "source": "電ファミニコゲーマー",
+      "summary": "",
+      "publishedAt": "2026-12-04T02:52:06.000Z",
+      "image": "https://news.denfaminicogamer.jp/news/2612042u/attachment/sub2-4825",
+      "categories": [
+        "goods"
+      ],
+      "series": [
+        "wilds"
+      ],
+      "isOfficial": false,
+      "isPR": false,
+      "viaGoogle": false,
+      "sourceKind": "news",
+      "isNew": true
     },
     {
       "id": "2276574ce68c",
@@ -232,6 +1482,70 @@
       "isNew": false
     },
     {
+      "id": "ebe0f30bc1c3",
+      "title": "【アウトランダーズ】ルカの評価とおすすめ最強装備・編成【モンハンアウトランダーズ】",
+      "url": "https://gamewith.jp/mhoutlanders/577461",
+      "host": "gamewith.jp",
+      "source": "GameWith",
+      "summary": "",
+      "publishedAt": "2026-12-04T02:40:04.000Z",
+      "image": "https://img.gamewith.jp/article/thumbnail/rectangle/577461.png?date=1790214525",
+      "categories": [
+        "guide"
+      ],
+      "series": [
+        "outlanders"
+      ],
+      "isOfficial": false,
+      "isPR": false,
+      "viaGoogle": false,
+      "sourceKind": "news",
+      "isNew": true
+    },
+    {
+      "id": "2a17573b9861",
+      "title": "【アウトランダーズ】ペペの評価とおすすめ最強装備・編成【モンハンアウトランダーズ】",
+      "url": "https://gamewith.jp/mhoutlanders/561564",
+      "host": "gamewith.jp",
+      "source": "GameWith",
+      "summary": "",
+      "publishedAt": "2026-12-04T02:30:07.000Z",
+      "image": "https://img.gamewith.jp/article/thumbnail/rectangle/561564.png?date=1790214134",
+      "categories": [
+        "guide"
+      ],
+      "series": [
+        "outlanders"
+      ],
+      "isOfficial": false,
+      "isPR": false,
+      "viaGoogle": false,
+      "sourceKind": "news",
+      "isNew": true
+    },
+    {
+      "id": "f319f6586884",
+      "title": "CHUMS×『モンスターハンターワイルズ』コラボが登場！ Tシャツやパーカーなど全8種が12月4日発売",
+      "url": "https://www.appbank.net/2026/12/04/iphone-news/3187428.php",
+      "host": "appbank.net",
+      "source": "AppBank",
+      "summary": "",
+      "publishedAt": "2026-12-04T02:14:46.000Z",
+      "image": "https://www.appbank.net/wp-content/uploads/2026/12/20261202_134302_400_01.webp",
+      "categories": [
+        "collab",
+        "goods"
+      ],
+      "series": [
+        "wilds"
+      ],
+      "isOfficial": false,
+      "isPR": false,
+      "viaGoogle": false,
+      "sourceKind": "news",
+      "isNew": true
+    },
+    {
       "id": "a3260a7c5d6e",
       "title": "スイッチ2の新作ソフトが「4,000円」で遊べる!? 大型DLCも期待の“ハンティングアクション”にアトラス渾身のRPGなど、いずれも遊びごたえ十分",
       "url": "https://www.inside-games.jp/article/2026/12/04/192055.html",
@@ -251,6 +1565,217 @@
       "viaGoogle": false,
       "sourceKind": "news",
       "isNew": false
+    },
+    {
+      "id": "fafd8c32f5ed",
+      "title": "『モンスターハンターワイルズ』Switch 2版レビュー―解像度優先とフレームレート優先で推奨分かれる",
+      "url": "https://www.zaikei.co.jp/article/20261204/880551.html",
+      "host": "zaikei.co.jp",
+      "source": "財経新聞",
+      "summary": "",
+      "publishedAt": "2026-12-04T01:16:29.000Z",
+      "image": "https://www.zaikei.co.jp/files/general/20261204101631Zqf0big.jpg",
+      "categories": [
+        "other"
+      ],
+      "series": [
+        "wilds"
+      ],
+      "isOfficial": false,
+      "isPR": false,
+      "viaGoogle": false,
+      "sourceKind": "news",
+      "isNew": true
+    },
+    {
+      "id": "d354c917706a",
+      "title": "Nintendo Switch 2 で新たな狩猟の世界へ。『モンスターハンターワイルズ』が本日発売。",
+      "url": "https://www.nintendo.com/jp/topics/article/b62a634b-97db-47ca-af94-5dd83b650bcb",
+      "host": "nintendo.com",
+      "source": "Nintendo",
+      "summary": "",
+      "publishedAt": "2026-12-04T01:06:00.000Z",
+      "image": "https://assets.topics.apps-jp.nintendo.com/image/2026/11/18073626501100/1280/d7fd094f3e0f414ab470ce56473ced2e.jpg",
+      "categories": [
+        "other"
+      ],
+      "series": [
+        "wilds"
+      ],
+      "isOfficial": false,
+      "isPR": false,
+      "viaGoogle": false,
+      "sourceKind": "news",
+      "isNew": true
+    },
+    {
+      "id": "4d8236f8bea1",
+      "title": "【アウトランダーズ】リセマラ当たりランキング【モンハンアウトランダーズ】",
+      "url": "https://gamewith.jp/mhoutlanders/531925",
+      "host": "gamewith.jp",
+      "source": "GameWith",
+      "summary": "",
+      "publishedAt": "2026-12-04T00:36:06.000Z",
+      "image": "https://img.gamewith.jp/article/thumbnail/rectangle/531925.png?date=1793082273",
+      "categories": [
+        "sales"
+      ],
+      "series": [
+        "outlanders"
+      ],
+      "isOfficial": false,
+      "isPR": false,
+      "viaGoogle": false,
+      "sourceKind": "news",
+      "isNew": true
+    },
+    {
+      "id": "197d12eee359",
+      "title": "「アイルーのクレープ屋さん」に新作クレープが12月4日から登場！「モンハンワイルズ」のヌ・エグドラがモチーフに（Saiga NAK）",
+      "url": "https://topics.smt.docomo.ne.jp/article/funglr_games/trend/funglr_games-202612342099",
+      "host": "topics.smt.docomo.ne.jp",
+      "source": "ｄメニューニュース",
+      "summary": "",
+      "publishedAt": "2026-12-03T22:53:20.000Z",
+      "image": "https://img.topics.smt.news.goo.ne.jp/picture/funglr_games/m_funglr_games-202612342099.jpg",
+      "categories": [
+        "new"
+      ],
+      "series": [
+        "wilds"
+      ],
+      "isOfficial": false,
+      "isPR": false,
+      "viaGoogle": false,
+      "sourceKind": "news",
+      "isNew": true
+    },
+    {
+      "id": "2cf4900e7a44",
+      "title": "【モンハンワイルズ】Switch2版の発売日と最新情報｜クロスプレイはできる？【モンスターハンターワイルズ】",
+      "url": "https://gamewith.jp/mhwilds/563066",
+      "host": "gamewith.jp",
+      "source": "GameWith",
+      "summary": "",
+      "publishedAt": "2026-12-03T19:49:11.000Z",
+      "image": "https://img.gamewith.jp/article/thumbnail/rectangle/563066.png?date=1796271709",
+      "categories": [
+        "new"
+      ],
+      "series": [
+        "wilds"
+      ],
+      "isOfficial": false,
+      "isPR": false,
+      "viaGoogle": false,
+      "sourceKind": "news",
+      "isNew": true
+    },
+    {
+      "id": "8b38eb1a2425",
+      "title": "「モンスターハンターワイルズ」Switch2版が本日発売。いつでもどこでもハンティングアクションが楽しめる",
+      "url": "https://game.watch.impress.co.jp/docs/news/2161006.html",
+      "host": "game.watch.impress.co.jp",
+      "source": "GAME Watch",
+      "summary": "",
+      "publishedAt": "2026-12-03T15:00:00.000Z",
+      "image": "https://game.watch.impress.co.jp/img/gmw/list/2161/006/022.jpg",
+      "categories": [
+        "other"
+      ],
+      "series": [
+        "wilds"
+      ],
+      "isOfficial": false,
+      "isPR": false,
+      "viaGoogle": false,
+      "sourceKind": "news",
+      "isNew": true
+    },
+    {
+      "id": "026131522637",
+      "title": "「Nintendo Switch 2（日本語・国内専用）」と「モンハンワイルズ」のセットが本日発売（GAME Watch）",
+      "url": "https://news.yahoo.co.jp/articles/71f1f5cf56a048a13c48829fb100d1e0d3d7d920",
+      "host": "news.yahoo.co.jp",
+      "source": "Yahoo!ニュース",
+      "summary": "",
+      "publishedAt": "2026-12-03T15:00:00.000Z",
+      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261204-00000002-impgmw-000-1-view.jpg?exp=10800",
+      "categories": [
+        "other"
+      ],
+      "series": [
+        "wilds"
+      ],
+      "isOfficial": false,
+      "isPR": false,
+      "viaGoogle": false,
+      "sourceKind": "news",
+      "isNew": true
+    },
+    {
+      "id": "6ce25fbdedce",
+      "title": "『モンハンワイルズ』の黒い炎「ヌ・エグドラ」がクレープに！ アイルーのクレープ屋さんで12月4日発売",
+      "url": "https://www.appbank.net/2026/12/03/casual-food/3187172.php",
+      "host": "appbank.net",
+      "source": "AppBank",
+      "summary": "",
+      "publishedAt": "2026-12-03T14:08:09.000Z",
+      "image": "https://www.appbank.net/wp-content/uploads/2026/12/20261202_115435_503_01.webp",
+      "categories": [
+        "other"
+      ],
+      "series": [
+        "wilds"
+      ],
+      "isOfficial": false,
+      "isPR": false,
+      "viaGoogle": false,
+      "sourceKind": "news",
+      "isNew": true
+    },
+    {
+      "id": "d2b1856ee742",
+      "title": "Switch 2版「モンスターハンターワイルズ」12月4日発売 体験版のハンターと装備は引き継ぎ可能",
+      "url": "https://kyodonewsprwire.jp/corp/shioj/12903/",
+      "host": "kyodonewsprwire.jp",
+      "source": "共同通信PRワイヤー",
+      "summary": "",
+      "publishedAt": "2026-12-03T11:13:41.000Z",
+      "image": "https://kyodonewsprwire.jp/corp/wp-kyodonewsprwire/wp-content/uploads/2026/12/mhwilds20261203-character.webp",
+      "categories": [
+        "new",
+        "guide"
+      ],
+      "series": [
+        "wilds"
+      ],
+      "isOfficial": false,
+      "isPR": false,
+      "viaGoogle": false,
+      "sourceKind": "news",
+      "isNew": true
+    },
+    {
+      "id": "d605748fb698",
+      "title": "【アセンダンス】ブーストブレイサーのアクション一覧【モンハンワイルズ】",
+      "url": "https://gamewith.jp/mhwilds/574841",
+      "host": "gamewith.jp",
+      "source": "GameWith",
+      "summary": "",
+      "publishedAt": "2026-12-03T10:33:09.000Z",
+      "image": "https://img.gamewith.jp/article/thumbnail/rectangle/574841.png?date=1789771579",
+      "categories": [
+        "other"
+      ],
+      "series": [
+        "wilds"
+      ],
+      "isOfficial": false,
+      "isPR": false,
+      "viaGoogle": false,
+      "sourceKind": "news",
+      "isNew": true
     },
     {
       "id": "0b93405b1192",
@@ -274,6 +1799,132 @@
       "isNew": false
     },
     {
+      "id": "46ab930cbc6c",
+      "title": "【アセンダンス】登場モンスター一覧【モンハンワイルズ】",
+      "url": "https://gamewith.jp/mhwilds/563077",
+      "host": "gamewith.jp",
+      "source": "GameWith",
+      "summary": "",
+      "publishedAt": "2026-12-03T05:34:19.000Z",
+      "image": "https://img.gamewith.jp/article/thumbnail/rectangle/563077.png?date=1789769506",
+      "categories": [
+        "other"
+      ],
+      "series": [
+        "wilds"
+      ],
+      "isOfficial": false,
+      "isPR": false,
+      "viaGoogle": false,
+      "sourceKind": "news",
+      "isNew": true
+    },
+    {
+      "id": "dc9c69e9c937",
+      "title": "『モンスターハンターワイルズ』とCHUMSがコラボ ブービーバードとオトモアイルーが共演（リアルサウンド）",
+      "url": "https://news.yahoo.co.jp/articles/5e4733023df2b5612479556b79189b519bb79db9",
+      "host": "news.yahoo.co.jp",
+      "source": "Yahoo!ニュース",
+      "summary": "",
+      "publishedAt": "2026-12-03T05:00:36.000Z",
+      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261203-00010054-realsound-000-1-view.jpg?exp=10800",
+      "categories": [
+        "collab"
+      ],
+      "series": [
+        "wilds"
+      ],
+      "isOfficial": false,
+      "isPR": false,
+      "viaGoogle": false,
+      "sourceKind": "news",
+      "isNew": true
+    },
+    {
+      "id": "ba708ad1ce88",
+      "title": "【モンハンワイルズ】序盤体験版のはどこまで遊べる？引き継ぎ方法【モンスターハンターワイルズ】",
+      "url": "https://gamewith.jp/mhwilds/571203",
+      "host": "gamewith.jp",
+      "source": "GameWith",
+      "summary": "",
+      "publishedAt": "2026-12-03T04:38:12.000Z",
+      "image": "https://img.gamewith.jp/article/thumbnail/rectangle/571203.png?date=1794182530",
+      "categories": [
+        "new"
+      ],
+      "series": [
+        "wilds"
+      ],
+      "isOfficial": false,
+      "isPR": false,
+      "viaGoogle": false,
+      "sourceKind": "news",
+      "isNew": true
+    },
+    {
+      "id": "e08e6c8ea2a8",
+      "title": "【アセンダンス】クシャルダオラの最新情報まとめ【モンハンワイルズ】",
+      "url": "https://gamewith.jp/mhwilds/563104",
+      "host": "gamewith.jp",
+      "source": "GameWith",
+      "summary": "",
+      "publishedAt": "2026-12-03T03:27:07.000Z",
+      "image": "https://img.gamewith.jp/article/thumbnail/rectangle/563104.png?date=1789770630",
+      "categories": [
+        "other"
+      ],
+      "series": [
+        "wilds"
+      ],
+      "isOfficial": false,
+      "isPR": false,
+      "viaGoogle": false,
+      "sourceKind": "news",
+      "isNew": true
+    },
+    {
+      "id": "778fbb3d5344",
+      "title": "【アセンダンス】テオテスカトルの最新情報まとめ【モンハンワイルズ】",
+      "url": "https://gamewith.jp/mhwilds/577281",
+      "host": "gamewith.jp",
+      "source": "GameWith",
+      "summary": "",
+      "publishedAt": "2026-12-03T01:14:17.000Z",
+      "image": "https://img.gamewith.jp/article/thumbnail/rectangle/577281.png?date=1789571405",
+      "categories": [
+        "other"
+      ],
+      "series": [
+        "wilds"
+      ],
+      "isOfficial": false,
+      "isPR": false,
+      "viaGoogle": false,
+      "sourceKind": "news",
+      "isNew": true
+    },
+    {
+      "id": "f4f222ac2e2d",
+      "title": "【アセンダンス】グンドラージャの最新情報まとめ【モンハンワイルズ】",
+      "url": "https://gamewith.jp/mhwilds/575036",
+      "host": "gamewith.jp",
+      "source": "GameWith",
+      "summary": "",
+      "publishedAt": "2026-12-03T00:20:05.000Z",
+      "image": "https://img.gamewith.jp/article/thumbnail/rectangle/575036.png?date=1789770113",
+      "categories": [
+        "other"
+      ],
+      "series": [
+        "wilds"
+      ],
+      "isOfficial": false,
+      "isPR": false,
+      "viaGoogle": false,
+      "sourceKind": "news",
+      "isNew": true
+    },
+    {
       "id": "fc1f75ef6efd",
       "title": "Update Ver. 1.043 — Maintenance Notice",
       "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851095567570742",
@@ -293,6 +1944,671 @@
       "viaGoogle": false,
       "sourceKind": "official",
       "isNew": false
+    },
+    {
+      "id": "c54329754f89",
+      "title": "『モンハンNow』シーズン12が12月17日開幕！ タマミツネ希少種やエスピナス、新機能「装備マスタリー」が登場",
+      "url": "https://www.appbank.net/2026/12/03/game/3186768.php",
+      "host": "appbank.net",
+      "source": "AppBank",
+      "summary": "",
+      "publishedAt": "2026-12-02T22:40:35.000Z",
+      "image": "https://www.appbank.net/wp-content/uploads/2026/12/press-1a22cacaf9a7-img001-key-visual-69a1844109465691_261201_22_30_jst_season12_wave1_content_update_kv-762728c511.webp",
+      "categories": [
+        "guide"
+      ],
+      "series": [
+        "now"
+      ],
+      "isOfficial": false,
+      "isPR": false,
+      "viaGoogle": false,
+      "sourceKind": "news",
+      "isNew": true
+    },
+    {
+      "id": "6949f9d16144",
+      "title": "『モンハンワイルズ』Switch 2版が26年12月4日発売 | スマートニュース",
+      "url": "https://news.google.com/rss/articles/CBMiywJBVV95cUxPMnZrSG1zeEVDSzBEdnptYWFJa3N6TERfM2RJMjRmR0lSN05KdnJIR25kdzdlX2NpaTJNLUZubGlWcUxSQnNNQ3BfR2JtLVdCdm1kTXBKZHUxUWNGbkVtNE1uTUJDMVhFNm1YWGxSYnVMODg3dTdPa3JWZWU3Y1cyZWtkalNNNDRNdmhaWHVOQ2FNRlVlemNscXBwOWpxYzFvUkozeTVMOW1UX1dEUGFQT0dSY25mY055amlWdlNjR0NReTVsLUJCZlQ4bFhJRERFU3BYRHNpQ3dadHp2YVpTOVJvUmtnRUt6enlqbzl2OGZDRmU4VnRkUlBOV3p4RVdfT0g3Z0FoX3hsRXlNY2hEWTB0em9XUkctV2NTQzR4eEpwdVhzTV9FT2JoMlFiaUJaU0J3blZTYm9HeEFWMTFMcFMycjlfQ0JlRDJv?oc=5",
+      "host": "smartnews.com",
+      "source": "SmartNews",
+      "summary": "",
+      "publishedAt": "2026-12-02T20:19:00.000Z",
+      "image": "",
+      "categories": [
+        "other"
+      ],
+      "series": [
+        "wilds"
+      ],
+      "isOfficial": false,
+      "isPR": false,
+      "viaGoogle": true,
+      "sourceKind": "news",
+      "isNew": true
+    },
+    {
+      "id": "411bb4076b94",
+      "title": "【アセンダンス】アラケータの最新情報【モンハンワイルズ】",
+      "url": "https://gamewith.jp/mhwilds/575038",
+      "host": "gamewith.jp",
+      "source": "GameWith",
+      "summary": "",
+      "publishedAt": "2026-12-02T19:46:32.000Z",
+      "image": "https://img.gamewith.jp/article/thumbnail/rectangle/575038.png?date=1789770323",
+      "categories": [
+        "other"
+      ],
+      "series": [
+        "wilds"
+      ],
+      "isOfficial": false,
+      "isPR": false,
+      "viaGoogle": false,
+      "sourceKind": "news",
+      "isNew": true
+    },
+    {
+      "id": "ddca70a3ce47",
+      "title": "スイッチ2版『モンハンワイルズ』は本当に快適？HRカンスト勢がエンドコンテンツまで徹底チェック！携帯モードでもゴグマジオスと戦えるのか【先行プレイ】（Game Spark）",
+      "url": "https://news.yahoo.co.jp/articles/9d717af5452d9affc664511233dbf4bbe8781396",
+      "host": "news.yahoo.co.jp",
+      "source": "Yahoo!ニュース",
+      "summary": "",
+      "publishedAt": "2026-12-02T15:00:03.000Z",
+      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261203-00000001-gamespav-000-1-view.jpg?exp=10800",
+      "categories": [
+        "other"
+      ],
+      "series": [
+        "wilds"
+      ],
+      "isOfficial": false,
+      "isPR": false,
+      "viaGoogle": false,
+      "sourceKind": "news",
+      "isNew": true
+    },
+    {
+      "id": "a401628e1ffd",
+      "title": "いつでも、どこでも、一狩りいこうぜ！Switch2版「モンスターハンターワイルズ」先行レビュー",
+      "url": "https://game.watch.impress.co.jp/docs/review/rev1/2161312.html",
+      "host": "game.watch.impress.co.jp",
+      "source": "GAME Watch",
+      "summary": "",
+      "publishedAt": "2026-12-02T15:00:00.000Z",
+      "image": "https://game.watch.impress.co.jp/img/gmw/list/2161/312/20.jpeg",
+      "categories": [
+        "other"
+      ],
+      "series": [
+        "wilds"
+      ],
+      "isOfficial": false,
+      "isPR": false,
+      "viaGoogle": false,
+      "sourceKind": "news",
+      "isNew": true
+    },
+    {
+      "id": "9576b7f7625f",
+      "title": "Switch2版「モンスターハンターワイルズ」は安定した動作が好印象。ライフスタイルに合わせて気軽に狩猟を楽しめる［プレイレポ］",
+      "url": "https://www.4gamer.net/games/014/G101402/20261202054/",
+      "host": "4gamer.net",
+      "source": "4Gamer.net",
+      "summary": "",
+      "publishedAt": "2026-12-02T15:00:00.000Z",
+      "image": "https://www.4gamer.net/games/014/G101402/20261202054/SS/009.jpg",
+      "categories": [
+        "other"
+      ],
+      "series": [
+        "wilds"
+      ],
+      "isOfficial": false,
+      "isPR": false,
+      "viaGoogle": false,
+      "sourceKind": "news",
+      "isNew": true
+    },
+    {
+      "id": "638ce2c2fbc8",
+      "title": "Switch2版『モンハンワイルズ』は買い？ 快適さや画質を検証。ローカル通信にも注目",
+      "url": "https://dengekionline.com/article/202612/95908",
+      "host": "dengekionline.com",
+      "source": "電撃オンライン",
+      "summary": "",
+      "publishedAt": "2026-12-02T15:00:00.000Z",
+      "image": "https://cimg.kgl-systems.io/camion/files/95908/ogp_MBGq.jpg?x=1280",
+      "categories": [
+        "other"
+      ],
+      "series": [
+        "wilds"
+      ],
+      "isOfficial": false,
+      "isPR": false,
+      "viaGoogle": false,
+      "sourceKind": "news",
+      "isNew": true
+    },
+    {
+      "id": "e7fc5e1168e2",
+      "title": "『モンハンワイルズ』Switch2版はジャイロ操作のエイムが想像以上に快適。弓、ボウガン、操虫棍は唯一無二の操作性を実現【先行プレイ】",
+      "url": "https://www.famitsu.com/article/202612/95433",
+      "host": "famitsu.com",
+      "source": "ファミ通",
+      "summary": "",
+      "publishedAt": "2026-12-02T15:00:00.000Z",
+      "image": "https://cimg.kgl-systems.io/camion/files/95433/thumbnail_xhXM.jpg?x=1280",
+      "categories": [
+        "other"
+      ],
+      "series": [
+        "wilds"
+      ],
+      "isOfficial": false,
+      "isPR": false,
+      "viaGoogle": false,
+      "sourceKind": "news",
+      "isNew": true
+    },
+    {
+      "id": "fadff88f7dcb",
+      "title": "Switch 2版『モンハンワイルズ』はすべてのハンターが体験すべき新たな到達点だ",
+      "url": "https://ascii.jp/elem/000/004/451/4451629/",
+      "host": "ascii.jp",
+      "source": "ASCII.jp",
+      "summary": "",
+      "publishedAt": "2026-12-02T15:00:00.000Z",
+      "image": "https://ascii.jp/img/2026/11/15/4552232/xl/3f267a98613e57ff.jpg?20200122",
+      "categories": [
+        "other"
+      ],
+      "series": [
+        "wilds"
+      ],
+      "isOfficial": false,
+      "isPR": false,
+      "viaGoogle": false,
+      "sourceKind": "news",
+      "isNew": true
+    },
+    {
+      "id": "d8b95bbbc335",
+      "title": "【アセンダンス】ラオシャンロンの最新情報まとめ【モンハンワイルズ】",
+      "url": "https://gamewith.jp/mhwilds/563040",
+      "host": "gamewith.jp",
+      "source": "GameWith",
+      "summary": "",
+      "publishedAt": "2026-12-02T14:26:17.000Z",
+      "image": "https://img.gamewith.jp/article/thumbnail/rectangle/563040.png?date=1789770455",
+      "categories": [
+        "other"
+      ],
+      "series": [
+        "wilds"
+      ],
+      "isOfficial": false,
+      "isPR": false,
+      "viaGoogle": false,
+      "sourceKind": "news",
+      "isNew": true
+    },
+    {
+      "id": "144c01019672",
+      "title": "オトモアイルーとブービーバードが一緒に冒険！ CHUMS×『モンスターハンターワイルズ』コラボアイテムが12月4日発売",
+      "url": "https://nijimen.kusuguru.co.jp/topics/674612",
+      "host": "nijimen.kusuguru.co.jp",
+      "source": "にじめん",
+      "summary": "",
+      "publishedAt": "2026-12-02T13:39:00.000Z",
+      "image": "https://nijimen.kusuguru.co.jp/wp-content/uploads/2026/12/d563d861ba344b92981cd6c7f114021a.png",
+      "categories": [
+        "collab"
+      ],
+      "series": [
+        "wilds"
+      ],
+      "isOfficial": false,
+      "isPR": false,
+      "viaGoogle": false,
+      "sourceKind": "news",
+      "isNew": true
+    },
+    {
+      "id": "dca41844eab0",
+      "title": "CAPCOM STOREに『モンスターハンターワイルズ』のモンスター＆アーティア武器キーホルダー登場！ 狩りの相棒をいつでも持ち歩こう",
+      "url": "https://www.toy-people.com/jp/?p",
+      "host": "toy-people.com",
+      "source": "玩具人 TOY PEOPLE",
+      "summary": "",
+      "publishedAt": "2026-12-02T13:06:28.000Z",
+      "image": "",
+      "categories": [
+        "other"
+      ],
+      "series": [
+        "wilds"
+      ],
+      "isOfficial": false,
+      "isPR": false,
+      "viaGoogle": false,
+      "sourceKind": "news",
+      "isNew": true
+    },
+    {
+      "id": "914b588a5223",
+      "title": "ソニー、PS5本体やPS Portal購入で「モンハンワイルズ」が“千円以下”で買えるキャンペーン 大型アプデ配信前に呼び込み",
+      "url": "https://news.infoseek.co.jp/amp/article/otakulab_216256/",
+      "host": "news.infoseek.co.jp",
+      "source": "Infoseek",
+      "summary": "",
+      "publishedAt": "2026-12-02T12:01:33.000Z",
+      "image": "https://media.image.infoseek.co.jp/isnews/photos/otakulab/otakulab_216256_0-enlarge.jpg",
+      "categories": [
+        "event"
+      ],
+      "series": [
+        "wilds"
+      ],
+      "isOfficial": false,
+      "isPR": false,
+      "viaGoogle": false,
+      "sourceKind": "news",
+      "isNew": true
+    },
+    {
+      "id": "4aca77857e9d",
+      "title": "PS5本体・PS Portalの購入で『モンスターハンターワイルズ』が998円になる80%OFFクーポンプレゼントを12月3日(木)から開始。",
+      "url": "https://kunkoku.jp/ps5-psportal-mhwilds.html",
+      "host": "kunkoku.jp",
+      "source": "ソニーが基本的に好き。",
+      "summary": "",
+      "publishedAt": "2026-12-02T10:03:36.000Z",
+      "image": "https://kunkoku.jp/wp-content/uploads/2026/12/261201m01.jpg",
+      "categories": [
+        "other"
+      ],
+      "series": [
+        "wilds"
+      ],
+      "isOfficial": false,
+      "isPR": false,
+      "viaGoogle": false,
+      "sourceKind": "news",
+      "isNew": true
+    },
+    {
+      "id": "f021da8da107",
+      "title": "『モンハンワイルズ』がアウトドアブランド「CHUMS」とコラボ！ブービーバード＆オトモアイルーがセクレトに乗って冒険へ",
+      "url": "https://news.yahoo.co.jp/articles/51ad55156541092d2c89f8e9394f174ddedb2d67",
+      "host": "news.yahoo.co.jp",
+      "source": "Yahoo!ニュース",
+      "summary": "",
+      "publishedAt": "2026-12-02T09:40:03.000Z",
+      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261202-00000039-isd-000-1-view.jpg?exp=10800",
+      "categories": [
+        "collab"
+      ],
+      "series": [
+        "wilds"
+      ],
+      "isOfficial": false,
+      "isPR": false,
+      "viaGoogle": false,
+      "sourceKind": "news",
+      "isNew": true
+    },
+    {
+      "id": "2e156c668195",
+      "title": "スイッチ2版発売迫る『モンハンワイルズ』は生きて帰るまでがハンティング！高難度で事故を防ぐ“生存系スキル”のすゝめ【特集】",
+      "url": "https://news.yahoo.co.jp/articles/d314665f7e1e596a5aee2a2fbcbca77afad91d0f",
+      "host": "news.yahoo.co.jp",
+      "source": "Yahoo!ニュース",
+      "summary": "",
+      "publishedAt": "2026-12-02T09:30:03.000Z",
+      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261202-00000026-gamespav-000-1-view.jpg?exp=10800",
+      "categories": [
+        "guide"
+      ],
+      "series": [
+        "wilds"
+      ],
+      "isOfficial": false,
+      "isPR": false,
+      "viaGoogle": false,
+      "sourceKind": "news",
+      "isNew": true
+    },
+    {
+      "id": "19e1f5aa3bdb",
+      "title": "『モンハンワイルズ』リオレウスやアルシュベルドのアイコンキーホルダーが12月4日より発売。重厚感のあるアーティア武器全14種のキーホルダーも12月18日より発売",
+      "url": "https://www.famitsu.com/article/202612/95879",
+      "host": "famitsu.com",
+      "source": "ファミ通",
+      "summary": "",
+      "publishedAt": "2026-12-02T09:00:00.000Z",
+      "image": "https://cimg.kgl-systems.io/camion/files/95879/thumbnail_gRyw.jpg?x=1280",
+      "categories": [
+        "other"
+      ],
+      "series": [
+        "wilds"
+      ],
+      "isOfficial": false,
+      "isPR": false,
+      "viaGoogle": false,
+      "sourceKind": "news",
+      "isNew": true
+    },
+    {
+      "id": "36efd92542fa",
+      "title": "「モンスターハンターワイルズ」の新作キーホルダーが登場！モンスターアイコンやアーティア武器をモチーフにした全20種",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5mV1hGZFYtbzAwWVdWVTJDdTZUV3JWeUEtWmRNdFlzc0IyaGtwS0hQLUVDZHFNRXphOUc5ZnFnLS1NMHZpZlhpT2VLaHBQajRqcjdya2M5Y1RKMlloQ1dlaG1kamdRaWtWWTljWXM1YmJQMjlJdy1UaNIBfkFVX3lxTFBaZndhY01PM1hrcE9pOGZ3a2RDMzBQa09zVmgtdU5HS1hRNVBiYzBjb1RQZWFtVFRxel8teEdmVjc0b01hQ3ZEaDVnY25hTlRINEhhbmNCZWROd1ZnRXZ1NnY5YzlrTi1OdUhhNVBfVHNwUzZRTWNDUTVnTFEtZw?oc=5",
+      "host": "saiganak.com",
+      "source": "Saiga NAK",
+      "summary": "",
+      "publishedAt": "2026-12-02T08:40:47.000Z",
+      "image": "",
+      "categories": [
+        "new"
+      ],
+      "series": [
+        "wilds"
+      ],
+      "isOfficial": false,
+      "isPR": false,
+      "viaGoogle": true,
+      "sourceKind": "news",
+      "isNew": true
+    },
+    {
+      "id": "b191fa11e249",
+      "title": "Switch 2版『モンハンワイルズ』が来週発売、事前購入で14%OFF",
+      "url": "https://www.lifehacker.jp/article/2611-switch2-mh-wilds-sale/",
+      "host": "lifehacker.jp",
+      "source": "ライフハッカー",
+      "summary": "",
+      "publishedAt": "2026-12-02T08:00:00.000Z",
+      "image": "https://media.loom-app.com/loom/2026/11/28/f61bc76f-e281-40d6-9643-48c7abeccf8c/original.png?w=1200&h=630&f=jpg",
+      "categories": [
+        "other"
+      ],
+      "series": [
+        "wilds"
+      ],
+      "isOfficial": false,
+      "isPR": false,
+      "viaGoogle": false,
+      "sourceKind": "news",
+      "isNew": true
+    },
+    {
+      "id": "962ef5aa1a4d",
+      "title": "タマミツネ希少種登場、モンスターハンター Now シーズン12予告",
+      "url": "https://www.gamemeca.com/ja/mv.php?gid",
+      "host": "gamemeca.com",
+      "source": "게임메카",
+      "summary": "",
+      "publishedAt": "2026-12-02T07:15:46.000Z",
+      "image": "https://cdn.gamemeca.com/g17/images/common/meca_logo_sns.gif",
+      "categories": [
+        "other"
+      ],
+      "series": [],
+      "isOfficial": false,
+      "isPR": false,
+      "viaGoogle": false,
+      "sourceKind": "news",
+      "isNew": true
+    },
+    {
+      "id": "9e1725951998",
+      "title": "『モンハンワイルズ』新作キーホルダーがクール！モンスターアイコン全6種、アーティア武器全14種がラインナップ（インサイド）",
+      "url": "https://news.yahoo.co.jp/articles/903271d959256f98f019ffc9333b58f95a9f22d4",
+      "host": "news.yahoo.co.jp",
+      "source": "Yahoo!ニュース",
+      "summary": "",
+      "publishedAt": "2026-12-02T07:15:02.000Z",
+      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261202-00000024-isd-000-1-view.jpg?exp=10800",
+      "categories": [
+        "new"
+      ],
+      "series": [
+        "wilds"
+      ],
+      "isOfficial": false,
+      "isPR": false,
+      "viaGoogle": false,
+      "sourceKind": "news",
+      "isNew": true
+    },
+    {
+      "id": "00e49ccb59df",
+      "title": "モンハン・辻本Pが追求した「ゲーム世界に自分が存在する感覚」 万博で10万人超を魅了した没入空間",
+      "url": "https://www.sendenkaigi.com/marketing/media/hansokukaigi/features/zcbsqwdeugs/7g5npkfeho7",
+      "host": "sendenkaigi.com",
+      "source": "宣伝会議",
+      "summary": "",
+      "publishedAt": "2026-12-02T06:03:00.000Z",
+      "image": "https://images.microcms-assets.io/assets/9c883224793c4361bfa991c4e6710e04/0b6d9c9b3ead406594915cb77ba96386/032_ogp.jpg",
+      "categories": [
+        "other"
+      ],
+      "series": [],
+      "isOfficial": false,
+      "isPR": false,
+      "viaGoogle": false,
+      "sourceKind": "news",
+      "isNew": true
+    },
+    {
+      "id": "0fac2ee31de7",
+      "title": "【モンハンナウ】襲来！次元変異モンスター：リオレイア亜種／プケプケ亜種【モンハンNow】",
+      "url": "https://gamewith.jp/monsterhunternow/article/show/591895",
+      "host": "gamewith.jp",
+      "source": "GameWith",
+      "summary": "",
+      "publishedAt": "2026-12-02T05:26:17.000Z",
+      "image": "",
+      "categories": [
+        "other"
+      ],
+      "series": [
+        "now"
+      ],
+      "isOfficial": false,
+      "isPR": false,
+      "viaGoogle": false,
+      "sourceKind": "news",
+      "isNew": true
+    },
+    {
+      "id": "12f6484dd3cc",
+      "title": "PS5やPlayStation Portal購入で『モンスターハンターワイルズ』が80％OFF！ 12月3日からキャンペーン開催",
+      "url": "https://tecstaff.jp/2026-12-2-ps5-psportal-mhw-campaign.html",
+      "host": "tecstaff.jp",
+      "source": "ソニーショップ テックスタッフ",
+      "summary": "",
+      "publishedAt": "2026-12-02T04:26:26.000Z",
+      "image": "https://tecstaff.jp/wp-content/uploads/2026/12/ps5-psportal-mhw-2.webp",
+      "categories": [
+        "event"
+      ],
+      "series": [
+        "wilds"
+      ],
+      "isOfficial": false,
+      "isPR": false,
+      "viaGoogle": false,
+      "sourceKind": "news",
+      "isNew": true
+    },
+    {
+      "id": "2362594d1c96",
+      "title": "CHUMSとモンスターハンターワイルズのコラボ商品を発売へ",
+      "url": "https://news.dellows.jp/1482393/",
+      "host": "news.dellows.jp",
+      "source": "Dellows News",
+      "summary": "",
+      "publishedAt": "2026-12-02T04:00:02.000Z",
+      "image": "https://news.dellows.jp/wp-content/uploads/2026/12/1482393_1.jpg",
+      "categories": [
+        "collab"
+      ],
+      "series": [
+        "wilds"
+      ],
+      "isOfficial": false,
+      "isPR": false,
+      "viaGoogle": false,
+      "sourceKind": "news",
+      "isNew": true
+    },
+    {
+      "id": "27f4df51174b",
+      "title": "モンスターと武器、その存在感を手元に。『モンスターハンターワイルズ』より、新作キーホルダーグッズが登場！",
+      "url": "http://www.excite.co.jp/news/article/Prtimes_2026-12-02-13450-6189/",
+      "host": "excite.co.jp",
+      "source": "Excite エキサイト",
+      "summary": "",
+      "publishedAt": "2026-12-02T03:15:00.000Z",
+      "image": "",
+      "categories": [
+        "new",
+        "goods"
+      ],
+      "series": [
+        "wilds"
+      ],
+      "isOfficial": false,
+      "isPR": false,
+      "viaGoogle": false,
+      "sourceKind": "news",
+      "isNew": true
+    },
+    {
+      "id": "ae853d1eba91",
+      "title": "「モンハン」シリーズのモンスターたちをリアルに再現。カプセルトイ「モンスターハンター 捕獲し隊5」12月第4週発売",
+      "url": "https://game.watch.impress.co.jp/docs/news/2161110.html",
+      "host": "game.watch.impress.co.jp",
+      "source": "GAME Watch",
+      "summary": "",
+      "publishedAt": "2026-12-02T02:08:06.000Z",
+      "image": "https://game.watch.impress.co.jp/img/gmw/list/2161/110/002.jpg",
+      "categories": [
+        "other"
+      ],
+      "series": [],
+      "isOfficial": false,
+      "isPR": false,
+      "viaGoogle": false,
+      "sourceKind": "news",
+      "isNew": true
+    },
+    {
+      "id": "cfb0fa6ce0f2",
+      "title": "モンスターハンターワイルズのキーホルダー、12月から発売",
+      "url": "https://news.dellows.jp/1477631/",
+      "host": "news.dellows.jp",
+      "source": "Dellows News",
+      "summary": "",
+      "publishedAt": "2026-12-02T02:00:03.000Z",
+      "image": "https://news.dellows.jp/wp-content/uploads/2026/12/1477631_1.jpg",
+      "categories": [
+        "other"
+      ],
+      "series": [
+        "wilds"
+      ],
+      "isOfficial": false,
+      "isPR": false,
+      "viaGoogle": false,
+      "sourceKind": "news",
+      "isNew": true
+    },
+    {
+      "id": "cb15d91fbcd3",
+      "title": "『モンスターハンターワイルズ』にて、煌びやかな季節イベント「交わりの祭事【祝謡の儀】」を2027年1月13日（水）まで開催中！",
+      "url": "https://prtimes.jp/main/html/rd/p/000006196.000013450.html",
+      "host": "prtimes.jp",
+      "source": "PR TIMES",
+      "summary": "",
+      "publishedAt": "2026-12-02T00:40:23.000Z",
+      "image": "https://prcdn.freetls.fastly.net/release_image/13450/6196/13450-6196-f522f1c2d8f7901e52d0345a646d0342-1920x1080.jpg?format=jpeg&auto=webp&fit=bounds&width=2400&height=1260",
+      "categories": [
+        "event"
+      ],
+      "series": [
+        "wilds"
+      ],
+      "isOfficial": false,
+      "isPR": true,
+      "viaGoogle": false,
+      "sourceKind": "news",
+      "isNew": true
+    },
+    {
+      "id": "f640ee22b40f",
+      "title": "『モンハンNow』タマミツネ希少種襲来!! ディノバルド亜種や次元変異エスピナスなどが登場するシーズン12モンスターガイド",
+      "url": "https://getnews.jp/archives/3759132",
+      "host": "getnews.jp",
+      "source": "ガジェット通信",
+      "summary": "",
+      "publishedAt": "2026-12-01T14:00:03.000Z",
+      "image": "https://rensai.jp/wp-content/uploads/2026/12/ec13e8a23cc065969bdd07ae0bd5dafb.jpg",
+      "categories": [
+        "other"
+      ],
+      "series": [
+        "now"
+      ],
+      "isOfficial": false,
+      "isPR": false,
+      "viaGoogle": false,
+      "sourceKind": "news",
+      "isNew": true
+    },
+    {
+      "id": "eeed9ed23c15",
+      "title": "「モンスターハンターNow」シーズン12「狐火躍る妖しきムーンライト」が12月17日より開幕！タマミツネ希少種、ダイミョウザザミ、ディノバルド亜種が初登場",
+      "url": "https://www.gamer.ne.jp/news/202612010055/",
+      "host": "gamer.ne.jp",
+      "source": "Gamer",
+      "summary": "",
+      "publishedAt": "2026-12-01T13:30:00.000Z",
+      "image": "",
+      "categories": [
+        "other"
+      ],
+      "series": [],
+      "isOfficial": false,
+      "isPR": false,
+      "viaGoogle": false,
+      "sourceKind": "news",
+      "isNew": true
+    },
+    {
+      "id": "dbbba9de3bfa",
+      "title": "みんな狩友になろう！ 12月3日(木)よる8時スタート！ カプコンTV!!Nintendo Switch 2 版 『モンスターハンターワイルズ』発売直前特集！",
+      "url": "http://www.excite.co.jp/news/article/Prtimes_2026-12-01-13450-6170/",
+      "host": "excite.co.jp",
+      "source": "Excite エキサイト",
+      "summary": "",
+      "publishedAt": "2026-12-01T11:15:00.000Z",
+      "image": "",
+      "categories": [
+        "other"
+      ],
+      "series": [
+        "wilds"
+      ],
+      "isOfficial": false,
+      "isPR": false,
+      "viaGoogle": false,
+      "sourceKind": "news",
+      "isNew": true
     }
   ]
 }
