@@ -1,12 +1,12 @@
 {
-  "updatedAt": "2026-12-05T15:30:14.577Z",
+  "updatedAt": "2026-12-05T16:00:14.707Z",
   "site": {
     "title": "モンハン速報",
     "tagline": "モンスターハンター関連のニュースを、あちこちから集めてまとめています。",
     "url": "https://mhmatome.gamelab.website/",
     "contactUrl": "https://docs.google.com/forms/d/e/1FAIpQLSesWyhmZ6sRS_ve-c3X2KqF_wC5PK2TgwgQbTKmnQltSlg5Jw/viewform"
   },
-  "total": 80,
+  "total": 82,
   "todayCount": 0,
   "categories": [
     {
@@ -17,7 +17,7 @@
     {
       "id": "update",
       "label": "アップデート",
-      "count": 4
+      "count": 3
     },
     {
       "id": "event",
@@ -42,7 +42,7 @@
     {
       "id": "guide",
       "label": "攻略・データ",
-      "count": 26
+      "count": 27
     },
     {
       "id": "sale",
@@ -62,14 +62,14 @@
     {
       "id": "other",
       "label": "その他",
-      "count": 34
+      "count": 36
     }
   ],
   "series": [
     {
       "id": "wilds",
       "label": "ワイルズ",
-      "count": 50
+      "count": 52
     },
     {
       "id": "rise",
@@ -100,7 +100,7 @@
   "sources": [
     {
       "name": "GameWith",
-      "count": 39
+      "count": 40
     },
     {
       "name": "AppBank",
@@ -120,6 +120,10 @@
     },
     {
       "name": "4Gamer",
+      "count": 2
+    },
+    {
+      "name": "PR TIMES",
       "count": 2
     },
     {
@@ -183,10 +187,6 @@
       "count": 1
     },
     {
-      "name": "PR TIMES",
-      "count": 1
-    },
-    {
       "name": "財経新聞",
       "count": 1
     },
@@ -216,8 +216,8 @@
       "image": "https://corriente.jp/wp-content/uploads/2026/12/monster-hunter-wilds-switch2-keyvisual.webp",
       "leadSource": "CoRRiENTE",
       "publishedAt": "2026-12-05T01:18:32.000Z",
-      "sourceCount": 7,
-      "articleCount": 7,
+      "sourceCount": 8,
+      "articleCount": 8,
       "categories": [
         "other"
       ],
@@ -263,6 +263,13 @@
           "isPR": false
         },
         {
+          "title": "Nintendo Switch 2 版『モンスターハンターワイルズ』が本日12月4日（金）に発売。「ローカル通信」で近くの人と最大4人でマルチプレイなど様々なプレイスタイルを楽しもう！",
+          "url": "https://prtimes.jp/main/html/rd/p/000006197.000013450.html",
+          "source": "PR TIMES",
+          "publishedAt": "2026-12-04T05:41:39.000Z",
+          "isPR": true
+        },
+        {
           "title": "Nintendo Switch 2版「モンスターハンターワイルズ」が発売！本体を持ち寄って仲間と一狩りいこう",
           "url": "https://saiganak.com/ja/release/monsterhunter-wilds-switch2/amp/",
           "source": "Saiga NAK",
@@ -280,7 +287,7 @@
       "leadSource": "Gamer",
       "publishedAt": "2026-12-04T19:59:22.000Z",
       "sourceCount": 4,
-      "articleCount": 8,
+      "articleCount": 9,
       "categories": [
         "goods",
         "other"
@@ -331,6 +338,13 @@
           "url": "https://gamewith.jp/mhwilds/577281",
           "source": "GameWith",
           "publishedAt": "2026-12-03T01:14:17.000Z",
+          "isPR": false
+        },
+        {
+          "title": "【モンハンワイルズ】ナナイロカネの集め方と精錬方法【モンスターハンターワイルズ】",
+          "url": "https://gamewith.jp/mhwilds/487799",
+          "source": "GameWith",
+          "publishedAt": "2026-12-03T00:04:12.000Z",
           "isPR": false
         },
         {
@@ -582,12 +596,12 @@
     }
   ],
   "churn": {
-    "previousAt": "2026-12-05T15:00:19.408Z",
-    "previousCount": 82,
-    "newCount": 2
+    "previousAt": "2026-12-05T15:30:14.577Z",
+    "previousCount": 80,
+    "newCount": 3
   },
   "updateGapMin": 30,
-  "nextUpdateAt": "2026-12-05T16:00:14.577Z",
+  "nextUpdateAt": "2026-12-05T16:30:14.707Z",
   "items": [
     {
       "id": "c8c55c2aa94c",
@@ -608,7 +622,7 @@
       "isPR": false,
       "viaGoogle": false,
       "sourceKind": "news",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "27a4249eeeed",
@@ -644,48 +658,6 @@
         "collab"
       ],
       "series": [],
-      "isOfficial": false,
-      "isPR": false,
-      "viaGoogle": false,
-      "sourceKind": "news",
-      "isNew": false
-    },
-    {
-      "id": "21de9b7fb3e2",
-      "title": "【アウトランダーズ】リュウノスケの評価とおすすめ最強装備・編成【モンハンアウトランダーズ】",
-      "url": "https://gamewith.jp/mhoutlanders/577455",
-      "host": "gamewith.jp",
-      "source": "GameWith",
-      "summary": "",
-      "publishedAt": "2026-12-05T13:29:30.000Z",
-      "image": "https://img.gamewith.jp/article/thumbnail/rectangle/577455.png?date=1790214244",
-      "categories": [
-        "guide"
-      ],
-      "series": [
-        "outlanders"
-      ],
-      "isOfficial": false,
-      "isPR": false,
-      "viaGoogle": false,
-      "sourceKind": "news",
-      "isNew": false
-    },
-    {
-      "id": "32957bedf320",
-      "title": "【アウトランダーズ】エンショウの評価とおすすめ最強装備・編成【モンハンアウトランダーズ】",
-      "url": "https://gamewith.jp/mhoutlanders/577460",
-      "host": "gamewith.jp",
-      "source": "GameWith",
-      "summary": "",
-      "publishedAt": "2026-12-05T13:20:06.000Z",
-      "image": "https://img.gamewith.jp/article/thumbnail/rectangle/577460.png?date=1790214483",
-      "categories": [
-        "guide"
-      ],
-      "series": [
-        "outlanders"
-      ],
       "isOfficial": false,
       "isPR": false,
       "viaGoogle": false,
@@ -817,6 +789,27 @@
       "viaGoogle": false,
       "sourceKind": "news",
       "isNew": false
+    },
+    {
+      "id": "dcc60bf853dc",
+      "title": "【アウトランダーズ】スティリアの評価とおすすめ最強装備・編成【モンハンアウトランダーズ】",
+      "url": "https://gamewith.jp/mhoutlanders/588284",
+      "host": "gamewith.jp",
+      "source": "GameWith",
+      "summary": "",
+      "publishedAt": "2026-12-05T12:29:11.000Z",
+      "image": "https://img.gamewith.jp/article/thumbnail/rectangle/588284.png?date=1795762525",
+      "categories": [
+        "guide"
+      ],
+      "series": [
+        "outlanders"
+      ],
+      "isOfficial": false,
+      "isPR": false,
+      "viaGoogle": false,
+      "sourceKind": "news",
+      "isNew": true
     },
     {
       "id": "c5a9ba790304",
@@ -1126,6 +1119,48 @@
       ],
       "series": [
         "wilds"
+      ],
+      "isOfficial": false,
+      "isPR": false,
+      "viaGoogle": false,
+      "sourceKind": "news",
+      "isNew": false
+    },
+    {
+      "id": "32957bedf320",
+      "title": "【アウトランダーズ】エンショウの評価とおすすめ最強装備・編成【モンハンアウトランダーズ】",
+      "url": "https://gamewith.jp/mhoutlanders/577460",
+      "host": "gamewith.jp",
+      "source": "GameWith",
+      "summary": "",
+      "publishedAt": "2026-12-05T07:00:17.000Z",
+      "image": "https://img.gamewith.jp/article/thumbnail/rectangle/577460.png?date=1790214483",
+      "categories": [
+        "guide"
+      ],
+      "series": [
+        "outlanders"
+      ],
+      "isOfficial": false,
+      "isPR": false,
+      "viaGoogle": false,
+      "sourceKind": "news",
+      "isNew": false
+    },
+    {
+      "id": "21de9b7fb3e2",
+      "title": "【アウトランダーズ】リュウノスケの評価とおすすめ最強装備・編成【モンハンアウトランダーズ】",
+      "url": "https://gamewith.jp/mhoutlanders/577455",
+      "host": "gamewith.jp",
+      "source": "GameWith",
+      "summary": "",
+      "publishedAt": "2026-12-05T06:06:08.000Z",
+      "image": "https://img.gamewith.jp/article/thumbnail/rectangle/577455.png?date=1790214244",
+      "categories": [
+        "guide"
+      ],
+      "series": [
+        "outlanders"
       ],
       "isOfficial": false,
       "isPR": false,
@@ -1446,27 +1481,6 @@
       "viaGoogle": false,
       "sourceKind": "news",
       "isNew": false
-    },
-    {
-      "id": "589a08725415",
-      "title": "【アウトランダーズ】アップデート最新情報まとめ【モンハンアウトランダーズ】",
-      "url": "https://gamewith.jp/mhoutlanders/587366",
-      "host": "gamewith.jp",
-      "source": "GameWith",
-      "summary": "",
-      "publishedAt": "2026-12-04T13:48:41.000Z",
-      "image": "https://img.gamewith.jp/article/thumbnail/rectangle/587366.png?date=1794371151",
-      "categories": [
-        "update"
-      ],
-      "series": [
-        "outlanders"
-      ],
-      "isOfficial": false,
-      "isPR": false,
-      "viaGoogle": false,
-      "sourceKind": "news",
-      "isNew": true
     },
     {
       "id": "764ade4c2fab",
@@ -1803,6 +1817,27 @@
       "isNew": false
     },
     {
+      "id": "2eaa4033eddc",
+      "title": "Nintendo Switch 2 版『モンスターハンターワイルズ』が本日12月4日（金）に発売。「ローカル通信」で近くの人と最大4人でマルチプレイなど様々なプレイスタイルを楽しもう！",
+      "url": "https://prtimes.jp/main/html/rd/p/000006197.000013450.html",
+      "host": "prtimes.jp",
+      "source": "PR TIMES",
+      "summary": "",
+      "publishedAt": "2026-12-04T05:41:39.000Z",
+      "image": "https://prcdn.freetls.fastly.net/release_image/13450/6197/13450-6197-dddc1f5938194a45e3f5b6a5ad60b41e-1920x1080.jpg?format=jpeg&auto=webp&fit=bounds&width=2400&height=1260",
+      "categories": [
+        "other"
+      ],
+      "series": [
+        "wilds"
+      ],
+      "isOfficial": false,
+      "isPR": true,
+      "viaGoogle": false,
+      "sourceKind": "news",
+      "isNew": true
+    },
+    {
       "id": "2bfb4d991245",
       "title": "「モンスターハンター」と「どうぶつの森」を融合！？ “ほのぼの系ソウルライク”「Apomo District」，2027年に発売",
       "url": "https://www.4gamer.net/games/063/G106394/20261204022/",
@@ -1976,7 +2011,7 @@
       "source": "GAME Watch",
       "summary": "",
       "publishedAt": "2026-12-03T15:00:00.000Z",
-      "image": "https://game.watch.impress.co.jp/img/gmw/list/2161/006/022.jpg",
+      "image": "",
       "categories": [
         "other"
       ],
@@ -2199,6 +2234,27 @@
       "viaGoogle": false,
       "sourceKind": "official",
       "isNew": false
+    },
+    {
+      "id": "50fcac5e5963",
+      "title": "【モンハンワイルズ】ナナイロカネの集め方と精錬方法【モンスターハンターワイルズ】",
+      "url": "https://gamewith.jp/mhwilds/487799",
+      "host": "gamewith.jp",
+      "source": "GameWith",
+      "summary": "",
+      "publishedAt": "2026-12-03T00:04:12.000Z",
+      "image": "https://img.gamewith.jp/article/thumbnail/rectangle/487799.png?date=1755060453",
+      "categories": [
+        "other"
+      ],
+      "series": [
+        "wilds"
+      ],
+      "isOfficial": false,
+      "isPR": false,
+      "viaGoogle": false,
+      "sourceKind": "news",
+      "isNew": true
     },
     {
       "id": "ce5953ef1ee6",
