@@ -1,13 +1,13 @@
 {
-  "updatedAt": "2026-12-05T07:30:18.313Z",
+  "updatedAt": "2026-12-05T08:00:15.977Z",
   "site": {
     "title": "モンハン速報",
     "tagline": "モンスターハンター関連のニュースを、あちこちから集めてまとめています。",
     "url": "https://mhmatome.gamelab.website/",
     "contactUrl": "https://docs.google.com/forms/d/e/1FAIpQLSesWyhmZ6sRS_ve-c3X2KqF_wC5PK2TgwgQbTKmnQltSlg5Jw/viewform"
   },
-  "total": 87,
-  "todayCount": 30,
+  "total": 89,
+  "todayCount": 32,
   "categories": [
     {
       "id": "new",
@@ -27,12 +27,12 @@
     {
       "id": "collab",
       "label": "コラボ",
-      "count": 5
+      "count": 6
     },
     {
       "id": "goods",
       "label": "グッズ・フィギュア",
-      "count": 7
+      "count": 6
     },
     {
       "id": "media",
@@ -42,7 +42,7 @@
     {
       "id": "guide",
       "label": "攻略・データ",
-      "count": 23
+      "count": 24
     },
     {
       "id": "sale",
@@ -62,7 +62,7 @@
     {
       "id": "other",
       "label": "その他",
-      "count": 41
+      "count": 42
     }
   ],
   "series": [
@@ -94,20 +94,20 @@
     {
       "id": "outlanders",
       "label": "アウトランダーズ",
-      "count": 21
+      "count": 23
     }
   ],
   "sources": [
     {
       "name": "GameWith",
-      "count": 34
-    },
-    {
-      "name": "ニコニコニュース",
-      "count": 4
+      "count": 36
     },
     {
       "name": "Yahoo!ニュース",
+      "count": 5
+    },
+    {
+      "name": "ニコニコニュース",
       "count": 4
     },
     {
@@ -127,10 +127,6 @@
       "count": 3
     },
     {
-      "name": "インサイド",
-      "count": 3
-    },
-    {
       "name": "GAME Watch",
       "count": 3
     },
@@ -140,6 +136,10 @@
     },
     {
       "name": "ASCII.jp",
+      "count": 2
+    },
+    {
+      "name": "インサイド",
       "count": 2
     },
     {
@@ -183,7 +183,7 @@
       "count": 1
     },
     {
-      "name": "電ファミニコゲーマー",
+      "name": "Hypebeast",
       "count": 1
     },
     {
@@ -196,6 +196,10 @@
     },
     {
       "name": "共同通信PRワイヤー",
+      "count": 1
+    },
+    {
+      "name": "SmartNews",
       "count": 1
     },
     {
@@ -217,10 +221,6 @@
     {
       "name": "オタク総研",
       "count": 1
-    },
-    {
-      "name": "ライフハッカー",
-      "count": 1
     }
   ],
   "topics": [
@@ -232,8 +232,8 @@
       "image": "https://www.inside-games.jp/imgs/rss/1816424.png",
       "leadSource": "インサイド",
       "publishedAt": "2026-12-05T04:18:25.000Z",
-      "sourceCount": 9,
-      "articleCount": 10,
+      "sourceCount": 8,
+      "articleCount": 9,
       "categories": [
         "goods",
         "other"
@@ -246,7 +246,7 @@
       "articles": [
         {
           "title": "「モンスターハンターワイルズ」くじがカプくじオンラインで再販！S賞は全長約45cmのオトモアイルーぬいぐるみ",
-          "url": "https://news.nicovideo.jp/watch/nw20090887?news_ref",
+          "url": "https://news.nicovideo.jp/watch/nw20090887?from",
           "source": "ニコニコニュース",
           "publishedAt": "2026-12-05T04:18:25.000Z",
           "isPR": false
@@ -273,13 +273,6 @@
           "isPR": false
         },
         {
-          "title": "『モンハンワイルズ』全長約45cmの“メガBIG”オトモアイルーぬいぐるみが当たるオンラインくじがSwitch 2版発売を記念して再販。「簡易キャンプ型きんちゃく」など作中アイテムを模した全21種",
-          "url": "https://news.denfaminicogamer.jp/news/2612042u",
-          "source": "電ファミニコゲーマー",
-          "publishedAt": "2026-12-04T02:46:00.000Z",
-          "isPR": false
-        },
-        {
           "title": "大好評を博した『モンスターハンターワイルズ』オンラインくじが、Nintendo Switch™2 版の発売を記念して、待望の再販売決定！",
           "url": "https://prtimes.jp/main/html/rd/p/000006194.000013450.html",
           "source": "PR TIMES",
@@ -298,6 +291,13 @@
           "url": "https://game.watch.impress.co.jp/docs/news/2161028.html",
           "source": "GAME Watch",
           "publishedAt": "2026-12-03T15:00:00.000Z",
+          "isPR": false
+        },
+        {
+          "title": "【モンハンワイルズ】序盤体験版のはどこまで遊べる？引き継ぎ方法【モンスターハンターワイルズ】",
+          "url": "https://gamewith.jp/mhwilds/571203",
+          "source": "GameWith",
+          "publishedAt": "2026-12-03T04:38:12.000Z",
           "isPR": false
         }
       ]
@@ -374,24 +374,31 @@
     },
     {
       "id": "ced85e520ef4",
-      "title": "『モンハンワイルズ』がアウトドアブランド「CHUMS」とコラボ！可愛らしいデザインに注目",
-      "summary": "アウトドア・カジュアルブランド「CHUMS（チャムス）」と『モンスターハンターワイルズ』のコラボアイテムが発売！",
-      "url": "https://www.inside-games.jp/article/2026/12/04/192097.html",
-      "image": "https://www.inside-games.jp/imgs/rss/1815121.jpg",
-      "leadSource": "インサイド",
+      "title": "『モンハンワイルズ』がアウトドアブランド「CHUMS」とコラボ！可愛らしいデザインに注目（インサイド）",
+      "summary": "",
+      "url": "https://news.yahoo.co.jp/articles/62304da33bd203c03869c8a3f0348d40e6e8ae8f",
+      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261204-00000057-isd-000-1-view.jpg?exp=10800",
+      "leadSource": "Yahoo!ニュース",
       "publishedAt": "2026-12-04T08:45:03.000Z",
-      "sourceCount": 4,
-      "articleCount": 6,
+      "sourceCount": 5,
+      "articleCount": 7,
       "categories": [
         "collab",
         "guide"
       ],
       "keywords": [
-        "モンハンワイルズ",
         "モンスターハンターワイルズ",
-        "chums"
+        "chums",
+        "コラボ"
       ],
       "articles": [
+        {
+          "title": "CHUMS が『モンスターハンターワイルズ』とコラボ ── ブービーバードとアイルーを描いた全8型",
+          "url": "https://hypebeast.com/jp/2026/12/chums-monster-hunter-wilds-collaboration-info",
+          "source": "Hypebeast",
+          "publishedAt": "2026-12-04T03:36:45.000Z",
+          "isPR": false
+        },
         {
           "title": "『モンスターハンターワイルズ』とCHUMSがコラボ ブービーバードとオトモアイルーが共演（リアルサウンド）",
           "url": "https://news.yahoo.co.jp/articles/5e4733023df2b5612479556b79189b519bb79db9",
@@ -652,13 +659,97 @@
     }
   ],
   "churn": {
-    "previousAt": "2026-12-05T07:00:16.635Z",
-    "previousCount": 88,
-    "newCount": 3
+    "previousAt": "2026-12-05T07:30:18.313Z",
+    "previousCount": 87,
+    "newCount": 4
   },
   "updateGapMin": 30,
-  "nextUpdateAt": "2026-12-05T08:00:18.313Z",
+  "nextUpdateAt": "2026-12-05T08:30:15.977Z",
   "items": [
+    {
+      "id": "c5a9ba790304",
+      "title": "【アウトランダーズ】ブリックスの評価とおすすめ最強装備・編成【モンハンアウトランダーズ】",
+      "url": "https://gamewith.jp/mhoutlanders/577456",
+      "host": "gamewith.jp",
+      "source": "GameWith",
+      "summary": "",
+      "publishedAt": "2026-12-05T06:25:26.000Z",
+      "image": "https://img.gamewith.jp/article/thumbnail/rectangle/577456.png?date=1790214292",
+      "categories": [
+        "guide"
+      ],
+      "series": [
+        "outlanders"
+      ],
+      "isOfficial": false,
+      "isPR": false,
+      "viaGoogle": false,
+      "sourceKind": "news",
+      "isNew": false
+    },
+    {
+      "id": "21de9b7fb3e2",
+      "title": "【アウトランダーズ】リュウノスケの評価とおすすめ最強装備・編成【モンハンアウトランダーズ】",
+      "url": "https://gamewith.jp/mhoutlanders/577455",
+      "host": "gamewith.jp",
+      "source": "GameWith",
+      "summary": "",
+      "publishedAt": "2026-12-05T06:06:08.000Z",
+      "image": "https://img.gamewith.jp/article/thumbnail/rectangle/577455.png?date=1790214244",
+      "categories": [
+        "guide"
+      ],
+      "series": [
+        "outlanders"
+      ],
+      "isOfficial": false,
+      "isPR": false,
+      "viaGoogle": false,
+      "sourceKind": "news",
+      "isNew": false
+    },
+    {
+      "id": "c2e889543125",
+      "title": "【アウトランダーズ】絵装の厳選方法とおすすめ効果【モンハンアウトランダーズ】",
+      "url": "https://gamewith.jp/mhoutlanders/575851",
+      "host": "gamewith.jp",
+      "source": "GameWith",
+      "summary": "",
+      "publishedAt": "2026-12-05T06:01:19.000Z",
+      "image": "https://img.gamewith.jp/article/thumbnail/rectangle/575851.png?date=1789454673",
+      "categories": [
+        "guide"
+      ],
+      "series": [
+        "outlanders"
+      ],
+      "isOfficial": false,
+      "isPR": false,
+      "viaGoogle": false,
+      "sourceKind": "news",
+      "isNew": false
+    },
+    {
+      "id": "3c93af39972d",
+      "title": "【アウトランダーズ】ミドリの評価とおすすめ最強装備・編成【モンハンアウトランダーズ】",
+      "url": "https://gamewith.jp/mhoutlanders/577465",
+      "host": "gamewith.jp",
+      "source": "GameWith",
+      "summary": "",
+      "publishedAt": "2026-12-05T05:25:44.000Z",
+      "image": "https://img.gamewith.jp/article/thumbnail/rectangle/577465.png?date=1790214699",
+      "categories": [
+        "guide"
+      ],
+      "series": [
+        "outlanders"
+      ],
+      "isOfficial": false,
+      "isPR": false,
+      "viaGoogle": false,
+      "sourceKind": "news",
+      "isNew": false
+    },
     {
       "id": "27a4249eeeed",
       "title": "【アウトランダーズ】マドレの評価とおすすめ最強装備・編成【モンハンアウトランダーズ】",
@@ -668,6 +759,48 @@
       "summary": "",
       "publishedAt": "2026-12-05T04:49:06.000Z",
       "image": "https://img.gamewith.jp/article/thumbnail/rectangle/577464.png?date=1790214658",
+      "categories": [
+        "guide"
+      ],
+      "series": [
+        "outlanders"
+      ],
+      "isOfficial": false,
+      "isPR": false,
+      "viaGoogle": false,
+      "sourceKind": "news",
+      "isNew": false
+    },
+    {
+      "id": "3f0f828f5436",
+      "title": "【アウトランダーズ】アケニアの評価とおすすめ最強装備・編成【モンハンアウトランダーズ】",
+      "url": "https://gamewith.jp/mhoutlanders/577458",
+      "host": "gamewith.jp",
+      "source": "GameWith",
+      "summary": "",
+      "publishedAt": "2026-12-05T04:38:13.000Z",
+      "image": "https://img.gamewith.jp/article/thumbnail/rectangle/577458.png?date=1790214381",
+      "categories": [
+        "guide"
+      ],
+      "series": [
+        "outlanders"
+      ],
+      "isOfficial": false,
+      "isPR": false,
+      "viaGoogle": false,
+      "sourceKind": "news",
+      "isNew": false
+    },
+    {
+      "id": "140b6b8decfd",
+      "title": "【アウトランダーズ】クレスの評価とおすすめ最強装備・編成【モンハンアウトランダーズ】",
+      "url": "https://gamewith.jp/mhoutlanders/577459",
+      "host": "gamewith.jp",
+      "source": "GameWith",
+      "summary": "",
+      "publishedAt": "2026-12-05T04:33:39.000Z",
+      "image": "https://img.gamewith.jp/article/thumbnail/rectangle/577459.png?date=1790214418",
       "categories": [
         "guide"
       ],
@@ -704,7 +837,7 @@
     {
       "id": "8bdd04abaa65",
       "title": "「モンスターハンターワイルズ」くじがカプくじオンラインで再販！S賞は全長約45cmのオトモアイルーぬいぐるみ",
-      "url": "https://news.nicovideo.jp/watch/nw20090887?news_ref",
+      "url": "https://news.nicovideo.jp/watch/nw20090887?from",
       "host": "news.nicovideo.jp",
       "source": "ニコニコニュース",
       "summary": "",
@@ -723,14 +856,14 @@
       "isNew": false
     },
     {
-      "id": "c5a9ba790304",
-      "title": "【アウトランダーズ】ブリックスの評価とおすすめ最強装備・編成【モンハンアウトランダーズ】",
-      "url": "https://gamewith.jp/mhoutlanders/577456",
+      "id": "1822a68ef9e9",
+      "title": "【アウトランダーズ】SSRキャラのおすすめ凸数と心得一覧【モンハンアウトランダーズ】",
+      "url": "https://gamewith.jp/mhoutlanders/589366",
       "host": "gamewith.jp",
       "source": "GameWith",
       "summary": "",
-      "publishedAt": "2026-12-05T04:16:05.000Z",
-      "image": "https://img.gamewith.jp/article/thumbnail/rectangle/577456.png?date=1790214292",
+      "publishedAt": "2026-12-05T03:56:08.000Z",
+      "image": "https://img.gamewith.jp/article/thumbnail/rectangle/589366.png?date=1795178093",
       "categories": [
         "guide"
       ],
@@ -744,16 +877,37 @@
       "isNew": false
     },
     {
-      "id": "1822a68ef9e9",
-      "title": "【アウトランダーズ】SSRキャラのおすすめ凸数と心得一覧【モンハンアウトランダーズ】",
-      "url": "https://gamewith.jp/mhoutlanders/589366",
+      "id": "ebe0f30bc1c3",
+      "title": "【アウトランダーズ】ルカの評価とおすすめ最強装備・編成【モンハンアウトランダーズ】",
+      "url": "https://gamewith.jp/mhoutlanders/577461",
       "host": "gamewith.jp",
       "source": "GameWith",
       "summary": "",
-      "publishedAt": "2026-12-05T03:56:08.000Z",
-      "image": "https://img.gamewith.jp/article/thumbnail/rectangle/589366.png?date=1795178093",
+      "publishedAt": "2026-12-05T03:50:11.000Z",
+      "image": "https://img.gamewith.jp/article/thumbnail/rectangle/577461.png?date=1790214525",
       "categories": [
         "guide"
+      ],
+      "series": [
+        "outlanders"
+      ],
+      "isOfficial": false,
+      "isPR": false,
+      "viaGoogle": false,
+      "sourceKind": "news",
+      "isNew": false
+    },
+    {
+      "id": "8538da1deffa",
+      "title": "【アウトランダーズ】匿名依頼クエストの報酬と進め方【モンハンアウトランダーズ】",
+      "url": "https://gamewith.jp/mhoutlanders/587111",
+      "host": "gamewith.jp",
+      "source": "GameWith",
+      "summary": "",
+      "publishedAt": "2026-12-05T03:31:04.000Z",
+      "image": "https://img.gamewith.jp/article/thumbnail/rectangle/587111.png?date=1794025592",
+      "categories": [
+        "other"
       ],
       "series": [
         "outlanders"
@@ -784,6 +938,27 @@
       "viaGoogle": false,
       "sourceKind": "news",
       "isNew": false
+    },
+    {
+      "id": "dcc60bf853dc",
+      "title": "【アウトランダーズ】スティリアの評価とおすすめ最強装備・編成【モンハンアウトランダーズ】",
+      "url": "https://gamewith.jp/mhoutlanders/588284",
+      "host": "gamewith.jp",
+      "source": "GameWith",
+      "summary": "",
+      "publishedAt": "2026-12-05T02:24:03.000Z",
+      "image": "https://img.gamewith.jp/article/thumbnail/rectangle/588284.png?date=1795762525",
+      "categories": [
+        "guide"
+      ],
+      "series": [
+        "outlanders"
+      ],
+      "isOfficial": false,
+      "isPR": false,
+      "viaGoogle": false,
+      "sourceKind": "news",
+      "isNew": true
     },
     {
       "id": "27c9fc4d4dbe",
@@ -870,27 +1045,6 @@
       "isNew": false
     },
     {
-      "id": "c2e889543125",
-      "title": "【アウトランダーズ】絵装の厳選方法とおすすめ効果【モンハンアウトランダーズ】",
-      "url": "https://gamewith.jp/mhoutlanders/575851",
-      "host": "gamewith.jp",
-      "source": "GameWith",
-      "summary": "",
-      "publishedAt": "2026-12-05T01:19:38.000Z",
-      "image": "https://img.gamewith.jp/article/thumbnail/rectangle/575851.png?date=1789454673",
-      "categories": [
-        "guide"
-      ],
-      "series": [
-        "outlanders"
-      ],
-      "isOfficial": false,
-      "isPR": false,
-      "viaGoogle": false,
-      "sourceKind": "news",
-      "isNew": false
-    },
-    {
       "id": "1bc70efb0ed3",
       "title": "Switch 2版『モンスターハンターワイルズ』発売。最大4人で遊べるローカル通信対応、DL版は特別価格3,742円で販売中（1/7まで）",
       "url": "https://corriente.jp/monster-hunter-wilds-switch-2-launch/",
@@ -909,7 +1063,7 @@
       "isPR": false,
       "viaGoogle": false,
       "sourceKind": "news",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "d110bef230ec",
@@ -954,27 +1108,6 @@
       "isNew": false
     },
     {
-      "id": "21de9b7fb3e2",
-      "title": "【アウトランダーズ】リュウノスケの評価とおすすめ最強装備・編成【モンハンアウトランダーズ】",
-      "url": "https://gamewith.jp/mhoutlanders/577455",
-      "host": "gamewith.jp",
-      "source": "GameWith",
-      "summary": "",
-      "publishedAt": "2026-12-05T00:42:06.000Z",
-      "image": "https://img.gamewith.jp/article/thumbnail/rectangle/577455.png?date=1790214244",
-      "categories": [
-        "guide"
-      ],
-      "series": [
-        "outlanders"
-      ],
-      "isOfficial": false,
-      "isPR": false,
-      "viaGoogle": false,
-      "sourceKind": "news",
-      "isNew": false
-    },
-    {
       "id": "41fc038f1f82",
       "title": "『モンハンNow』奇抜過ぎる重ね着が登場!! まもなく始まる拠点要撃戦＆大量出現イベントをおさらいしよう",
       "url": "https://getnews.jp/archives/3759899",
@@ -996,27 +1129,6 @@
       "isNew": false
     },
     {
-      "id": "3c93af39972d",
-      "title": "【アウトランダーズ】ミドリの評価とおすすめ最強装備・編成【モンハンアウトランダーズ】",
-      "url": "https://gamewith.jp/mhoutlanders/577465",
-      "host": "gamewith.jp",
-      "source": "GameWith",
-      "summary": "",
-      "publishedAt": "2026-12-04T23:49:21.000Z",
-      "image": "https://img.gamewith.jp/article/thumbnail/rectangle/577465.png?date=1790214699",
-      "categories": [
-        "guide"
-      ],
-      "series": [
-        "outlanders"
-      ],
-      "isOfficial": false,
-      "isPR": false,
-      "viaGoogle": false,
-      "sourceKind": "news",
-      "isNew": false
-    },
-    {
       "id": "88c9aff476be",
       "title": "【アウトランダーズ】ネルギガンテの弱点と攻略【モンハンアウトランダーズ】",
       "url": "https://gamewith.jp/mhoutlanders/588204",
@@ -1025,27 +1137,6 @@
       "summary": "",
       "publishedAt": "2026-12-04T23:44:16.000Z",
       "image": "https://img.gamewith.jp/article/thumbnail/rectangle/588204.png?date=1794992723",
-      "categories": [
-        "guide"
-      ],
-      "series": [
-        "outlanders"
-      ],
-      "isOfficial": false,
-      "isPR": false,
-      "viaGoogle": false,
-      "sourceKind": "news",
-      "isNew": false
-    },
-    {
-      "id": "3f0f828f5436",
-      "title": "【アウトランダーズ】アケニアの評価とおすすめ最強装備・編成【モンハンアウトランダーズ】",
-      "url": "https://gamewith.jp/mhoutlanders/577458",
-      "host": "gamewith.jp",
-      "source": "GameWith",
-      "summary": "",
-      "publishedAt": "2026-12-04T23:37:38.000Z",
-      "image": "https://img.gamewith.jp/article/thumbnail/rectangle/577458.png?date=1790214381",
       "categories": [
         "guide"
       ],
@@ -1224,27 +1315,6 @@
       "isNew": false
     },
     {
-      "id": "140b6b8decfd",
-      "title": "【アウトランダーズ】クレスの評価とおすすめ最強装備・編成【モンハンアウトランダーズ】",
-      "url": "https://gamewith.jp/mhoutlanders/577459",
-      "host": "gamewith.jp",
-      "source": "GameWith",
-      "summary": "",
-      "publishedAt": "2026-12-04T16:27:11.000Z",
-      "image": "https://img.gamewith.jp/article/thumbnail/rectangle/577459.png?date=1790214418",
-      "categories": [
-        "guide"
-      ],
-      "series": [
-        "outlanders"
-      ],
-      "isOfficial": false,
-      "isPR": false,
-      "viaGoogle": false,
-      "sourceKind": "news",
-      "isNew": false
-    },
-    {
       "id": "1cb2e8a44636",
       "title": "Switch 2版「モンスターハンターワイルズ」が発売！最大4人のローカル通信や携帯モードなどさまざまなスタイルで狩りを楽しもう",
       "url": "https://www.gamer.ne.jp/news/202612040035/image/5/",
@@ -1258,27 +1328,6 @@
       ],
       "series": [
         "wilds"
-      ],
-      "isOfficial": false,
-      "isPR": false,
-      "viaGoogle": false,
-      "sourceKind": "news",
-      "isNew": false
-    },
-    {
-      "id": "ebe0f30bc1c3",
-      "title": "【アウトランダーズ】ルカの評価とおすすめ最強装備・編成【モンハンアウトランダーズ】",
-      "url": "https://gamewith.jp/mhoutlanders/577461",
-      "host": "gamewith.jp",
-      "source": "GameWith",
-      "summary": "",
-      "publishedAt": "2026-12-04T15:36:12.000Z",
-      "image": "https://img.gamewith.jp/article/thumbnail/rectangle/577461.png?date=1790214525",
-      "categories": [
-        "guide"
-      ],
-      "series": [
-        "outlanders"
       ],
       "isOfficial": false,
       "isPR": false,
@@ -1365,27 +1414,6 @@
         "wilds",
         "rise",
         "world"
-      ],
-      "isOfficial": false,
-      "isPR": false,
-      "viaGoogle": false,
-      "sourceKind": "news",
-      "isNew": false
-    },
-    {
-      "id": "8538da1deffa",
-      "title": "【アウトランダーズ】匿名依頼クエストの報酬と進め方【モンハンアウトランダーズ】",
-      "url": "https://gamewith.jp/mhoutlanders/587111",
-      "host": "gamewith.jp",
-      "source": "GameWith",
-      "summary": "",
-      "publishedAt": "2026-12-04T12:18:04.000Z",
-      "image": "https://img.gamewith.jp/article/thumbnail/rectangle/587111.png?date=1794025592",
-      "categories": [
-        "other"
-      ],
-      "series": [
-        "outlanders"
       ],
       "isOfficial": false,
       "isPR": false,
@@ -1542,13 +1570,13 @@
     },
     {
       "id": "ced85e520ef4",
-      "title": "『モンハンワイルズ』がアウトドアブランド「CHUMS」とコラボ！可愛らしいデザインに注目",
-      "url": "https://www.inside-games.jp/article/2026/12/04/192097.html",
-      "host": "inside-games.jp",
-      "source": "インサイド",
-      "summary": "アウトドア・カジュアルブランド「CHUMS（チャムス）」と『モンスターハンターワイルズ』のコラボアイテムが発売！",
+      "title": "『モンハンワイルズ』がアウトドアブランド「CHUMS」とコラボ！可愛らしいデザインに注目（インサイド）",
+      "url": "https://news.yahoo.co.jp/articles/62304da33bd203c03869c8a3f0348d40e6e8ae8f",
+      "host": "news.yahoo.co.jp",
+      "source": "Yahoo!ニュース",
+      "summary": "",
       "publishedAt": "2026-12-04T08:45:03.000Z",
-      "image": "https://www.inside-games.jp/imgs/rss/1815121.jpg",
+      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261204-00000057-isd-000-1-view.jpg?exp=10800",
       "categories": [
         "collab"
       ],
@@ -1703,6 +1731,27 @@
       "isNew": false
     },
     {
+      "id": "5f543fe6ecdf",
+      "title": "【アウトランダーズ】狩猟風物誌の進め方と報酬【モンハンアウトランダーズ】",
+      "url": "https://gamewith.jp/mhoutlanders/589327",
+      "host": "gamewith.jp",
+      "source": "GameWith",
+      "summary": "",
+      "publishedAt": "2026-12-04T04:39:59.000Z",
+      "image": "https://img.gamewith.jp/article/thumbnail/rectangle/589327.png?date=1795146017",
+      "categories": [
+        "other"
+      ],
+      "series": [
+        "outlanders"
+      ],
+      "isOfficial": false,
+      "isPR": false,
+      "viaGoogle": false,
+      "sourceKind": "news",
+      "isNew": true
+    },
+    {
       "id": "e6d79acfa4bd",
       "title": "アセンダンス攻略｜モンハンアセンダンスの最新情報",
       "url": "https://gamewith.jp/mhwilds/563096",
@@ -1722,16 +1771,16 @@
       "isNew": false
     },
     {
-      "id": "2276574ce68c",
-      "title": "『モンハンワイルズ』全長約45cmの“メガBIG”オトモアイルーぬいぐるみが当たるオンラインくじがSwitch 2版発売を記念して再販。「簡易キャンプ型きんちゃく」など作中アイテムを模した全21種",
-      "url": "https://news.denfaminicogamer.jp/news/2612042u",
-      "host": "news.denfaminicogamer.jp",
-      "source": "電ファミニコゲーマー",
+      "id": "463596d74806",
+      "title": "CHUMS が『モンスターハンターワイルズ』とコラボ ── ブービーバードとアイルーを描いた全8型",
+      "url": "https://hypebeast.com/jp/2026/12/chums-monster-hunter-wilds-collaboration-info",
+      "host": "hypebeast.com",
+      "source": "Hypebeast",
       "summary": "",
-      "publishedAt": "2026-12-04T02:46:00.000Z",
-      "image": "https://news.denfaminicogamer.jp/wp-content/uploads/2026/12/sub2-6-1024x573.png",
+      "publishedAt": "2026-12-04T03:36:45.000Z",
+      "image": "",
       "categories": [
-        "goods"
+        "collab"
       ],
       "series": [
         "wilds"
@@ -1813,7 +1862,7 @@
       "source": "GAME Watch",
       "summary": "",
       "publishedAt": "2026-12-03T15:00:00.000Z",
-      "image": "https://game.watch.impress.co.jp/img/gmw/list/2161/006/022.jpg",
+      "image": "",
       "categories": [
         "other"
       ],
@@ -1909,7 +1958,7 @@
       "isPR": false,
       "viaGoogle": false,
       "sourceKind": "news",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "0b93405b1192",
@@ -2099,6 +2148,27 @@
       "viaGoogle": false,
       "sourceKind": "news",
       "isNew": false
+    },
+    {
+      "id": "6949f9d16144",
+      "title": "『モンハンワイルズ』Switch 2版が26年12月4日発売 | スマートニュース",
+      "url": "https://news.google.com/rss/articles/CBMiywJBVV95cUxPMnZrSG1zeEVDSzBEdnptYWFJa3N6TERfM2RJMjRmR0lSN05KdnJIR25kdzdlX2NpaTJNLUZubGlWcUxSQnNNQ3BfR2JtLVdCdm1kTXBKZHUxUWNGbkVtNE1uTUJDMVhFNm1YWGxSYnVMODg3dTdPa3JWZWU3Y1cyZWtkalNNNDRNdmhaWHVOQ2FNRlVlemNscXBwOWpxYzFvUkozeTVMOW1UX1dEUGFQT0dSY25mY055amlWdlNjR0NReTVsLUJCZlQ4bFhJRERFU3BYRHNpQ3dadHp2YVpTOVJvUmtnRUt6enlqbzl2OGZDRmU4VnRkUlBOV3p4RVdfT0g3Z0FoX3hsRXlNY2hEWTB0em9XUkctV2NTQzR4eEpwdVhzTV9FT2JoMlFiaUJaU0J3blZTYm9HeEFWMTFMcFMycjlfQ0JlRDJv?oc=5",
+      "host": "smartnews.com",
+      "source": "SmartNews",
+      "summary": "",
+      "publishedAt": "2026-12-02T20:19:00.000Z",
+      "image": "",
+      "categories": [
+        "other"
+      ],
+      "series": [
+        "wilds"
+      ],
+      "isOfficial": false,
+      "isPR": false,
+      "viaGoogle": true,
+      "sourceKind": "news",
+      "isNew": true
     },
     {
       "id": "ddca70a3ce47",
@@ -2448,27 +2518,6 @@
       "image": "https://img.topics.smt.news.goo.ne.jp/picture/funglr_games/m_funglr_games-202612341973.jpg",
       "categories": [
         "new"
-      ],
-      "series": [
-        "wilds"
-      ],
-      "isOfficial": false,
-      "isPR": false,
-      "viaGoogle": false,
-      "sourceKind": "news",
-      "isNew": false
-    },
-    {
-      "id": "b191fa11e249",
-      "title": "Switch 2版『モンハンワイルズ』が来週発売、事前購入で14%OFF",
-      "url": "https://www.lifehacker.jp/article/2611-switch2-mh-wilds-sale/",
-      "host": "lifehacker.jp",
-      "source": "ライフハッカー",
-      "summary": "",
-      "publishedAt": "2026-12-02T08:00:00.000Z",
-      "image": "https://media.loom-app.com/loom/2026/11/28/f61bc76f-e281-40d6-9643-48c7abeccf8c/original.png?w=1200&h=630&f=jpg",
-      "categories": [
-        "other"
       ],
       "series": [
         "wilds"
