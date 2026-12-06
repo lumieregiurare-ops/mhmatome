@@ -1,13 +1,13 @@
 {
-  "updatedAt": "2026-12-06T01:30:16.568Z",
+  "updatedAt": "2026-12-06T02:00:18.450Z",
   "site": {
     "title": "モンハン速報",
     "tagline": "モンスターハンター関連のニュースを、あちこちから集めてまとめています。",
     "url": "https://mhmatome.gamelab.website/",
     "contactUrl": "https://docs.google.com/forms/d/e/1FAIpQLSesWyhmZ6sRS_ve-c3X2KqF_wC5PK2TgwgQbTKmnQltSlg5Jw/viewform"
   },
-  "total": 78,
-  "todayCount": 5,
+  "total": 80,
+  "todayCount": 9,
   "categories": [
     {
       "id": "new",
@@ -17,12 +17,12 @@
     {
       "id": "update",
       "label": "アップデート",
-      "count": 3
+      "count": 4
     },
     {
       "id": "event",
       "label": "イベント・クエスト",
-      "count": 1
+      "count": 0
     },
     {
       "id": "collab",
@@ -62,14 +62,14 @@
     {
       "id": "other",
       "label": "その他",
-      "count": 37
+      "count": 39
     }
   ],
   "series": [
     {
       "id": "wilds",
       "label": "ワイルズ",
-      "count": 51
+      "count": 53
     },
     {
       "id": "rise",
@@ -100,15 +100,15 @@
   "sources": [
     {
       "name": "GameWith",
-      "count": 38
+      "count": 39
+    },
+    {
+      "name": "AppBank",
+      "count": 6
     },
     {
       "name": "Yahoo!ニュース",
       "count": 5
-    },
-    {
-      "name": "AppBank",
-      "count": 4
     },
     {
       "name": "Gamer",
@@ -127,15 +127,11 @@
       "count": 2
     },
     {
-      "name": "GAME Watch",
-      "count": 2
-    },
-    {
       "name": "ワイルズ公式（Steam）",
       "count": 2
     },
     {
-      "name": "ニコニコニュース",
+      "name": "Excite エキサイト",
       "count": 1
     },
     {
@@ -195,6 +191,10 @@
       "count": 1
     },
     {
+      "name": "GAME Watch",
+      "count": 1
+    },
+    {
       "name": "ライブドアニュース",
       "count": 1
     },
@@ -204,6 +204,69 @@
     }
   ],
   "topics": [
+    {
+      "id": "1bc70efb0ed3",
+      "title": "Switch 2版『モンスターハンターワイルズ』発売。最大4人で遊べるローカル通信対応、DL版は特別価格3,742円で販売中（1/7まで）",
+      "summary": "",
+      "url": "https://corriente.jp/monster-hunter-wilds-switch-2-launch/",
+      "image": "https://corriente.jp/wp-content/uploads/2026/12/monster-hunter-wilds-switch2-keyvisual.webp",
+      "leadSource": "CoRRiENTE",
+      "publishedAt": "2026-12-05T01:18:32.000Z",
+      "sourceCount": 7,
+      "articleCount": 7,
+      "categories": [
+        "other"
+      ],
+      "keywords": [
+        "モンスターハンターワイルズ",
+        "発売",
+        "ローカル"
+      ],
+      "articles": [
+        {
+          "title": "Nintendo Switch 2版『モンスターハンターワイルズ』が12月4日発売！ ローカル通信で最大4人マルチに対応",
+          "url": "https://www.appbank.net/2026/12/04/game/3191284.php",
+          "source": "AppBank",
+          "publishedAt": "2026-12-04T13:50:46.000Z",
+          "isPR": false
+        },
+        {
+          "title": "Switch 2 版『モンスターハンターワイルズ』が本日12月4日に発売！ローンチトレーラーも公開",
+          "url": "https://ascii.jp/elem/000/004/458/4458179/",
+          "source": "ASCII.jp",
+          "publishedAt": "2026-12-04T10:50:00.000Z",
+          "isPR": false
+        },
+        {
+          "title": "カプコン、「モンスターハンターワイルズ」のＳｗｉｔｃｈ ２版を発売、最大４人のローカル通信に対応 - https://kabu-ir.com/",
+          "url": "https://kabu-ir.com/article/522203808.html",
+          "source": "https://kabu-ir.com/",
+          "publishedAt": "2026-12-04T08:20:34.000Z",
+          "isPR": false
+        },
+        {
+          "title": "Switch 2版「モンスターハンターワイルズ」が発売！最大4人のローカル通信や携帯モードなどさまざまなスタイルで狩りを楽しもう",
+          "url": "https://www.gamer.ne.jp/news/202612040035/",
+          "source": "Gamer",
+          "publishedAt": "2026-12-04T06:26:00.000Z",
+          "isPR": false
+        },
+        {
+          "title": "ローカル通信マルチプレイにも対応！『モンスターハンターワイルズ』Switch2版が発売！",
+          "url": "https://gamewith.jp/gamedb/10569/articles/66773",
+          "source": "GameWith",
+          "publishedAt": "2026-12-04T05:49:09.000Z",
+          "isPR": false
+        },
+        {
+          "title": "Nintendo Switch 2 版『モンスターハンターワイルズ』が本日12月4日（金）に発売。「ローカル通信」で近くの人と最大4人でマルチプレイなど様々なプレイスタイルを楽しもう！ | 株式会社カプコンのプレスリリース",
+          "url": "https://prtimes.jp/main/html/rd/p/000006197.000013450.html",
+          "source": "PR TIMES",
+          "publishedAt": "2026-12-04T05:41:39.000Z",
+          "isPR": true
+        }
+      ]
+    },
     {
       "id": "01b344a670ac",
       "title": "全長約45cmのオトモアイルーぬいぐるみが目玉 『モンハンワイルズ』カプくじオンライン再販 (リアルサウンド)",
@@ -257,62 +320,6 @@
           "url": "https://prtimes.jp/main/html/rd/p/000006194.000013450.html",
           "source": "PR TIMES",
           "publishedAt": "2026-12-04T02:00:02.000Z",
-          "isPR": true
-        }
-      ]
-    },
-    {
-      "id": "1bc70efb0ed3",
-      "title": "Switch 2版『モンスターハンターワイルズ』発売。最大4人で遊べるローカル通信対応、DL版は特別価格3,742円で販売中（1/7まで）",
-      "summary": "",
-      "url": "https://corriente.jp/monster-hunter-wilds-switch-2-launch/",
-      "image": "https://corriente.jp/wp-content/uploads/2026/12/monster-hunter-wilds-switch2-keyvisual.webp",
-      "leadSource": "CoRRiENTE",
-      "publishedAt": "2026-12-05T01:18:32.000Z",
-      "sourceCount": 6,
-      "articleCount": 6,
-      "categories": [
-        "other"
-      ],
-      "keywords": [
-        "モンスターハンターワイルズ",
-        "発売",
-        "ローカル"
-      ],
-      "articles": [
-        {
-          "title": "Switch 2 版『モンスターハンターワイルズ』が本日12月4日に発売！ローンチトレーラーも公開",
-          "url": "https://ascii.jp/elem/000/004/458/4458179/",
-          "source": "ASCII.jp",
-          "publishedAt": "2026-12-04T10:50:00.000Z",
-          "isPR": false
-        },
-        {
-          "title": "カプコン、「モンスターハンターワイルズ」のＳｗｉｔｃｈ ２版を発売、最大４人のローカル通信に対応 - https://kabu-ir.com/",
-          "url": "https://kabu-ir.com/article/522203808.html",
-          "source": "https://kabu-ir.com/",
-          "publishedAt": "2026-12-04T08:20:34.000Z",
-          "isPR": false
-        },
-        {
-          "title": "Switch 2版「モンスターハンターワイルズ」が発売！最大4人のローカル通信や携帯モードなどさまざまなスタイルで狩りを楽しもう",
-          "url": "https://www.gamer.ne.jp/news/202612040035/",
-          "source": "Gamer",
-          "publishedAt": "2026-12-04T06:26:00.000Z",
-          "isPR": false
-        },
-        {
-          "title": "ローカル通信マルチプレイにも対応！『モンスターハンターワイルズ』Switch2版が発売！",
-          "url": "https://gamewith.jp/gamedb/10569/articles/66773",
-          "source": "GameWith",
-          "publishedAt": "2026-12-04T05:49:09.000Z",
-          "isPR": false
-        },
-        {
-          "title": "Nintendo Switch 2 版『モンスターハンターワイルズ』が本日12月4日（金）に発売。「ローカル通信」で近くの人と最大4人でマルチプレイなど様々なプレイスタイルを楽しもう！ | 株式会社カプコンのプレスリリース",
-          "url": "https://prtimes.jp/main/html/rd/p/000006197.000013450.html",
-          "source": "PR TIMES",
-          "publishedAt": "2026-12-04T05:41:39.000Z",
           "isPR": true
         }
       ]
@@ -499,16 +506,129 @@
           "isPR": false
         }
       ]
+    },
+    {
+      "id": "197d12eee359",
+      "title": "「アイルーのクレープ屋さん」に新作クレープが12月4日から登場！「モンハンワイルズ」のヌ・エグドラがモチーフに（Saiga NAK）",
+      "summary": "",
+      "url": "https://topics.smt.docomo.ne.jp/article/funglr_games/trend/funglr_games-202612342099",
+      "image": "https://img.topics.smt.news.goo.ne.jp/picture/funglr_games/m_funglr_games-202612342099.jpg",
+      "leadSource": "ｄメニューニュース",
+      "publishedAt": "2026-12-04T08:00:00.000Z",
+      "sourceCount": 2,
+      "articleCount": 2,
+      "categories": [
+        "new",
+        "other"
+      ],
+      "keywords": [
+        "モンハンワイルズ",
+        "アイルー",
+        "クレープ"
+      ],
+      "articles": [
+        {
+          "title": "『モンハンワイルズ』の黒い炎「ヌ・エグドラ」がクレープに！ アイルーのクレープ屋さんで12月4日発売",
+          "url": "https://www.appbank.net/2026/12/03/casual-food/3187172.php",
+          "source": "AppBank",
+          "publishedAt": "2026-12-03T14:08:09.000Z",
+          "isPR": false
+        }
+      ]
     }
   ],
   "churn": {
-    "previousAt": "2026-12-06T01:00:14.124Z",
-    "previousCount": 80,
-    "newCount": 1
+    "previousAt": "2026-12-06T01:30:16.568Z",
+    "previousCount": 78,
+    "newCount": 3
   },
   "updateGapMin": 30,
-  "nextUpdateAt": "2026-12-06T02:00:16.568Z",
+  "nextUpdateAt": "2026-12-06T02:30:18.450Z",
   "items": [
+    {
+      "id": "026131522637",
+      "title": "「Nintendo Switch 2（日本語・国内専用）」と「モンハンワイルズ」のセットが本日発売「Nintendo Switch Online個人プラン3か月利用券（90日間）」も付属",
+      "url": "http://www.excite.co.jp/news/article/game_watch_1501238169810174631/",
+      "host": "excite.co.jp",
+      "source": "Excite エキサイト",
+      "summary": "",
+      "publishedAt": "2026-12-06T01:09:10.000Z",
+      "image": "",
+      "categories": [
+        "other"
+      ],
+      "series": [
+        "wilds"
+      ],
+      "isOfficial": false,
+      "isPR": false,
+      "viaGoogle": false,
+      "sourceKind": "news",
+      "isNew": false
+    },
+    {
+      "id": "32957bedf320",
+      "title": "【アウトランダーズ】エンショウの評価とおすすめ最強装備・編成【モンハンアウトランダーズ】",
+      "url": "https://gamewith.jp/mhoutlanders/577460",
+      "host": "gamewith.jp",
+      "source": "GameWith",
+      "summary": "",
+      "publishedAt": "2026-12-05T23:58:29.000Z",
+      "image": "https://img.gamewith.jp/article/thumbnail/rectangle/577460.png?date=1790214483",
+      "categories": [
+        "guide"
+      ],
+      "series": [
+        "outlanders"
+      ],
+      "isOfficial": false,
+      "isPR": false,
+      "viaGoogle": false,
+      "sourceKind": "news",
+      "isNew": false
+    },
+    {
+      "id": "ebe0f30bc1c3",
+      "title": "【アウトランダーズ】ルカの評価とおすすめ最強装備・編成【モンハンアウトランダーズ】",
+      "url": "https://gamewith.jp/mhoutlanders/577461",
+      "host": "gamewith.jp",
+      "source": "GameWith",
+      "summary": "",
+      "publishedAt": "2026-12-05T23:54:08.000Z",
+      "image": "https://img.gamewith.jp/article/thumbnail/rectangle/577461.png?date=1790214525",
+      "categories": [
+        "guide"
+      ],
+      "series": [
+        "outlanders"
+      ],
+      "isOfficial": false,
+      "isPR": false,
+      "viaGoogle": false,
+      "sourceKind": "news",
+      "isNew": false
+    },
+    {
+      "id": "c5a9ba790304",
+      "title": "【アウトランダーズ】ブリックスの評価とおすすめ最強装備・編成【モンハンアウトランダーズ】",
+      "url": "https://gamewith.jp/mhoutlanders/577456",
+      "host": "gamewith.jp",
+      "source": "GameWith",
+      "summary": "",
+      "publishedAt": "2026-12-05T23:18:13.000Z",
+      "image": "https://img.gamewith.jp/article/thumbnail/rectangle/577456.png?date=1790214292",
+      "categories": [
+        "guide"
+      ],
+      "series": [
+        "outlanders"
+      ],
+      "isOfficial": false,
+      "isPR": false,
+      "viaGoogle": false,
+      "sourceKind": "news",
+      "isNew": false
+    },
     {
       "id": "3c93af39972d",
       "title": "【アウトランダーズ】ミドリの評価とおすすめ最強装備・編成【モンハンアウトランダーズ】",
@@ -636,27 +756,6 @@
       "isNew": false
     },
     {
-      "id": "c8c55c2aa94c",
-      "title": "Switch 2『モンスターハンターワイルズ』セブン‐イレブン・ローソンで購入特典キャンペーン実施中！限定カラーのオトモアイルーキーホルダーが当たる",
-      "url": "https://news.nicovideo.jp/watch/nw20091970?news_ref",
-      "host": "news.nicovideo.jp",
-      "source": "ニコニコニュース",
-      "summary": "",
-      "publishedAt": "2026-12-05T14:30:19.000Z",
-      "image": "",
-      "categories": [
-        "event"
-      ],
-      "series": [
-        "wilds"
-      ],
-      "isOfficial": false,
-      "isPR": false,
-      "viaGoogle": false,
-      "sourceKind": "news",
-      "isNew": false
-    },
-    {
       "id": "88c9aff476be",
       "title": "【アウトランダーズ】ネルギガンテの弱点と攻略【モンハンアウトランダーズ】",
       "url": "https://gamewith.jp/mhoutlanders/588204",
@@ -711,27 +810,6 @@
         "collab"
       ],
       "series": [],
-      "isOfficial": false,
-      "isPR": false,
-      "viaGoogle": false,
-      "sourceKind": "news",
-      "isNew": false
-    },
-    {
-      "id": "32957bedf320",
-      "title": "【アウトランダーズ】エンショウの評価とおすすめ最強装備・編成【モンハンアウトランダーズ】",
-      "url": "https://gamewith.jp/mhoutlanders/577460",
-      "host": "gamewith.jp",
-      "source": "GameWith",
-      "summary": "",
-      "publishedAt": "2026-12-05T13:20:06.000Z",
-      "image": "https://img.gamewith.jp/article/thumbnail/rectangle/577460.png?date=1790214483",
-      "categories": [
-        "guide"
-      ],
-      "series": [
-        "outlanders"
-      ],
       "isOfficial": false,
       "isPR": false,
       "viaGoogle": false,
@@ -852,48 +930,6 @@
       "summary": "",
       "publishedAt": "2026-12-05T12:46:13.000Z",
       "image": "https://img.gamewith.jp/article/thumbnail/rectangle/577459.png?date=1790214418",
-      "categories": [
-        "guide"
-      ],
-      "series": [
-        "outlanders"
-      ],
-      "isOfficial": false,
-      "isPR": false,
-      "viaGoogle": false,
-      "sourceKind": "news",
-      "isNew": false
-    },
-    {
-      "id": "c5a9ba790304",
-      "title": "【アウトランダーズ】ブリックスの評価とおすすめ最強装備・編成【モンハンアウトランダーズ】",
-      "url": "https://gamewith.jp/mhoutlanders/577456",
-      "host": "gamewith.jp",
-      "source": "GameWith",
-      "summary": "",
-      "publishedAt": "2026-12-05T11:58:12.000Z",
-      "image": "https://img.gamewith.jp/article/thumbnail/rectangle/577456.png?date=1790214292",
-      "categories": [
-        "guide"
-      ],
-      "series": [
-        "outlanders"
-      ],
-      "isOfficial": false,
-      "isPR": false,
-      "viaGoogle": false,
-      "sourceKind": "news",
-      "isNew": false
-    },
-    {
-      "id": "ebe0f30bc1c3",
-      "title": "【アウトランダーズ】ルカの評価とおすすめ最強装備・編成【モンハンアウトランダーズ】",
-      "url": "https://gamewith.jp/mhoutlanders/577461",
-      "host": "gamewith.jp",
-      "source": "GameWith",
-      "summary": "",
-      "publishedAt": "2026-12-05T11:51:16.000Z",
-      "image": "https://img.gamewith.jp/article/thumbnail/rectangle/577461.png?date=1790214525",
       "categories": [
         "guide"
       ],
@@ -1177,7 +1213,7 @@
       "isPR": false,
       "viaGoogle": false,
       "sourceKind": "news",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "d110bef230ec",
@@ -1368,6 +1404,27 @@
       "isNew": false
     },
     {
+      "id": "19075fdff06e",
+      "title": "Nintendo Switch 2版『モンスターハンターワイルズ』が12月4日発売！ ローカル通信で最大4人マルチに対応",
+      "url": "https://www.appbank.net/2026/12/04/game/3191284.php",
+      "host": "appbank.net",
+      "source": "AppBank",
+      "summary": "",
+      "publishedAt": "2026-12-04T13:50:46.000Z",
+      "image": "https://www.appbank.net/wp-content/uploads/2026/12/20261204_150908_902_17.webp",
+      "categories": [
+        "other"
+      ],
+      "series": [
+        "wilds"
+      ],
+      "isOfficial": false,
+      "isPR": false,
+      "viaGoogle": false,
+      "sourceKind": "news",
+      "isNew": true
+    },
+    {
       "id": "764ade4c2fab",
       "title": "Switch 2向け『モンハンワイルズ』開発中？最新アップデート内に手がかり(多根清史)へのコメント",
       "url": "https://news.yahoo.co.jp/profile/expert/comments/5e0d1808-8cc9-441b-b904-1ad56a220787",
@@ -1452,6 +1509,27 @@
       "viaGoogle": false,
       "sourceKind": "news",
       "isNew": false
+    },
+    {
+      "id": "0937591c853a",
+      "title": "【モンハンワイルズ】アップデートの最新情報｜アプデ予定・ロードマップ【モンスターハンターワイルズ】",
+      "url": "https://gamewith.jp/mhwilds/484655",
+      "host": "gamewith.jp",
+      "source": "GameWith",
+      "summary": "",
+      "publishedAt": "2026-12-04T10:27:11.000Z",
+      "image": "https://img.gamewith.jp/article/thumbnail/rectangle/484655.png?date=1771741082",
+      "categories": [
+        "update"
+      ],
+      "series": [
+        "wilds"
+      ],
+      "isOfficial": false,
+      "isPR": false,
+      "viaGoogle": false,
+      "sourceKind": "news",
+      "isNew": true
     },
     {
       "id": "056e803e4e06",
@@ -1931,27 +2009,6 @@
       "isNew": false
     },
     {
-      "id": "026131522637",
-      "title": "「Nintendo Switch 2（日本語・国内専用）」と「モンハンワイルズ」のセットが本日発売",
-      "url": "https://game.watch.impress.co.jp/docs/news/2161028.html",
-      "host": "game.watch.impress.co.jp",
-      "source": "GAME Watch",
-      "summary": "",
-      "publishedAt": "2026-12-03T15:00:00.000Z",
-      "image": "https://game.watch.impress.co.jp/img/gmw/list/2161/028/002.jpg",
-      "categories": [
-        "other"
-      ],
-      "series": [
-        "wilds"
-      ],
-      "isOfficial": false,
-      "isPR": false,
-      "viaGoogle": false,
-      "sourceKind": "news",
-      "isNew": false
-    },
-    {
       "id": "634d862f236e",
       "title": "【画像】「モンスターハンターワイルズ」Switch2版が本日発売。いつでもどこでもハンティングアクションが楽しめる 1/21",
       "url": "https://news.livedoor.com/article/image_detail/32973001/?img_id",
@@ -1971,6 +2028,27 @@
       "viaGoogle": false,
       "sourceKind": "news",
       "isNew": false
+    },
+    {
+      "id": "6ce25fbdedce",
+      "title": "『モンハンワイルズ』の黒い炎「ヌ・エグドラ」がクレープに！ アイルーのクレープ屋さんで12月4日発売",
+      "url": "https://www.appbank.net/2026/12/03/casual-food/3187172.php",
+      "host": "appbank.net",
+      "source": "AppBank",
+      "summary": "",
+      "publishedAt": "2026-12-03T14:08:09.000Z",
+      "image": "https://www.appbank.net/wp-content/uploads/2026/12/20261202_115435_503_01.webp",
+      "categories": [
+        "other"
+      ],
+      "series": [
+        "wilds"
+      ],
+      "isOfficial": false,
+      "isPR": false,
+      "viaGoogle": false,
+      "sourceKind": "news",
+      "isNew": true
     },
     {
       "id": "d2b1856ee742",
@@ -2002,7 +2080,7 @@
       "source": "ワイルズ公式（Steam）",
       "summary": "You must install the latest version of Monster Hunter Wilds in order to play online multiplayer and access downloadable content. Release Date Thursday December…",
       "publishedAt": "2026-12-03T10:00:08.000Z",
-      "image": "https://clan.fastly.steamstatic.com/images/44795648/0b4b74330c432d00d808cace19883d2a6c7d7433.jpg",
+      "image": "https://clan.akamai.steamstatic.com/images/44795648/0b4b74330c432d00d808cace19883d2a6c7d7433.jpg",
       "categories": [
         "update"
       ],
@@ -2128,7 +2206,7 @@
       "source": "ワイルズ公式（Steam）",
       "summary": "The game will undergo maintenance for Update Ver. 1.043 in preparation for the Nintendo Switch 2 launch. Please note that during maintenance, you will be unabl…",
       "publishedAt": "2026-12-03T00:04:52.000Z",
-      "image": "https://clan.fastly.steamstatic.com/images/44795648/469f524b3de1fd27b498705240de8eaff793f69f.png",
+      "image": "https://clan.akamai.steamstatic.com/images/44795648/469f524b3de1fd27b498705240de8eaff793f69f.png",
       "categories": [
         "update"
       ],
