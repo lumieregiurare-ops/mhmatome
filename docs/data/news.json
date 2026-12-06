@@ -1,18 +1,18 @@
 {
-  "updatedAt": "2026-12-06T07:30:14.311Z",
+  "updatedAt": "2026-12-06T08:00:15.199Z",
   "site": {
     "title": "モンハン速報",
     "tagline": "モンスターハンター関連のニュースを、あちこちから集めてまとめています。",
     "url": "https://mhmatome.gamelab.website/",
     "contactUrl": "https://docs.google.com/forms/d/e/1FAIpQLSesWyhmZ6sRS_ve-c3X2KqF_wC5PK2TgwgQbTKmnQltSlg5Jw/viewform"
   },
-  "total": 79,
+  "total": 80,
   "todayCount": 24,
   "categories": [
     {
       "id": "new",
       "label": "新作・発表",
-      "count": 4
+      "count": 5
     },
     {
       "id": "update",
@@ -42,7 +42,7 @@
     {
       "id": "guide",
       "label": "攻略・データ",
-      "count": 23
+      "count": 24
     },
     {
       "id": "sale",
@@ -62,14 +62,14 @@
     {
       "id": "other",
       "label": "その他",
-      "count": 38
+      "count": 37
     }
   ],
   "series": [
     {
       "id": "wilds",
       "label": "ワイルズ",
-      "count": 49
+      "count": 50
     },
     {
       "id": "rise",
@@ -100,7 +100,7 @@
   "sources": [
     {
       "name": "GameWith",
-      "count": 40
+      "count": 39
     },
     {
       "name": "AppBank",
@@ -159,6 +159,10 @@
       "count": 1
     },
     {
+      "name": "ｄメニューニュース",
+      "count": 1
+    },
+    {
       "name": "Game*Spark",
       "count": 1
     },
@@ -192,6 +196,10 @@
     },
     {
       "name": "共同通信PRワイヤー",
+      "count": 1
+    },
+    {
+      "name": "千葉テレビ放送",
       "count": 1
     }
   ],
@@ -492,15 +500,44 @@
           "isPR": false
         }
       ]
+    },
+    {
+      "id": "197d12eee359",
+      "title": "「アイルーのクレープ屋さん」に新作クレープが12月4日から登場！「モンハンワイルズ」のヌ・エグドラがモチーフに（Saiga NAK）",
+      "summary": "",
+      "url": "https://topics.smt.docomo.ne.jp/article/funglr_games/trend/funglr_games-202612342099",
+      "image": "https://img.topics.smt.news.goo.ne.jp/picture/funglr_games/m_funglr_games-202612342099.jpg",
+      "leadSource": "ｄメニューニュース",
+      "publishedAt": "2026-12-04T08:00:00.000Z",
+      "sourceCount": 2,
+      "articleCount": 2,
+      "categories": [
+        "new",
+        "other"
+      ],
+      "keywords": [
+        "モンハンワイルズ",
+        "アイルー",
+        "クレープ"
+      ],
+      "articles": [
+        {
+          "title": "『モンハンワイルズ』の黒い炎「ヌ・エグドラ」がクレープに！ アイルーのクレープ屋さんで12月4日発売",
+          "url": "https://www.appbank.net/2026/12/03/casual-food/3187172.php",
+          "source": "AppBank",
+          "publishedAt": "2026-12-03T14:08:09.000Z",
+          "isPR": false
+        }
+      ]
     }
   ],
   "churn": {
-    "previousAt": "2026-12-06T07:00:14.657Z",
-    "previousCount": 80,
+    "previousAt": "2026-12-06T07:30:14.311Z",
+    "previousCount": 79,
     "newCount": 2
   },
   "updateGapMin": 30,
-  "nextUpdateAt": "2026-12-06T08:00:14.311Z",
+  "nextUpdateAt": "2026-12-06T08:30:15.199Z",
   "items": [
     {
       "id": "648aa62e18c5",
@@ -521,7 +558,7 @@
       "isPR": false,
       "viaGoogle": false,
       "sourceKind": "news",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "140b6b8decfd",
@@ -530,8 +567,29 @@
       "host": "gamewith.jp",
       "source": "GameWith",
       "summary": "",
-      "publishedAt": "2026-12-06T05:00:19.000Z",
+      "publishedAt": "2026-12-06T06:02:09.000Z",
       "image": "https://img.gamewith.jp/article/thumbnail/rectangle/577459.png?date=1790214418",
+      "categories": [
+        "guide"
+      ],
+      "series": [
+        "outlanders"
+      ],
+      "isOfficial": false,
+      "isPR": false,
+      "viaGoogle": false,
+      "sourceKind": "news",
+      "isNew": false
+    },
+    {
+      "id": "27c9fc4d4dbe",
+      "title": "【アウトランダーズ】フィーヤの評価とおすすめ最強装備・編成【モンハンアウトランダーズ】",
+      "url": "https://gamewith.jp/mhoutlanders/586524",
+      "host": "gamewith.jp",
+      "source": "GameWith",
+      "summary": "",
+      "publishedAt": "2026-12-06T05:14:29.000Z",
+      "image": "https://img.gamewith.jp/article/thumbnail/rectangle/586524.png?date=1795762138",
       "categories": [
         "guide"
       ],
@@ -563,17 +621,17 @@
       "isPR": false,
       "viaGoogle": false,
       "sourceKind": "news",
-      "isNew": true
+      "isNew": false
     },
     {
-      "id": "21de9b7fb3e2",
-      "title": "【アウトランダーズ】リュウノスケの評価とおすすめ最強装備・編成【モンハンアウトランダーズ】",
-      "url": "https://gamewith.jp/mhoutlanders/577455",
+      "id": "88c9aff476be",
+      "title": "【アウトランダーズ】ネルギガンテの弱点と攻略【モンハンアウトランダーズ】",
+      "url": "https://gamewith.jp/mhoutlanders/588204",
       "host": "gamewith.jp",
       "source": "GameWith",
       "summary": "",
-      "publishedAt": "2026-12-06T04:53:10.000Z",
-      "image": "https://img.gamewith.jp/article/thumbnail/rectangle/577455.png?date=1790214244",
+      "publishedAt": "2026-12-06T04:48:07.000Z",
+      "image": "https://img.gamewith.jp/article/thumbnail/rectangle/588204.png?date=1794992723",
       "categories": [
         "guide"
       ],
@@ -776,27 +834,6 @@
       "isNew": false
     },
     {
-      "id": "27c9fc4d4dbe",
-      "title": "【アウトランダーズ】フィーヤの評価とおすすめ最強装備・編成【モンハンアウトランダーズ】",
-      "url": "https://gamewith.jp/mhoutlanders/586524",
-      "host": "gamewith.jp",
-      "source": "GameWith",
-      "summary": "",
-      "publishedAt": "2026-12-06T01:42:07.000Z",
-      "image": "https://img.gamewith.jp/article/thumbnail/rectangle/586524.png?date=1795762138",
-      "categories": [
-        "guide"
-      ],
-      "series": [
-        "outlanders"
-      ],
-      "isOfficial": false,
-      "isPR": false,
-      "viaGoogle": false,
-      "sourceKind": "news",
-      "isNew": false
-    },
-    {
       "id": "24484d2a1bbd",
       "title": "【アウトランダーズ】ロードの評価とおすすめ最強装備・編成【モンハンアウトランダーズ】",
       "url": "https://gamewith.jp/mhoutlanders/583506",
@@ -830,27 +867,6 @@
         "other"
       ],
       "series": [],
-      "isOfficial": false,
-      "isPR": false,
-      "viaGoogle": false,
-      "sourceKind": "news",
-      "isNew": false
-    },
-    {
-      "id": "88c9aff476be",
-      "title": "【アウトランダーズ】ネルギガンテの弱点と攻略【モンハンアウトランダーズ】",
-      "url": "https://gamewith.jp/mhoutlanders/588204",
-      "host": "gamewith.jp",
-      "source": "GameWith",
-      "summary": "",
-      "publishedAt": "2026-12-06T01:15:11.000Z",
-      "image": "https://img.gamewith.jp/article/thumbnail/rectangle/588204.png?date=1794992723",
-      "categories": [
-        "guide"
-      ],
-      "series": [
-        "outlanders"
-      ],
       "isOfficial": false,
       "isPR": false,
       "viaGoogle": false,
@@ -908,6 +924,27 @@
       "summary": "",
       "publishedAt": "2026-12-06T00:58:08.000Z",
       "image": "https://img.gamewith.jp/article/thumbnail/rectangle/577460.png?date=1790214483",
+      "categories": [
+        "guide"
+      ],
+      "series": [
+        "outlanders"
+      ],
+      "isOfficial": false,
+      "isPR": false,
+      "viaGoogle": false,
+      "sourceKind": "news",
+      "isNew": false
+    },
+    {
+      "id": "21de9b7fb3e2",
+      "title": "【アウトランダーズ】リュウノスケの評価とおすすめ最強装備・編成【モンハンアウトランダーズ】",
+      "url": "https://gamewith.jp/mhoutlanders/577455",
+      "host": "gamewith.jp",
+      "source": "GameWith",
+      "summary": "",
+      "publishedAt": "2026-12-06T00:51:12.000Z",
+      "image": "https://img.gamewith.jp/article/thumbnail/rectangle/577455.png?date=1790214244",
       "categories": [
         "guide"
       ],
@@ -1737,6 +1774,27 @@
       "isNew": false
     },
     {
+      "id": "197d12eee359",
+      "title": "「アイルーのクレープ屋さん」に新作クレープが12月4日から登場！「モンハンワイルズ」のヌ・エグドラがモチーフに（Saiga NAK）",
+      "url": "https://topics.smt.docomo.ne.jp/article/funglr_games/trend/funglr_games-202612342099",
+      "host": "topics.smt.docomo.ne.jp",
+      "source": "ｄメニューニュース",
+      "summary": "",
+      "publishedAt": "2026-12-04T08:00:00.000Z",
+      "image": "https://img.topics.smt.news.goo.ne.jp/picture/funglr_games/m_funglr_games-202612342099.jpg",
+      "categories": [
+        "new"
+      ],
+      "series": [
+        "wilds"
+      ],
+      "isOfficial": false,
+      "isPR": false,
+      "viaGoogle": false,
+      "sourceKind": "news",
+      "isNew": true
+    },
+    {
       "id": "6ccccdac78d4",
       "title": "スイッチ2版『モンハンワイルズ』とPS5/Steam Deckとの動作比較映像が登場。スイッチ2版の実力はいかほどか",
       "url": "https://www.gamespark.jp/article/2026/12/04/175679.html",
@@ -1945,11 +2003,11 @@
     {
       "id": "fafd8c32f5ed",
       "title": "『モンスターハンターワイルズ』Switch 2版レビュー―解像度優先とフレームレート優先で推奨分かれる",
-      "url": "https://www.zaikei.co.jp/amp/article/20261204/880551.html",
+      "url": "https://www.zaikei.co.jp/article/20261204/880551.html",
       "host": "zaikei.co.jp",
       "source": "財経新聞",
       "summary": "",
-      "publishedAt": "2026-12-04T01:16:00.000Z",
+      "publishedAt": "2026-12-04T01:16:29.000Z",
       "image": "",
       "categories": [
         "other"
@@ -2112,16 +2170,16 @@
       "isNew": false
     },
     {
-      "id": "b0cf98cba035",
-      "title": "【モンハンワイルズ】祝謡のカタログの入手方法と使い道【モンスターハンターワイルズ】",
-      "url": "https://gamewith.jp/mhwilds/536592",
-      "host": "gamewith.jp",
-      "source": "GameWith",
+      "id": "2e156c668195",
+      "title": "スイッチ2版発売迫る『モンハンワイルズ』は生きて帰るまでがハンティング！高難度で事故を防ぐ“生存系スキル”のすゝめ【特集】",
+      "url": "https://www.chiba-tv.com/plus/detail/2026122282197",
+      "host": "chiba-tv.com",
+      "source": "千葉テレビ放送",
       "summary": "",
-      "publishedAt": "2026-12-03T07:51:04.000Z",
-      "image": "https://img.gamewith.jp/article/thumbnail/rectangle/536592.png?date=1766465573",
+      "publishedAt": "2026-12-03T09:19:56.000Z",
+      "image": "https://img.jp.ekkowassets.com/c_limit,w_360,f_auto,q_auto:eco/ch/images/1501150892584814115/origin_1.jpg",
       "categories": [
-        "other"
+        "guide"
       ],
       "series": [
         "wilds"
@@ -2130,7 +2188,7 @@
       "isPR": false,
       "viaGoogle": false,
       "sourceKind": "news",
-      "isNew": false
+      "isNew": true
     },
     {
       "id": "fc1f75ef6efd",
