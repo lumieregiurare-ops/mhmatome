@@ -1,13 +1,13 @@
 {
-  "updatedAt": "2026-12-06T00:30:18.012Z",
+  "updatedAt": "2026-12-06T01:00:14.124Z",
   "site": {
     "title": "モンハン速報",
     "tagline": "モンスターハンター関連のニュースを、あちこちから集めてまとめています。",
     "url": "https://mhmatome.gamelab.website/",
     "contactUrl": "https://docs.google.com/forms/d/e/1FAIpQLSesWyhmZ6sRS_ve-c3X2KqF_wC5PK2TgwgQbTKmnQltSlg5Jw/viewform"
   },
-  "total": 79,
-  "todayCount": 5,
+  "total": 80,
+  "todayCount": 6,
   "categories": [
     {
       "id": "new",
@@ -42,7 +42,7 @@
     {
       "id": "guide",
       "label": "攻略・データ",
-      "count": 21
+      "count": 22
     },
     {
       "id": "sale",
@@ -69,7 +69,7 @@
     {
       "id": "wilds",
       "label": "ワイルズ",
-      "count": 51
+      "count": 52
     },
     {
       "id": "rise",
@@ -94,13 +94,13 @@
     {
       "id": "outlanders",
       "label": "アウトランダーズ",
-      "count": 21
+      "count": 22
     }
   ],
   "sources": [
     {
       "name": "GameWith",
-      "count": 38
+      "count": 39
     },
     {
       "name": "AppBank",
@@ -119,6 +119,10 @@
       "count": 3
     },
     {
+      "name": "インサイド",
+      "count": 2
+    },
+    {
       "name": "4Gamer",
       "count": 2
     },
@@ -135,10 +139,6 @@
       "count": 1
     },
     {
-      "name": "ファミ通",
-      "count": 1
-    },
-    {
       "name": "Infoseek",
       "count": 1
     },
@@ -152,10 +152,6 @@
     },
     {
       "name": "ASCII.jp",
-      "count": 1
-    },
-    {
-      "name": "インサイド",
       "count": 1
     },
     {
@@ -539,12 +535,12 @@
     }
   ],
   "churn": {
-    "previousAt": "2026-12-06T00:00:15.112Z",
-    "previousCount": 81,
+    "previousAt": "2026-12-06T00:30:18.012Z",
+    "previousCount": 79,
     "newCount": 2
   },
   "updateGapMin": 30,
-  "nextUpdateAt": "2026-12-06T01:00:18.012Z",
+  "nextUpdateAt": "2026-12-06T01:30:14.124Z",
   "items": [
     {
       "id": "3c93af39972d",
@@ -650,6 +646,27 @@
       "viaGoogle": false,
       "sourceKind": "news",
       "isNew": false
+    },
+    {
+      "id": "9ad974a0f0ba",
+      "title": "【アウトランダーズ】主人公(弓)の評価とおすすめ最強装備・編成【モンハンアウトランダーズ】",
+      "url": "https://gamewith.jp/mhoutlanders/577466",
+      "host": "gamewith.jp",
+      "source": "GameWith",
+      "summary": "",
+      "publishedAt": "2026-12-05T16:24:20.000Z",
+      "image": "https://img.gamewith.jp/article/thumbnail/rectangle/577466.png?date=1790214739",
+      "categories": [
+        "guide"
+      ],
+      "series": [
+        "outlanders"
+      ],
+      "isOfficial": false,
+      "isPR": false,
+      "viaGoogle": false,
+      "sourceKind": "news",
+      "isNew": true
     },
     {
       "id": "4d8236f8bea1",
@@ -1068,25 +1085,6 @@
       "viaGoogle": false,
       "sourceKind": "news",
       "isNew": false
-    },
-    {
-      "id": "43f310bedfcd",
-      "title": "画像ページ (10/11) 【モンハン】『MHX（クロス）』が発売された日。4種のメインモンスターにワクワクが止まらなかった。ハンターの行動を特化させる狩猟スタイルと狩技も魅力【今日は何の日？】",
-      "url": "https://www.famitsu.com/article/images/202611/94971/940539",
-      "host": "famitsu.com",
-      "source": "ファミ通",
-      "summary": "",
-      "publishedAt": "2026-12-05T08:27:39.000Z",
-      "image": "https://cimg.kgl-systems.io/camion/files/famitsu/94971/aae566253288191ce5d879e51dae1d8c3.jpg?x=1280",
-      "categories": [
-        "other"
-      ],
-      "series": [],
-      "isOfficial": false,
-      "isPR": false,
-      "viaGoogle": false,
-      "sourceKind": "news",
-      "isNew": true
     },
     {
       "id": "24484d2a1bbd",
@@ -1715,7 +1713,7 @@
       "isPR": false,
       "viaGoogle": false,
       "sourceKind": "news",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "6ccccdac78d4",
@@ -1994,7 +1992,7 @@
       "source": "GAME Watch",
       "summary": "",
       "publishedAt": "2026-12-03T15:00:00.000Z",
-      "image": "https://game.watch.impress.co.jp/img/gmw/list/2161/028/002.jpg",
+      "image": "",
       "categories": [
         "other"
       ],
@@ -2175,6 +2173,27 @@
       "viaGoogle": false,
       "sourceKind": "news",
       "isNew": false
+    },
+    {
+      "id": "ddca70a3ce47",
+      "title": "スイッチ2版『モンハンワイルズ』は本当に快適？HRカンスト勢がエンドコンテンツまで徹底チェック！携帯モードでもゴグマジオスと戦えるのか【先行プレイ】",
+      "url": "https://www.inside-games.jp/article/2026/12/03/191994.html",
+      "host": "inside-games.jp",
+      "source": "インサイド",
+      "summary": "",
+      "publishedAt": "2026-12-03T02:30:03.000Z",
+      "image": "https://www.inside-games.jp/imgs/ogp_f/1815522.jpg",
+      "categories": [
+        "other"
+      ],
+      "series": [
+        "wilds"
+      ],
+      "isOfficial": false,
+      "isPR": false,
+      "viaGoogle": false,
+      "sourceKind": "news",
+      "isNew": true
     },
     {
       "id": "fc1f75ef6efd",
