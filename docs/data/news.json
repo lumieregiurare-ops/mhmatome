@@ -1,12 +1,12 @@
 {
-  "updatedAt": "2026-12-07T16:30:19.584Z",
+  "updatedAt": "2026-12-07T17:00:19.470Z",
   "site": {
     "title": "モンハン速報",
     "tagline": "モンスターハンター関連のニュースを、あちこちから集めてまとめています。",
     "url": "https://mhmatome.gamelab.website/",
     "contactUrl": "https://docs.google.com/forms/d/e/1FAIpQLSesWyhmZ6sRS_ve-c3X2KqF_wC5PK2TgwgQbTKmnQltSlg5Jw/viewform"
   },
-  "total": 83,
+  "total": 82,
   "todayCount": 0,
   "categories": [
     {
@@ -62,7 +62,7 @@
     {
       "id": "other",
       "label": "その他",
-      "count": 38
+      "count": 37
     }
   ],
   "series": [
@@ -115,10 +115,6 @@
       "count": 2
     },
     {
-      "name": "ファミ通",
-      "count": 2
-    },
-    {
       "name": "Gamer",
       "count": 2
     },
@@ -140,6 +136,10 @@
     },
     {
       "name": "AppMedia",
+      "count": 1
+    },
+    {
+      "name": "ファミ通",
       "count": 1
     },
     {
@@ -434,12 +434,12 @@
     }
   ],
   "churn": {
-    "previousAt": "2026-12-07T16:00:16.375Z",
-    "previousCount": 85,
-    "newCount": 2
+    "previousAt": "2026-12-07T16:30:19.584Z",
+    "previousCount": 83,
+    "newCount": 0
   },
   "updateGapMin": 30,
-  "nextUpdateAt": "2026-12-07T17:00:19.584Z",
+  "nextUpdateAt": "2026-12-07T17:30:19.470Z",
   "items": [
     {
       "id": "3c93af39972d",
@@ -983,7 +983,7 @@
       "isPR": false,
       "viaGoogle": false,
       "sourceKind": "news",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "8538da1deffa",
@@ -1235,25 +1235,6 @@
       "viaGoogle": false,
       "sourceKind": "news",
       "isNew": false
-    },
-    {
-      "id": "e8e60c345b8d",
-      "title": "画像ページ (5/7) 【モンハン】『MHP』／『MHP 3rd』が発売された日。“モンハン持ち”覚えてる？ 『ポータブル』シリーズの初代と大ヒット作が誕生した【今日は何の日？】",
-      "url": "https://www.famitsu.com/article/images/202612/95120/941936",
-      "host": "famitsu.com",
-      "source": "ファミ通",
-      "summary": "",
-      "publishedAt": "2026-12-06T17:26:03.000Z",
-      "image": "https://cimg.kgl-systems.io/camion/files/famitsu/95120/a1ec72acce2cdd61ad5887c2aa9c9a279.jpg?x=1280",
-      "categories": [
-        "other"
-      ],
-      "series": [],
-      "isOfficial": false,
-      "isPR": false,
-      "viaGoogle": false,
-      "sourceKind": "news",
-      "isNew": true
     },
     {
       "id": "77da0335dfe1",
