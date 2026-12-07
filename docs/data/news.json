@@ -1,12 +1,12 @@
 {
-  "updatedAt": "2026-12-07T17:00:19.470Z",
+  "updatedAt": "2026-12-07T17:30:17.255Z",
   "site": {
     "title": "モンハン速報",
     "tagline": "モンスターハンター関連のニュースを、あちこちから集めてまとめています。",
     "url": "https://mhmatome.gamelab.website/",
     "contactUrl": "https://docs.google.com/forms/d/e/1FAIpQLSesWyhmZ6sRS_ve-c3X2KqF_wC5PK2TgwgQbTKmnQltSlg5Jw/viewform"
   },
-  "total": 82,
+  "total": 83,
   "todayCount": 0,
   "categories": [
     {
@@ -62,14 +62,14 @@
     {
       "id": "other",
       "label": "その他",
-      "count": 37
+      "count": 38
     }
   ],
   "series": [
     {
       "id": "wilds",
       "label": "ワイルズ",
-      "count": 42
+      "count": 43
     },
     {
       "id": "rise",
@@ -100,7 +100,7 @@
   "sources": [
     {
       "name": "GameWith",
-      "count": 50
+      "count": 51
     },
     {
       "name": "Howl.Link",
@@ -151,6 +151,10 @@
       "count": 1
     },
     {
+      "name": "ニコニコニュース",
+      "count": 1
+    },
+    {
       "name": "https://iyusuke.jp/",
       "count": 1
     },
@@ -175,23 +179,19 @@
       "count": 1
     },
     {
-      "name": "ゴゴ通信",
-      "count": 1
-    },
-    {
       "name": "AUTOMATON",
       "count": 1
     }
   ],
   "topics": [
     {
-      "id": "3c93af39972d",
-      "title": "【アウトランダーズ】ミドリの評価とおすすめ最強装備・編成【モンハンアウトランダーズ】",
+      "id": "0205fd7e36ce",
+      "title": "【アウトランダーズ】主人公(ハンマー)の評価とおすすめ最強装備・編成【モンハンアウトランダーズ】",
       "summary": "",
-      "url": "https://gamewith.jp/mhoutlanders/577465",
-      "image": "https://img.gamewith.jp/article/thumbnail/rectangle/577465.png?date=1790214699",
+      "url": "https://gamewith.jp/mhoutlanders/583504",
+      "image": "https://img.gamewith.jp/article/thumbnail/rectangle/583504.png?date=1792581337",
       "leadSource": "GameWith",
-      "publishedAt": "2026-12-07T13:18:05.000Z",
+      "publishedAt": "2026-12-07T14:15:31.000Z",
       "sourceCount": 3,
       "articleCount": 30,
       "categories": [
@@ -204,6 +204,13 @@
         "最強装備"
       ],
       "articles": [
+        {
+          "title": "【アウトランダーズ】ミドリの評価とおすすめ最強装備・編成【モンハンアウトランダーズ】",
+          "url": "https://gamewith.jp/mhoutlanders/577465",
+          "source": "GameWith",
+          "publishedAt": "2026-12-07T13:18:05.000Z",
+          "isPR": false
+        },
         {
           "title": "【アウトランダーズ】ネルギガンテの弱点と攻略【モンハンアウトランダーズ】",
           "url": "https://gamewith.jp/mhoutlanders/588204",
@@ -252,13 +259,6 @@
           "source": "GameWith",
           "publishedAt": "2026-12-07T08:53:10.000Z",
           "isPR": false
-        },
-        {
-          "title": "【アウトランダーズ】主人公(双剣)の評価とおすすめ最強装備・編成【モンハンアウトランダーズ】",
-          "url": "https://gamewith.jp/mhoutlanders/577469",
-          "source": "GameWith",
-          "publishedAt": "2026-12-07T08:53:07.000Z",
-          "isPR": false
         }
       ]
     },
@@ -271,7 +271,7 @@
       "leadSource": "GameWith",
       "publishedAt": "2026-12-06T13:46:05.000Z",
       "sourceCount": 3,
-      "articleCount": 11,
+      "articleCount": 12,
       "categories": [
         "new",
         "other"
@@ -434,13 +434,34 @@
     }
   ],
   "churn": {
-    "previousAt": "2026-12-07T16:30:19.584Z",
-    "previousCount": 83,
-    "newCount": 0
+    "previousAt": "2026-12-07T17:00:19.470Z",
+    "previousCount": 82,
+    "newCount": 1
   },
   "updateGapMin": 30,
-  "nextUpdateAt": "2026-12-07T17:30:19.470Z",
+  "nextUpdateAt": "2026-12-07T18:00:17.255Z",
   "items": [
+    {
+      "id": "0205fd7e36ce",
+      "title": "【アウトランダーズ】主人公(ハンマー)の評価とおすすめ最強装備・編成【モンハンアウトランダーズ】",
+      "url": "https://gamewith.jp/mhoutlanders/583504",
+      "host": "gamewith.jp",
+      "source": "GameWith",
+      "summary": "",
+      "publishedAt": "2026-12-07T14:15:31.000Z",
+      "image": "https://img.gamewith.jp/article/thumbnail/rectangle/583504.png?date=1792581337",
+      "categories": [
+        "guide"
+      ],
+      "series": [
+        "outlanders"
+      ],
+      "isOfficial": false,
+      "isPR": false,
+      "viaGoogle": false,
+      "sourceKind": "news",
+      "isNew": false
+    },
     {
       "id": "3c93af39972d",
       "title": "【アウトランダーズ】ミドリの評価とおすすめ最強装備・編成【モンハンアウトランダーズ】",
@@ -721,27 +742,6 @@
       "summary": "",
       "publishedAt": "2026-12-07T08:53:07.000Z",
       "image": "https://img.gamewith.jp/article/thumbnail/rectangle/577468.png?date=1790214845",
-      "categories": [
-        "guide"
-      ],
-      "series": [
-        "outlanders"
-      ],
-      "isOfficial": false,
-      "isPR": false,
-      "viaGoogle": false,
-      "sourceKind": "news",
-      "isNew": false
-    },
-    {
-      "id": "0205fd7e36ce",
-      "title": "【アウトランダーズ】主人公(ハンマー)の評価とおすすめ最強装備・編成【モンハンアウトランダーズ】",
-      "url": "https://gamewith.jp/mhoutlanders/583504",
-      "host": "gamewith.jp",
-      "source": "GameWith",
-      "summary": "",
-      "publishedAt": "2026-12-07T08:53:03.000Z",
-      "image": "https://img.gamewith.jp/article/thumbnail/rectangle/583504.png?date=1792581337",
       "categories": [
         "guide"
       ],
@@ -1614,6 +1614,27 @@
       "isNew": false
     },
     {
+      "id": "637850707513",
+      "title": "Steamで謎の価格逆転！『モンハンワイルズ』単品より過去作入り3本セットの方が安い珍事が発生",
+      "url": "https://news.nicovideo.jp/watch/nw20091395",
+      "host": "news.nicovideo.jp",
+      "source": "ニコニコニュース",
+      "summary": "",
+      "publishedAt": "2026-12-05T08:36:26.000Z",
+      "image": "",
+      "categories": [
+        "other"
+      ],
+      "series": [
+        "wilds"
+      ],
+      "isOfficial": false,
+      "isPR": false,
+      "viaGoogle": false,
+      "sourceKind": "news",
+      "isNew": false
+    },
+    {
       "id": "97ec862b3038",
       "title": "モンハンワイルズ Switch2版の発売日は12月4日｜クロスプレイ＆ローカル通信に対応",
       "url": "https://iyusuke.jp/mhws-nintendo-switch2/",
@@ -1866,6 +1887,27 @@
       "isNew": false
     },
     {
+      "id": "44e784596c70",
+      "title": "【モンハンワイルズ】クロスプレイのやり方と設定｜クロスセーブはできる？【モンスターハンターワイルズ】",
+      "url": "https://gamewith.jp/mhwilds/452357",
+      "host": "gamewith.jp",
+      "source": "GameWith",
+      "summary": "",
+      "publishedAt": "2026-12-05T01:25:20.000Z",
+      "image": "https://img.gamewith.jp/article/thumbnail/rectangle/452357.png?date=1730551379",
+      "categories": [
+        "other"
+      ],
+      "series": [
+        "wilds"
+      ],
+      "isOfficial": false,
+      "isPR": false,
+      "viaGoogle": false,
+      "sourceKind": "news",
+      "isNew": true
+    },
+    {
       "id": "77615063dda2",
       "title": "プレスリリース：Nintendo Switch(TM) 2 『モンスターハンターワイルズ』本日発売！ デラックスエディションのダウンロード番号（チケット）も好評発売中！（PR TIMES）",
       "url": "https://mainichi.jp/articles/20261205/pr1/00m/020/005000c",
@@ -1957,27 +1999,6 @@
       "summary": "",
       "publishedAt": "2026-12-04T23:26:07.000Z",
       "image": "https://img.gamewith.jp/article/thumbnail/rectangle/575038.png?date=1789770323",
-      "categories": [
-        "other"
-      ],
-      "series": [
-        "wilds"
-      ],
-      "isOfficial": false,
-      "isPR": false,
-      "viaGoogle": false,
-      "sourceKind": "news",
-      "isNew": false
-    },
-    {
-      "id": "637850707513",
-      "title": "Steamで謎の価格逆転！『モンハンワイルズ』単品より過去作入り3本セットの方が安い珍事が発生",
-      "url": "https://gogotsu.com/archives/75887",
-      "host": "gogotsu.com",
-      "source": "ゴゴ通信",
-      "summary": "",
-      "publishedAt": "2026-12-04T23:03:00.000Z",
-      "image": "https://gogotsu.com/wp-content/uploads/2026/12/kt-ai-news-75887-20261204230338.jpg",
       "categories": [
         "other"
       ],
@@ -2126,7 +2147,7 @@
       "source": "ワイルズ公式（Steam）",
       "summary": "You must install the latest version of Monster Hunter Wilds in order to play online multiplayer and access downloadable content. Release Date Thursday December…",
       "publishedAt": "2026-12-03T10:00:08.000Z",
-      "image": "https://clan.akamai.steamstatic.com/images/44795648/0b4b74330c432d00d808cace19883d2a6c7d7433.jpg",
+      "image": "https://clan.fastly.steamstatic.com/images/44795648/0b4b74330c432d00d808cace19883d2a6c7d7433.jpg",
       "categories": [
         "update"
       ],
@@ -2147,7 +2168,7 @@
       "source": "ワイルズ公式（Steam）",
       "summary": "The game will undergo maintenance for Update Ver. 1.043 in preparation for the Nintendo Switch 2 launch. Please note that during maintenance, you will be unabl…",
       "publishedAt": "2026-12-03T00:04:52.000Z",
-      "image": "https://clan.akamai.steamstatic.com/images/44795648/469f524b3de1fd27b498705240de8eaff793f69f.png",
+      "image": "https://clan.fastly.steamstatic.com/images/44795648/469f524b3de1fd27b498705240de8eaff793f69f.png",
       "categories": [
         "update"
       ],
