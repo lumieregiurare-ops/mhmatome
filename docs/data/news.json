@@ -1,12 +1,12 @@
 {
-  "updatedAt": "2026-12-07T18:00:21.346Z",
+  "updatedAt": "2026-12-07T18:30:20.757Z",
   "site": {
     "title": "モンハン速報",
     "tagline": "モンスターハンター関連のニュースを、あちこちから集めてまとめています。",
     "url": "https://mhmatome.gamelab.website/",
     "contactUrl": "https://docs.google.com/forms/d/e/1FAIpQLSesWyhmZ6sRS_ve-c3X2KqF_wC5PK2TgwgQbTKmnQltSlg5Jw/viewform"
   },
-  "total": 84,
+  "total": 86,
   "todayCount": 0,
   "categories": [
     {
@@ -42,7 +42,7 @@
     {
       "id": "guide",
       "label": "攻略・データ",
-      "count": 29
+      "count": 31
     },
     {
       "id": "sale",
@@ -69,7 +69,7 @@
     {
       "id": "wilds",
       "label": "ワイルズ",
-      "count": 43
+      "count": 44
     },
     {
       "id": "rise",
@@ -94,13 +94,13 @@
     {
       "id": "outlanders",
       "label": "アウトランダーズ",
-      "count": 31
+      "count": 33
     }
   ],
   "sources": [
     {
       "name": "GameWith",
-      "count": 51
+      "count": 53
     },
     {
       "name": "Howl.Link",
@@ -112,10 +112,6 @@
     },
     {
       "name": "ガジェット通信",
-      "count": 2
-    },
-    {
-      "name": "ファミ通",
       "count": 2
     },
     {
@@ -131,6 +127,10 @@
       "count": 1
     },
     {
+      "name": "Dellows News",
+      "count": 1
+    },
+    {
       "name": "GAZLOG",
       "count": 1
     },
@@ -140,6 +140,10 @@
     },
     {
       "name": "AppMedia",
+      "count": 1
+    },
+    {
+      "name": "ファミ通",
       "count": 1
     },
     {
@@ -193,7 +197,7 @@
       "leadSource": "GameWith",
       "publishedAt": "2026-12-07T14:15:31.000Z",
       "sourceCount": 3,
-      "articleCount": 31,
+      "articleCount": 33,
       "categories": [
         "guide",
         "other"
@@ -434,12 +438,12 @@
     }
   ],
   "churn": {
-    "previousAt": "2026-12-07T17:30:17.255Z",
-    "previousCount": 83,
-    "newCount": 2
+    "previousAt": "2026-12-07T18:00:21.346Z",
+    "previousCount": 84,
+    "newCount": 3
   },
   "updateGapMin": 30,
-  "nextUpdateAt": "2026-12-07T18:30:21.346Z",
+  "nextUpdateAt": "2026-12-07T19:00:20.757Z",
   "items": [
     {
       "id": "0205fd7e36ce",
@@ -628,7 +632,7 @@
       "isPR": false,
       "viaGoogle": false,
       "sourceKind": "news",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "3f0f828f5436",
@@ -797,6 +801,27 @@
       "isNew": false
     },
     {
+      "id": "df305938f24a",
+      "title": "【アウトランダーズ】主人公(チャージアックス)の評価とおすすめ最強装備・編成【モンハンアウトランダーズ】",
+      "url": "https://gamewith.jp/mhoutlanders/583503",
+      "host": "gamewith.jp",
+      "source": "GameWith",
+      "summary": "",
+      "publishedAt": "2026-12-07T08:53:03.000Z",
+      "image": "https://img.gamewith.jp/article/thumbnail/rectangle/583503.png?date=1792581391",
+      "categories": [
+        "guide"
+      ],
+      "series": [
+        "outlanders"
+      ],
+      "isOfficial": false,
+      "isPR": false,
+      "viaGoogle": false,
+      "sourceKind": "news",
+      "isNew": true
+    },
+    {
       "id": "27c9fc4d4dbe",
       "title": "【アウトランダーズ】フィーヤの評価とおすすめ最強装備・編成【モンハンアウトランダーズ】",
       "url": "https://gamewith.jp/mhoutlanders/586524",
@@ -963,6 +988,27 @@
       "viaGoogle": false,
       "sourceKind": "news",
       "isNew": false
+    },
+    {
+      "id": "620baae43e82",
+      "title": "【アウトランダーズ】課金要素まとめとおすすめパック【モンハンアウトランダーズ】",
+      "url": "https://gamewith.jp/mhoutlanders/560244",
+      "host": "gamewith.jp",
+      "source": "GameWith",
+      "summary": "",
+      "publishedAt": "2026-12-07T04:40:12.000Z",
+      "image": "https://img.gamewith.jp/article/thumbnail/rectangle/560244.png?date=1793262813",
+      "categories": [
+        "guide"
+      ],
+      "series": [
+        "outlanders"
+      ],
+      "isOfficial": false,
+      "isPR": false,
+      "viaGoogle": false,
+      "sourceKind": "news",
+      "isNew": true
     },
     {
       "id": "648aa62e18c5",
@@ -1216,6 +1262,27 @@
       "isNew": false
     },
     {
+      "id": "f96a8bf978cf",
+      "title": "モンスターハンターワイルズの超大型拡張アセンダンスが2027年発売へ",
+      "url": "https://news.dellows.jp/173352/",
+      "host": "news.dellows.jp",
+      "source": "Dellows News",
+      "summary": "",
+      "publishedAt": "2026-12-06T22:35:03.000Z",
+      "image": "https://news.dellows.jp/wp-content/uploads/2026/09/173352_1.jpg",
+      "categories": [
+        "other"
+      ],
+      "series": [
+        "wilds"
+      ],
+      "isOfficial": false,
+      "isPR": false,
+      "viaGoogle": false,
+      "sourceKind": "news",
+      "isNew": true
+    },
+    {
       "id": "4d9c2bc08ab7",
       "title": "Nintendo Switch 2版モンスターハンターワイルズは上限解除で約50fps。PS5版との差は想定より小さく",
       "url": "https://gazlog.jp/entry/nintendo-switch-2-monster-hunter-wilds-better-than-expected/",
@@ -1256,25 +1323,6 @@
       "viaGoogle": false,
       "sourceKind": "news",
       "isNew": false
-    },
-    {
-      "id": "e8e60c345b8d",
-      "title": "画像ページ (5/7) 【モンハン】『MHP』／『MHP 3rd』が発売された日。“モンハン持ち”覚えてる？ 『ポータブル』シリーズの初代と大ヒット作が誕生した【今日は何の日？】",
-      "url": "https://www.famitsu.com/article/images/202612/95120/941936",
-      "host": "famitsu.com",
-      "source": "ファミ通",
-      "summary": "",
-      "publishedAt": "2026-12-06T17:26:03.000Z",
-      "image": "https://cimg.kgl-systems.io/camion/files/famitsu/95120/a1ec72acce2cdd61ad5887c2aa9c9a279.jpg?x=1280",
-      "categories": [
-        "other"
-      ],
-      "series": [],
-      "isOfficial": false,
-      "isPR": false,
-      "viaGoogle": false,
-      "sourceKind": "news",
-      "isNew": true
     },
     {
       "id": "77da0335dfe1",
