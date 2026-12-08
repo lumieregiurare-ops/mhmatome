@@ -1,13 +1,13 @@
 {
-  "updatedAt": "2026-12-08T09:00:17.515Z",
+  "updatedAt": "2026-12-08T09:30:18.319Z",
   "site": {
     "title": "モンハン速報",
     "tagline": "モンスターハンター関連のニュースを、あちこちから集めてまとめています。",
     "url": "https://mhmatome.gamelab.website/",
     "contactUrl": "https://docs.google.com/forms/d/e/1FAIpQLSesWyhmZ6sRS_ve-c3X2KqF_wC5PK2TgwgQbTKmnQltSlg5Jw/viewform"
   },
-  "total": 62,
-  "todayCount": 23,
+  "total": 64,
+  "todayCount": 22,
   "categories": [
     {
       "id": "new",
@@ -22,7 +22,7 @@
     {
       "id": "event",
       "label": "イベント・クエスト",
-      "count": 0
+      "count": 1
     },
     {
       "id": "collab",
@@ -32,7 +32,7 @@
     {
       "id": "goods",
       "label": "グッズ・フィギュア",
-      "count": 1
+      "count": 0
     },
     {
       "id": "media",
@@ -62,14 +62,14 @@
     {
       "id": "other",
       "label": "その他",
-      "count": 23
+      "count": 25
     }
   ],
   "series": [
     {
       "id": "wilds",
       "label": "ワイルズ",
-      "count": 26
+      "count": 27
     },
     {
       "id": "rise",
@@ -94,33 +94,33 @@
     {
       "id": "outlanders",
       "label": "アウトランダーズ",
-      "count": 29
+      "count": 30
     }
   ],
   "sources": [
     {
       "name": "GameWith",
-      "count": 39
+      "count": 40
     },
     {
       "name": "Howl.Link",
       "count": 5
     },
     {
-      "name": "ファミ通",
-      "count": 3
-    },
-    {
       "name": "AppBank",
       "count": 3
     },
     {
-      "name": "Yahoo!ニュース",
-      "count": 2
+      "name": "ファミ通",
+      "count": 3
     },
     {
       "name": "ワイルズ公式（Steam）",
       "count": 2
+    },
+    {
+      "name": "Yahoo!ニュース",
+      "count": 1
     },
     {
       "name": "Nintendo",
@@ -151,6 +151,14 @@
       "count": 1
     },
     {
+      "name": "Excite エキサイト",
+      "count": 1
+    },
+    {
+      "name": "にじめん",
+      "count": 1
+    },
+    {
       "name": "AUTOMATON",
       "count": 1
     }
@@ -165,7 +173,7 @@
       "leadSource": "GameWith",
       "publishedAt": "2026-12-08T08:40:33.000Z",
       "sourceCount": 3,
-      "articleCount": 29,
+      "articleCount": 30,
       "categories": [
         "guide",
         "sales"
@@ -176,6 +184,20 @@
         "評価"
       ],
       "articles": [
+        {
+          "title": "【アウトランダーズ】リュウノスケの評価とおすすめ最強装備・編成【モンハンアウトランダーズ】",
+          "url": "https://gamewith.jp/mhoutlanders/577455",
+          "source": "GameWith",
+          "publishedAt": "2026-12-08T07:04:22.000Z",
+          "isPR": false
+        },
+        {
+          "title": "【アウトランダーズ】主人公(弓)の評価とおすすめ最強装備・編成【モンハンアウトランダーズ】",
+          "url": "https://gamewith.jp/mhoutlanders/577466",
+          "source": "GameWith",
+          "publishedAt": "2026-12-08T06:24:37.000Z",
+          "isPR": false
+        },
         {
           "title": "【アウトランダーズ】アケニアの評価とおすすめ最強装備・編成【モンハンアウトランダーズ】",
           "url": "https://gamewith.jp/mhoutlanders/577458",
@@ -217,20 +239,6 @@
           "source": "GameWith",
           "publishedAt": "2026-12-08T04:53:10.000Z",
           "isPR": false
-        },
-        {
-          "title": "【アウトランダーズ】主人公(太刀)の評価とおすすめ最強装備・編成【モンハンアウトランダーズ】",
-          "url": "https://gamewith.jp/mhoutlanders/577470",
-          "source": "GameWith",
-          "publishedAt": "2026-12-08T04:33:19.000Z",
-          "isPR": false
-        },
-        {
-          "title": "【アウトランダーズ】クレスの評価とおすすめ最強装備・編成【モンハンアウトランダーズ】",
-          "url": "https://gamewith.jp/mhoutlanders/577459",
-          "source": "GameWith",
-          "publishedAt": "2026-12-08T04:32:22.000Z",
-          "isPR": false
         }
       ]
     },
@@ -264,12 +272,12 @@
     }
   ],
   "churn": {
-    "previousAt": "2026-12-08T08:30:14.593Z",
-    "previousCount": 65,
-    "newCount": 0
+    "previousAt": "2026-12-08T09:00:17.515Z",
+    "previousCount": 62,
+    "newCount": 4
   },
   "updateGapMin": 30,
-  "nextUpdateAt": "2026-12-08T09:30:17.515Z",
+  "nextUpdateAt": "2026-12-08T10:00:18.319Z",
   "items": [
     {
       "id": "27c9fc4d4dbe",
@@ -280,6 +288,48 @@
       "summary": "",
       "publishedAt": "2026-12-08T08:40:33.000Z",
       "image": "https://img.gamewith.jp/article/thumbnail/rectangle/586524.png?date=1795762138",
+      "categories": [
+        "guide"
+      ],
+      "series": [
+        "outlanders"
+      ],
+      "isOfficial": false,
+      "isPR": false,
+      "viaGoogle": false,
+      "sourceKind": "news",
+      "isNew": false
+    },
+    {
+      "id": "21de9b7fb3e2",
+      "title": "【アウトランダーズ】リュウノスケの評価とおすすめ最強装備・編成【モンハンアウトランダーズ】",
+      "url": "https://gamewith.jp/mhoutlanders/577455",
+      "host": "gamewith.jp",
+      "source": "GameWith",
+      "summary": "",
+      "publishedAt": "2026-12-08T07:04:22.000Z",
+      "image": "https://img.gamewith.jp/article/thumbnail/rectangle/577455.png?date=1790214244",
+      "categories": [
+        "guide"
+      ],
+      "series": [
+        "outlanders"
+      ],
+      "isOfficial": false,
+      "isPR": false,
+      "viaGoogle": false,
+      "sourceKind": "news",
+      "isNew": false
+    },
+    {
+      "id": "9ad974a0f0ba",
+      "title": "【アウトランダーズ】主人公(弓)の評価とおすすめ最強装備・編成【モンハンアウトランダーズ】",
+      "url": "https://gamewith.jp/mhoutlanders/577466",
+      "host": "gamewith.jp",
+      "source": "GameWith",
+      "summary": "",
+      "publishedAt": "2026-12-08T06:24:37.000Z",
+      "image": "https://img.gamewith.jp/article/thumbnail/rectangle/577466.png?date=1790214739",
       "categories": [
         "guide"
       ],
@@ -461,27 +511,6 @@
       "isNew": false
     },
     {
-      "id": "21de9b7fb3e2",
-      "title": "【アウトランダーズ】リュウノスケの評価とおすすめ最強装備・編成【モンハンアウトランダーズ】",
-      "url": "https://gamewith.jp/mhoutlanders/577455",
-      "host": "gamewith.jp",
-      "source": "GameWith",
-      "summary": "",
-      "publishedAt": "2026-12-08T04:27:14.000Z",
-      "image": "https://img.gamewith.jp/article/thumbnail/rectangle/577455.png?date=1790214244",
-      "categories": [
-        "guide"
-      ],
-      "series": [
-        "outlanders"
-      ],
-      "isOfficial": false,
-      "isPR": false,
-      "viaGoogle": false,
-      "sourceKind": "news",
-      "isNew": false
-    },
-    {
       "id": "648aa62e18c5",
       "title": "【アウトランダーズ】ルガ・エアルダの弱点と攻略【モンハンアウトランダーズ】",
       "url": "https://gamewith.jp/mhoutlanders/586566",
@@ -511,27 +540,6 @@
       "summary": "",
       "publishedAt": "2026-12-08T03:40:08.000Z",
       "image": "https://img.gamewith.jp/article/thumbnail/rectangle/577456.png?date=1790214292",
-      "categories": [
-        "guide"
-      ],
-      "series": [
-        "outlanders"
-      ],
-      "isOfficial": false,
-      "isPR": false,
-      "viaGoogle": false,
-      "sourceKind": "news",
-      "isNew": false
-    },
-    {
-      "id": "9ad974a0f0ba",
-      "title": "【アウトランダーズ】主人公(弓)の評価とおすすめ最強装備・編成【モンハンアウトランダーズ】",
-      "url": "https://gamewith.jp/mhoutlanders/577466",
-      "host": "gamewith.jp",
-      "source": "GameWith",
-      "summary": "",
-      "publishedAt": "2026-12-08T03:39:21.000Z",
-      "image": "https://img.gamewith.jp/article/thumbnail/rectangle/577466.png?date=1790214739",
       "categories": [
         "guide"
       ],
@@ -704,25 +712,6 @@
       "series": [
         "outlanders"
       ],
-      "isOfficial": false,
-      "isPR": false,
-      "viaGoogle": false,
-      "sourceKind": "news",
-      "isNew": false
-    },
-    {
-      "id": "782e03dd452a",
-      "title": "画像ページ (7/7) 【モンハン】『MHP』／『MHP 3rd』が発売された日。“モンハン持ち”覚えてる？ 『ポータブル』シリーズの初代と大ヒット作が誕生した【今日は何の日？】",
-      "url": "https://www.famitsu.com/article/images/202612/95120/941938",
-      "host": "famitsu.com",
-      "source": "ファミ通",
-      "summary": "",
-      "publishedAt": "2026-12-07T18:14:03.000Z",
-      "image": "https://cimg.kgl-systems.io/camion/files/famitsu/95120/ae3a8c8add5a4e57c51caaa56a9f54f2c.jpg?x=1280",
-      "categories": [
-        "other"
-      ],
-      "series": [],
       "isOfficial": false,
       "isPR": false,
       "viaGoogle": false,
@@ -1001,6 +990,27 @@
       "isNew": false
     },
     {
+      "id": "8538da1deffa",
+      "title": "【アウトランダーズ】匿名依頼クエストの報酬と進め方【モンハンアウトランダーズ】",
+      "url": "https://gamewith.jp/mhoutlanders/587111",
+      "host": "gamewith.jp",
+      "source": "GameWith",
+      "summary": "",
+      "publishedAt": "2026-12-07T03:04:12.000Z",
+      "image": "https://img.gamewith.jp/article/thumbnail/rectangle/587111.png?date=1794025592",
+      "categories": [
+        "other"
+      ],
+      "series": [
+        "outlanders"
+      ],
+      "isOfficial": false,
+      "isPR": false,
+      "viaGoogle": false,
+      "sourceKind": "news",
+      "isNew": true
+    },
+    {
       "id": "2ac28e2fe903",
       "title": "モンスターハンター・バイオハザードからPragmataまで、竜山で28日にカプコンストアオープン",
       "url": "https://www.gamemeca.com/ja/view.php?gid",
@@ -1124,6 +1134,25 @@
       "viaGoogle": false,
       "sourceKind": "news",
       "isNew": false
+    },
+    {
+      "id": "e8e60c345b8d",
+      "title": "画像ページ (5/7) 【モンハン】『MHP』／『MHP 3rd』が発売された日。“モンハン持ち”覚えてる？ 『ポータブル』シリーズの初代と大ヒット作が誕生した【今日は何の日？】",
+      "url": "https://www.famitsu.com/article/images/202612/95120/941936",
+      "host": "famitsu.com",
+      "source": "ファミ通",
+      "summary": "",
+      "publishedAt": "2026-12-06T17:26:03.000Z",
+      "image": "https://cimg.kgl-systems.io/camion/files/famitsu/95120/a1ec72acce2cdd61ad5887c2aa9c9a279.jpg?x=1280",
+      "categories": [
+        "other"
+      ],
+      "series": [],
+      "isOfficial": false,
+      "isPR": false,
+      "viaGoogle": false,
+      "sourceKind": "news",
+      "isNew": true
     },
     {
       "id": "2cf4900e7a44",
@@ -1338,6 +1367,27 @@
       "isNew": false
     },
     {
+      "id": "026131522637",
+      "title": "「Nintendo Switch 2（日本語・国内専用）」と「モンハンワイルズ」のセットが本日発売「Nintendo Switch Online個人プラン3か月利用券（90日間）」も付属",
+      "url": "http://www.excite.co.jp/news/article/game_watch_1501238169810174631/",
+      "host": "excite.co.jp",
+      "source": "Excite エキサイト",
+      "summary": "",
+      "publishedAt": "2026-12-06T01:09:10.000Z",
+      "image": "",
+      "categories": [
+        "other"
+      ],
+      "series": [
+        "wilds"
+      ],
+      "isOfficial": false,
+      "isPR": false,
+      "viaGoogle": false,
+      "sourceKind": "news",
+      "isNew": true
+    },
+    {
       "id": "5d5b2b84a2de",
       "title": "『モンスターハンターワイルズ』Switch 2版が12月4日発売！ 14武器種で禁足地の狩猟へ",
       "url": "https://www.appbank.net/2026/12/06/game/3190432.php",
@@ -1444,6 +1494,27 @@
       "isNew": false
     },
     {
+      "id": "c8c55c2aa94c",
+      "title": "Switch 2『モンスターハンターワイルズ』セブン‐イレブン・ローソンで購入特典キャンペーン実施中！限定カラーのオトモアイルーキーホルダーが当たる",
+      "url": "https://nijimen.kusuguru.co.jp/topics/678033",
+      "host": "nijimen.kusuguru.co.jp",
+      "source": "にじめん",
+      "summary": "",
+      "publishedAt": "2026-12-05T14:29:00.000Z",
+      "image": "https://nijimen.kusuguru.co.jp/wp-content/uploads/2026/12/24dd23f8646244efa065f4be0d284c70.png",
+      "categories": [
+        "event"
+      ],
+      "series": [
+        "wilds"
+      ],
+      "isOfficial": false,
+      "isPR": false,
+      "viaGoogle": false,
+      "sourceKind": "news",
+      "isNew": true
+    },
+    {
       "id": "88914a2ccdac",
       "title": "バンタン文化祭2026に『モンスターハンター』が初コラボ！ 謎解きやモンハン飯、来場者は前年比140％以上",
       "url": "https://www.appbank.net/2026/12/05/iphone-news/3190356.php",
@@ -1473,27 +1544,6 @@
       "image": "https://img.gamewith.jp/article/thumbnail/rectangle/492597.png?date=1743747570",
       "categories": [
         "guide"
-      ],
-      "series": [
-        "wilds"
-      ],
-      "isOfficial": false,
-      "isPR": false,
-      "viaGoogle": false,
-      "sourceKind": "news",
-      "isNew": false
-    },
-    {
-      "id": "01b344a670ac",
-      "title": "全長約45cmのオトモアイルーぬいぐるみが目玉 『モンハンワイルズ』カプくじオンライン再販（リアルサウンド）",
-      "url": "https://news.yahoo.co.jp/articles/3972fd79c7c79f2371f74f020d55058fa22eb1c9",
-      "host": "news.yahoo.co.jp",
-      "source": "Yahoo!ニュース",
-      "summary": "",
-      "publishedAt": "2026-12-05T09:02:16.000Z",
-      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261205-00010031-realsound-000-1-view.jpg?exp=10800",
-      "categories": [
-        "goods"
       ],
       "series": [
         "wilds"
@@ -1535,7 +1585,7 @@
       "source": "ワイルズ公式（Steam）",
       "summary": "You must install the latest version of Monster Hunter Wilds in order to play online multiplayer and access downloadable content. Release Date Thursday December…",
       "publishedAt": "2026-12-03T10:00:08.000Z",
-      "image": "https://clan.fastly.steamstatic.com/images/44795648/0b4b74330c432d00d808cace19883d2a6c7d7433.jpg",
+      "image": "https://clan.akamai.steamstatic.com/images/44795648/0b4b74330c432d00d808cace19883d2a6c7d7433.jpg",
       "categories": [
         "update"
       ],
@@ -1556,7 +1606,7 @@
       "source": "ワイルズ公式（Steam）",
       "summary": "The game will undergo maintenance for Update Ver. 1.043 in preparation for the Nintendo Switch 2 launch. Please note that during maintenance, you will be unabl…",
       "publishedAt": "2026-12-03T00:04:52.000Z",
-      "image": "https://clan.fastly.steamstatic.com/images/44795648/469f524b3de1fd27b498705240de8eaff793f69f.png",
+      "image": "https://clan.akamai.steamstatic.com/images/44795648/469f524b3de1fd27b498705240de8eaff793f69f.png",
       "categories": [
         "update"
       ],
