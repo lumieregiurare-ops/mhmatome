@@ -1,12 +1,12 @@
 {
-  "updatedAt": "2026-12-07T23:30:17.089Z",
+  "updatedAt": "2026-12-08T00:00:19.496Z",
   "site": {
     "title": "モンハン速報",
     "tagline": "モンスターハンター関連のニュースを、あちこちから集めてまとめています。",
     "url": "https://mhmatome.gamelab.website/",
     "contactUrl": "https://docs.google.com/forms/d/e/1FAIpQLSesWyhmZ6sRS_ve-c3X2KqF_wC5PK2TgwgQbTKmnQltSlg5Jw/viewform"
   },
-  "total": 79,
+  "total": 78,
   "todayCount": 6,
   "categories": [
     {
@@ -27,12 +27,12 @@
     {
       "id": "collab",
       "label": "コラボ",
-      "count": 2
+      "count": 1
     },
     {
       "id": "goods",
       "label": "グッズ・フィギュア",
-      "count": 3
+      "count": 2
     },
     {
       "id": "media",
@@ -42,7 +42,7 @@
     {
       "id": "guide",
       "label": "攻略・データ",
-      "count": 31
+      "count": 30
     },
     {
       "id": "sale",
@@ -62,14 +62,14 @@
     {
       "id": "other",
       "label": "その他",
-      "count": 36
+      "count": 37
     }
   ],
   "series": [
     {
       "id": "wilds",
       "label": "ワイルズ",
-      "count": 37
+      "count": 38
     },
     {
       "id": "rise",
@@ -94,7 +94,7 @@
     {
       "id": "outlanders",
       "label": "アウトランダーズ",
-      "count": 33
+      "count": 32
     }
   ],
   "sources": [
@@ -175,10 +175,6 @@
       "count": 1
     },
     {
-      "name": "Gamer",
-      "count": 1
-    },
-    {
       "name": "AUTOMATON",
       "count": 1
     }
@@ -193,7 +189,7 @@
       "leadSource": "GameWith",
       "publishedAt": "2026-12-07T21:37:17.000Z",
       "sourceCount": 3,
-      "articleCount": 33,
+      "articleCount": 32,
       "categories": [
         "guide",
         "other"
@@ -271,7 +267,7 @@
       "leadSource": "GameWith",
       "publishedAt": "2026-12-06T13:46:05.000Z",
       "sourceCount": 3,
-      "articleCount": 10,
+      "articleCount": 11,
       "categories": [
         "new",
         "other"
@@ -279,7 +275,7 @@
       "keywords": [
         "モンハンワイルズ",
         "最新情報",
-        "モンスターハンターワイルズ"
+        "アセンダンス"
       ],
       "articles": [
         {
@@ -294,6 +290,13 @@
           "url": "https://gamewith.jp/mhwilds/563040",
           "source": "GameWith",
           "publishedAt": "2026-12-06T06:49:19.000Z",
+          "isPR": false
+        },
+        {
+          "title": "【アセンダンス】護竜リオレイアの最新情報まとめ【モンハンワイルズ】",
+          "url": "https://gamewith.jp/mhwilds/575037",
+          "source": "GameWith",
+          "publishedAt": "2026-12-06T05:12:18.000Z",
           "isPR": false
         },
         {
@@ -329,42 +332,6 @@
           "url": "https://gamewith.jp/mhwilds/470440",
           "source": "GameWith",
           "publishedAt": "2026-12-05T03:44:18.000Z",
-          "isPR": false
-        },
-        {
-          "title": "【モンハンワイルズ】防具強化のやり方とできない時の対処方法【モンスターハンターワイルズ】",
-          "url": "https://gamewith.jp/mhwilds/487360",
-          "source": "GameWith",
-          "publishedAt": "2026-12-05T02:21:11.000Z",
-          "isPR": false
-        }
-      ]
-    },
-    {
-      "id": "88914a2ccdac",
-      "title": "バンタン文化祭2026に『モンスターハンター』が初コラボ！ 謎解きやモンハン飯、来場者は前年比140％以上",
-      "summary": "",
-      "url": "https://www.appbank.net/2026/12/05/iphone-news/3190356.php",
-      "image": "https://www.appbank.net/wp-content/uploads/2026/12/20261204_111448_017_01.webp",
-      "leadSource": "AppBank",
-      "publishedAt": "2026-12-05T13:32:45.000Z",
-      "sourceCount": 2,
-      "articleCount": 2,
-      "categories": [
-        "collab",
-        "goods"
-      ],
-      "keywords": [
-        "バンタン",
-        "コラボ",
-        "文化祭"
-      ],
-      "articles": [
-        {
-          "title": "バンタン文化祭 2026×「モンスターハンター」初コラボで来場者数は前年比140％以上に―回遊型の謎解きやモンハン飯、全校コンペのTシャツが全国5校で展開",
-          "url": "https://www.gamer.ne.jp/news/202612040050/image/7/",
-          "source": "Gamer",
-          "publishedAt": "2026-12-04T23:38:15.000Z",
           "isPR": false
         }
       ]
@@ -427,12 +394,12 @@
     }
   ],
   "churn": {
-    "previousAt": "2026-12-07T23:00:21.823Z",
-    "previousCount": 83,
-    "newCount": 0
+    "previousAt": "2026-12-07T23:30:17.089Z",
+    "previousCount": 79,
+    "newCount": 1
   },
   "updateGapMin": 30,
-  "nextUpdateAt": "2026-12-08T00:00:17.089Z",
+  "nextUpdateAt": "2026-12-08T00:30:19.496Z",
   "items": [
     {
       "id": "ebe0f30bc1c3",
@@ -1122,27 +1089,6 @@
       "isNew": false
     },
     {
-      "id": "32957bedf320",
-      "title": "【アウトランダーズ】エンショウの評価とおすすめ最強装備・編成【モンハンアウトランダーズ】",
-      "url": "https://gamewith.jp/mhoutlanders/577460",
-      "host": "gamewith.jp",
-      "source": "GameWith",
-      "summary": "",
-      "publishedAt": "2026-12-07T01:41:44.000Z",
-      "image": "https://img.gamewith.jp/article/thumbnail/rectangle/577460.png?date=1790214483",
-      "categories": [
-        "guide"
-      ],
-      "series": [
-        "outlanders"
-      ],
-      "isOfficial": false,
-      "isPR": false,
-      "viaGoogle": false,
-      "sourceKind": "news",
-      "isNew": false
-    },
-    {
       "id": "b7e7b3e1b618",
       "title": "【アウトランダーズ】ヘイズの評価とおすすめ最強装備・編成【モンハンアウトランダーズ】",
       "url": "https://gamewith.jp/mhoutlanders/583505",
@@ -1478,6 +1424,27 @@
       "viaGoogle": false,
       "sourceKind": "news",
       "isNew": false
+    },
+    {
+      "id": "b5d6fe40ab2e",
+      "title": "【アセンダンス】護竜リオレイアの最新情報まとめ【モンハンワイルズ】",
+      "url": "https://gamewith.jp/mhwilds/575037",
+      "host": "gamewith.jp",
+      "source": "GameWith",
+      "summary": "",
+      "publishedAt": "2026-12-06T05:12:18.000Z",
+      "image": "https://img.gamewith.jp/article/thumbnail/rectangle/575037.png?date=1789770931",
+      "categories": [
+        "other"
+      ],
+      "series": [
+        "wilds"
+      ],
+      "isOfficial": false,
+      "isPR": false,
+      "viaGoogle": false,
+      "sourceKind": "news",
+      "isNew": true
     },
     {
       "id": "5d5b2b84a2de",
@@ -2004,26 +1971,6 @@
       "isNew": false
     },
     {
-      "id": "01cc21007b75",
-      "title": "バンタン文化祭 2026×「モンスターハンター」初コラボで来場者数は前年比140％以上に―回遊型の謎解きやモンハン飯、全校コンペのTシャツが全国5校で展開",
-      "url": "https://www.gamer.ne.jp/news/202612040050/image/7/",
-      "host": "gamer.ne.jp",
-      "source": "Gamer",
-      "summary": "",
-      "publishedAt": "2026-12-04T23:38:15.000Z",
-      "image": "",
-      "categories": [
-        "collab",
-        "goods"
-      ],
-      "series": [],
-      "isOfficial": false,
-      "isPR": false,
-      "viaGoogle": false,
-      "sourceKind": "news",
-      "isNew": false
-    },
-    {
       "id": "77db7443d84d",
       "title": "『モンスターハンターワイルズ』『ワールド』『ライズ』の3本セット、Steamにてなぜか”『モンスターハンターワイルズ』単品よりも安くなる”セール実施中。過去作2本がタダより安い",
       "url": "https://automaton-media.com/articles/newsjp/20261204-482930/",
@@ -2054,7 +2001,7 @@
       "source": "ワイルズ公式（Steam）",
       "summary": "You must install the latest version of Monster Hunter Wilds in order to play online multiplayer and access downloadable content. Release Date Thursday December…",
       "publishedAt": "2026-12-03T10:00:08.000Z",
-      "image": "https://clan.akamai.steamstatic.com/images/44795648/0b4b74330c432d00d808cace19883d2a6c7d7433.jpg",
+      "image": "https://clan.fastly.steamstatic.com/images/44795648/0b4b74330c432d00d808cace19883d2a6c7d7433.jpg",
       "categories": [
         "update"
       ],
@@ -2075,7 +2022,7 @@
       "source": "ワイルズ公式（Steam）",
       "summary": "The game will undergo maintenance for Update Ver. 1.043 in preparation for the Nintendo Switch 2 launch. Please note that during maintenance, you will be unabl…",
       "publishedAt": "2026-12-03T00:04:52.000Z",
-      "image": "https://clan.akamai.steamstatic.com/images/44795648/469f524b3de1fd27b498705240de8eaff793f69f.png",
+      "image": "https://clan.fastly.steamstatic.com/images/44795648/469f524b3de1fd27b498705240de8eaff793f69f.png",
       "categories": [
         "update"
       ],
