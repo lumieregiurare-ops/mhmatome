@@ -1,13 +1,13 @@
 {
-  "updatedAt": "2026-12-09T05:00:16.251Z",
+  "updatedAt": "2026-12-09T05:30:17.127Z",
   "site": {
     "title": "モンハン速報",
     "tagline": "モンスターハンター関連のニュースを、あちこちから集めてまとめています。",
     "url": "https://mhmatome.gamelab.website/",
     "contactUrl": "https://docs.google.com/forms/d/e/1FAIpQLSesWyhmZ6sRS_ve-c3X2KqF_wC5PK2TgwgQbTKmnQltSlg5Jw/viewform"
   },
-  "total": 61,
-  "todayCount": 11,
+  "total": 60,
+  "todayCount": 13,
   "categories": [
     {
       "id": "new",
@@ -62,14 +62,14 @@
     {
       "id": "other",
       "label": "その他",
-      "count": 24
+      "count": 23
     }
   ],
   "series": [
     {
       "id": "wilds",
       "label": "ワイルズ",
-      "count": 23
+      "count": 21
     },
     {
       "id": "rise",
@@ -100,15 +100,15 @@
   "sources": [
     {
       "name": "GameWith",
-      "count": 37
-    },
-    {
-      "name": "Howl.Link",
-      "count": 5
+      "count": 36
     },
     {
       "name": "ファミ通",
-      "count": 3
+      "count": 4
+    },
+    {
+      "name": "Howl.Link",
+      "count": 4
     },
     {
       "name": "ガジェット通信",
@@ -189,6 +189,13 @@
       ],
       "articles": [
         {
+          "title": "【アウトランダーズ】ペペの評価とおすすめ最強装備・編成【モンハンアウトランダーズ】",
+          "url": "https://gamewith.jp/mhoutlanders/561564",
+          "source": "GameWith",
+          "publishedAt": "2026-12-09T01:52:06.000Z",
+          "isPR": false
+        },
+        {
           "title": "【アウトランダーズ】主人公(ヘビィボウガン)の評価とおすすめ最強装備・編成【モンハンアウトランダーズ】",
           "url": "https://gamewith.jp/mhoutlanders/577467",
           "source": "GameWith",
@@ -236,24 +243,17 @@
           "source": "GameWith",
           "publishedAt": "2026-12-08T23:44:04.000Z",
           "isPR": false
-        },
-        {
-          "title": "【アウトランダーズ】主人公(ハンマー)の評価とおすすめ最強装備・編成【モンハンアウトランダーズ】",
-          "url": "https://gamewith.jp/mhoutlanders/583504",
-          "source": "GameWith",
-          "publishedAt": "2026-12-08T22:05:06.000Z",
-          "isPR": false
         }
       ]
     }
   ],
   "churn": {
-    "previousAt": "2026-12-09T04:30:16.165Z",
-    "previousCount": 64,
-    "newCount": 0
+    "previousAt": "2026-12-09T05:00:16.251Z",
+    "previousCount": 61,
+    "newCount": 1
   },
   "updateGapMin": 30,
-  "nextUpdateAt": "2026-12-09T05:30:16.251Z",
+  "nextUpdateAt": "2026-12-09T06:00:17.127Z",
   "items": [
     {
       "id": "0efa6d07e9f2",
@@ -275,6 +275,25 @@
       "isNew": false
     },
     {
+      "id": "b0feb0580a8d",
+      "title": "画像ページ (5/11) 【モンハン】『MHX（クロス）』が発売された日。4種のメインモンスターにワクワクが止まらなかった。ハンターの行動を特化させる狩猟スタイルと狩技も魅力【今日は何の日？】",
+      "url": "https://www.famitsu.com/article/images/202611/94971/940534",
+      "host": "famitsu.com",
+      "source": "ファミ通",
+      "summary": "",
+      "publishedAt": "2026-12-09T03:18:06.000Z",
+      "image": "https://cimg.kgl-systems.io/camion/files/famitsu/94971/5135007e7085979a7d5b41ce54c0e54d7.jpg?x=1280",
+      "categories": [
+        "other"
+      ],
+      "series": [],
+      "isOfficial": false,
+      "isPR": false,
+      "viaGoogle": false,
+      "sourceKind": "news",
+      "isNew": true
+    },
+    {
       "id": "dcc60bf853dc",
       "title": "【アウトランダーズ】スティリアの評価とおすすめ最強装備・編成【モンハンアウトランダーズ】",
       "url": "https://gamewith.jp/mhoutlanders/588284",
@@ -283,6 +302,27 @@
       "summary": "",
       "publishedAt": "2026-12-09T03:00:32.000Z",
       "image": "https://img.gamewith.jp/article/thumbnail/rectangle/588284.png?date=1795762525",
+      "categories": [
+        "guide"
+      ],
+      "series": [
+        "outlanders"
+      ],
+      "isOfficial": false,
+      "isPR": false,
+      "viaGoogle": false,
+      "sourceKind": "news",
+      "isNew": false
+    },
+    {
+      "id": "2a17573b9861",
+      "title": "【アウトランダーズ】ペペの評価とおすすめ最強装備・編成【モンハンアウトランダーズ】",
+      "url": "https://gamewith.jp/mhoutlanders/561564",
+      "host": "gamewith.jp",
+      "source": "GameWith",
+      "summary": "",
+      "publishedAt": "2026-12-09T01:52:06.000Z",
+      "image": "https://img.gamewith.jp/article/thumbnail/rectangle/561564.png?date=1790214134",
       "categories": [
         "guide"
       ],
@@ -687,27 +727,6 @@
       ],
       "series": [
         "wilds"
-      ],
-      "isOfficial": false,
-      "isPR": false,
-      "viaGoogle": false,
-      "sourceKind": "news",
-      "isNew": false
-    },
-    {
-      "id": "2a17573b9861",
-      "title": "【アウトランダーズ】ペペの評価とおすすめ最強装備・編成【モンハンアウトランダーズ】",
-      "url": "https://gamewith.jp/mhoutlanders/561564",
-      "host": "gamewith.jp",
-      "source": "GameWith",
-      "summary": "",
-      "publishedAt": "2026-12-08T11:32:11.000Z",
-      "image": "https://img.gamewith.jp/article/thumbnail/rectangle/561564.png?date=1790214134",
-      "categories": [
-        "guide"
-      ],
-      "series": [
-        "outlanders"
       ],
       "isOfficial": false,
       "isPR": false,
@@ -1429,48 +1448,6 @@
       "summary": "",
       "publishedAt": "2026-12-06T06:49:19.000Z",
       "image": "https://img.gamewith.jp/article/thumbnail/rectangle/563040.png?date=1789770455",
-      "categories": [
-        "other"
-      ],
-      "series": [
-        "wilds"
-      ],
-      "isOfficial": false,
-      "isPR": false,
-      "viaGoogle": false,
-      "sourceKind": "news",
-      "isNew": false
-    },
-    {
-      "id": "f6dc05aed2b4",
-      "title": "🕷️出る！【参加型モンハンワイルズ】久しぶりの昼モンハンだ！【星野ニア(VB29)】",
-      "url": "https://t.co/orXCEzyIP2",
-      "host": "t.co",
-      "source": "Howl.Link",
-      "summary": "",
-      "publishedAt": "2026-12-06T05:15:45.000Z",
-      "image": "",
-      "categories": [
-        "other"
-      ],
-      "series": [
-        "wilds"
-      ],
-      "isOfficial": false,
-      "isPR": false,
-      "viaGoogle": false,
-      "sourceKind": "news",
-      "isNew": false
-    },
-    {
-      "id": "b5d6fe40ab2e",
-      "title": "【アセンダンス】護竜リオレイアの最新情報まとめ【モンハンワイルズ】",
-      "url": "https://gamewith.jp/mhwilds/575037",
-      "host": "gamewith.jp",
-      "source": "GameWith",
-      "summary": "",
-      "publishedAt": "2026-12-06T05:12:18.000Z",
-      "image": "https://img.gamewith.jp/article/thumbnail/rectangle/575037.png?date=1789770931",
       "categories": [
         "other"
       ],
