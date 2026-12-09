@@ -1,12 +1,12 @@
 {
-  "updatedAt": "2026-12-09T17:00:24.176Z",
+  "updatedAt": "2026-12-09T17:30:18.683Z",
   "site": {
     "title": "モンハン速報",
     "tagline": "モンスターハンター関連のニュースを、あちこちから集めてまとめています。",
     "url": "https://mhmatome.gamelab.website/",
     "contactUrl": "https://docs.google.com/forms/d/e/1FAIpQLSesWyhmZ6sRS_ve-c3X2KqF_wC5PK2TgwgQbTKmnQltSlg5Jw/viewform"
   },
-  "total": 66,
+  "total": 67,
   "todayCount": 1,
   "categories": [
     {
@@ -62,7 +62,7 @@
     {
       "id": "other",
       "label": "その他",
-      "count": 26
+      "count": 27
     }
   ],
   "series": [
@@ -94,13 +94,13 @@
     {
       "id": "outlanders",
       "label": "アウトランダーズ",
-      "count": 25
+      "count": 26
     }
   ],
   "sources": [
     {
       "name": "GameWith",
-      "count": 37
+      "count": 38
     },
     {
       "name": "Howl.Link",
@@ -177,7 +177,7 @@
       "leadSource": "GameWith",
       "publishedAt": "2026-12-09T13:54:18.000Z",
       "sourceCount": 2,
-      "articleCount": 25,
+      "articleCount": 26,
       "categories": [
         "sales",
         "guide"
@@ -210,6 +210,13 @@
           "isPR": false
         },
         {
+          "title": "【アウトランダーズ】ネルギガンテの弱点と攻略【モンハンアウトランダーズ】",
+          "url": "https://gamewith.jp/mhoutlanders/588204",
+          "source": "GameWith",
+          "publishedAt": "2026-12-09T12:53:11.000Z",
+          "isPR": false
+        },
+        {
           "title": "【アウトランダーズ】ブリックスの評価とおすすめ最強装備・編成【モンハンアウトランダーズ】",
           "url": "https://gamewith.jp/mhoutlanders/577456",
           "source": "GameWith",
@@ -236,24 +243,17 @@
           "source": "GameWith",
           "publishedAt": "2026-12-09T11:54:19.000Z",
           "isPR": false
-        },
-        {
-          "title": "【アウトランダーズ】ルガ・エアルダの弱点と攻略【モンハンアウトランダーズ】",
-          "url": "https://gamewith.jp/mhoutlanders/586566",
-          "source": "GameWith",
-          "publishedAt": "2026-12-09T11:27:05.000Z",
-          "isPR": false
         }
       ]
     }
   ],
   "churn": {
-    "previousAt": "2026-12-09T16:30:15.818Z",
-    "previousCount": 67,
-    "newCount": 1
+    "previousAt": "2026-12-09T17:00:24.176Z",
+    "previousCount": 66,
+    "newCount": 2
   },
   "updateGapMin": 30,
-  "nextUpdateAt": "2026-12-09T17:30:24.176Z",
+  "nextUpdateAt": "2026-12-09T18:00:18.683Z",
   "items": [
     {
       "id": "f6c43c10d666",
@@ -346,6 +346,27 @@
       "summary": "",
       "publishedAt": "2026-12-09T13:31:04.000Z",
       "image": "https://img.gamewith.jp/article/thumbnail/rectangle/577464.png?date=1790214658",
+      "categories": [
+        "guide"
+      ],
+      "series": [
+        "outlanders"
+      ],
+      "isOfficial": false,
+      "isPR": false,
+      "viaGoogle": false,
+      "sourceKind": "news",
+      "isNew": false
+    },
+    {
+      "id": "88c9aff476be",
+      "title": "【アウトランダーズ】ネルギガンテの弱点と攻略【モンハンアウトランダーズ】",
+      "url": "https://gamewith.jp/mhoutlanders/588204",
+      "host": "gamewith.jp",
+      "source": "GameWith",
+      "summary": "",
+      "publishedAt": "2026-12-09T12:53:11.000Z",
+      "image": "https://img.gamewith.jp/article/thumbnail/rectangle/588204.png?date=1794992723",
       "categories": [
         "guide"
       ],
@@ -735,25 +756,6 @@
       "isNew": false
     },
     {
-      "id": "4e5e0dc9b5c5",
-      "title": "画像ページ (9/11) 【モンハン】『MHX（クロス）』が発売された日。4種のメインモンスターにワクワクが止まらなかった。ハンターの行動を特化させる狩猟スタイルと狩技も魅力【今日は何の日？】",
-      "url": "https://www.famitsu.com/article/images/202611/94971/940538",
-      "host": "famitsu.com",
-      "source": "ファミ通",
-      "summary": "",
-      "publishedAt": "2026-12-09T04:54:17.000Z",
-      "image": "https://cimg.kgl-systems.io/camion/files/famitsu/94971/a1058abae0dc372f4432cbea7fa123512.jpg?x=1280",
-      "categories": [
-        "other"
-      ],
-      "series": [],
-      "isOfficial": false,
-      "isPR": false,
-      "viaGoogle": false,
-      "sourceKind": "news",
-      "isNew": false
-    },
-    {
       "id": "0efa6d07e9f2",
       "title": "「ガールズバンドクライ」のめじるしアクリルチャームが12月15日発売！描き下ろしイラストが可愛すぎる",
       "url": "https://www.inside-games.jp/article/2026/12/09/192345.html",
@@ -789,27 +791,6 @@
       "isPR": false,
       "viaGoogle": false,
       "sourceKind": "news",
-      "isNew": true
-    },
-    {
-      "id": "88c9aff476be",
-      "title": "【アウトランダーズ】ネルギガンテの弱点と攻略【モンハンアウトランダーズ】",
-      "url": "https://gamewith.jp/mhoutlanders/588204",
-      "host": "gamewith.jp",
-      "source": "GameWith",
-      "summary": "",
-      "publishedAt": "2026-12-09T02:48:18.000Z",
-      "image": "https://img.gamewith.jp/article/thumbnail/rectangle/588204.png?date=1794992723",
-      "categories": [
-        "guide"
-      ],
-      "series": [
-        "outlanders"
-      ],
-      "isOfficial": false,
-      "isPR": false,
-      "viaGoogle": false,
-      "sourceKind": "news",
       "isNew": false
     },
     {
@@ -832,6 +813,25 @@
       "viaGoogle": false,
       "sourceKind": "news",
       "isNew": false
+    },
+    {
+      "id": "0f2bd77c392c",
+      "title": "画像ページ (4/7) 【モンハン】『MHP』／『MHP 3rd』が発売された日。“モンハン持ち”覚えてる？ 『ポータブル』シリーズの初代と大ヒット作が誕生した【今日は何の日？】",
+      "url": "https://www.famitsu.com/article/images/202612/95120/941935",
+      "host": "famitsu.com",
+      "source": "ファミ通",
+      "summary": "",
+      "publishedAt": "2026-12-08T22:47:22.000Z",
+      "image": "https://cimg.kgl-systems.io/camion/files/famitsu/95120/a1cc8f6f9d6824081446c556e9bc9765c.jpg?x=1280",
+      "categories": [
+        "other"
+      ],
+      "series": [],
+      "isOfficial": false,
+      "isPR": false,
+      "viaGoogle": false,
+      "sourceKind": "news",
+      "isNew": true
     },
     {
       "id": "0205fd7e36ce",
@@ -895,6 +895,27 @@
       "viaGoogle": false,
       "sourceKind": "news",
       "isNew": false
+    },
+    {
+      "id": "8538da1deffa",
+      "title": "【アウトランダーズ】匿名依頼クエストの報酬と進め方【モンハンアウトランダーズ】",
+      "url": "https://gamewith.jp/mhoutlanders/587111",
+      "host": "gamewith.jp",
+      "source": "GameWith",
+      "summary": "",
+      "publishedAt": "2026-12-08T11:38:32.000Z",
+      "image": "https://img.gamewith.jp/article/thumbnail/rectangle/587111.png?date=1794025592",
+      "categories": [
+        "other"
+      ],
+      "series": [
+        "outlanders"
+      ],
+      "isOfficial": false,
+      "isPR": false,
+      "viaGoogle": false,
+      "sourceKind": "news",
+      "isNew": true
     },
     {
       "id": "248d421b2925",
@@ -1270,7 +1291,7 @@
     {
       "id": "7032869adc11",
       "title": "【モンハンワイルズ／参加型】狩りに行きましょう！HR100～",
-      "url": "https://t.co/BytqNDgYOC",
+      "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE1TNFk1amI3MTE0LVVDbG56WUJTUWZVaTNBVTVSdXZlZ08tU1g2UEZBV1ZId19WR09SVmRV?oc=5",
       "host": "t.co",
       "source": "Howl.Link",
       "summary": "",
@@ -1284,7 +1305,7 @@
       ],
       "isOfficial": false,
       "isPR": false,
-      "viaGoogle": false,
+      "viaGoogle": true,
       "sourceKind": "news",
       "isNew": false
     },
@@ -1590,7 +1611,7 @@
       "source": "ワイルズ公式（Steam）",
       "summary": "You must install the latest version of Monster Hunter Wilds in order to play online multiplayer and access downloadable content. Release Date Thursday December…",
       "publishedAt": "2026-12-03T10:00:08.000Z",
-      "image": "https://clan.akamai.steamstatic.com/images/44795648/0b4b74330c432d00d808cace19883d2a6c7d7433.jpg",
+      "image": "https://clan.fastly.steamstatic.com/images/44795648/0b4b74330c432d00d808cace19883d2a6c7d7433.jpg",
       "categories": [
         "update"
       ],
@@ -1611,7 +1632,7 @@
       "source": "ワイルズ公式（Steam）",
       "summary": "The game will undergo maintenance for Update Ver. 1.043 in preparation for the Nintendo Switch 2 launch. Please note that during maintenance, you will be unabl…",
       "publishedAt": "2026-12-03T00:04:52.000Z",
-      "image": "https://clan.akamai.steamstatic.com/images/44795648/469f524b3de1fd27b498705240de8eaff793f69f.png",
+      "image": "https://clan.fastly.steamstatic.com/images/44795648/469f524b3de1fd27b498705240de8eaff793f69f.png",
       "categories": [
         "update"
       ],
