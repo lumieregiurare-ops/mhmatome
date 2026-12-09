@@ -1,12 +1,12 @@
 {
-  "updatedAt": "2026-12-08T23:30:27.936Z",
+  "updatedAt": "2026-12-09T00:00:16.144Z",
   "site": {
     "title": "モンハン速報",
     "tagline": "モンスターハンター関連のニュースを、あちこちから集めてまとめています。",
     "url": "https://mhmatome.gamelab.website/",
     "contactUrl": "https://docs.google.com/forms/d/e/1FAIpQLSesWyhmZ6sRS_ve-c3X2KqF_wC5PK2TgwgQbTKmnQltSlg5Jw/viewform"
   },
-  "total": 62,
+  "total": 64,
   "todayCount": 2,
   "categories": [
     {
@@ -32,7 +32,7 @@
     {
       "id": "goods",
       "label": "グッズ・フィギュア",
-      "count": 0
+      "count": 1
     },
     {
       "id": "media",
@@ -42,7 +42,7 @@
     {
       "id": "guide",
       "label": "攻略・データ",
-      "count": 27
+      "count": 28
     },
     {
       "id": "sale",
@@ -69,7 +69,7 @@
     {
       "id": "wilds",
       "label": "ワイルズ",
-      "count": 27
+      "count": 28
     },
     {
       "id": "rise",
@@ -94,13 +94,13 @@
     {
       "id": "outlanders",
       "label": "アウトランダーズ",
-      "count": 27
+      "count": 28
     }
   ],
   "sources": [
     {
       "name": "GameWith",
-      "count": 39
+      "count": 40
     },
     {
       "name": "Howl.Link",
@@ -108,7 +108,7 @@
     },
     {
       "name": "ファミ通",
-      "count": 4
+      "count": 3
     },
     {
       "name": "ガジェット通信",
@@ -155,6 +155,14 @@
       "count": 1
     },
     {
+      "name": "www.tv-tokyo.co.jp",
+      "count": 1
+    },
+    {
+      "name": "Excite エキサイト",
+      "count": 1
+    },
+    {
       "name": "AUTOMATON",
       "count": 1
     }
@@ -169,7 +177,7 @@
       "leadSource": "GameWith",
       "publishedAt": "2026-12-08T22:05:06.000Z",
       "sourceCount": 2,
-      "articleCount": 26,
+      "articleCount": 27,
       "categories": [
         "guide",
         "sales"
@@ -181,10 +189,17 @@
       ],
       "articles": [
         {
+          "title": "【アウトランダーズ】主人公(太刀)の評価とおすすめ最強装備・編成【モンハンアウトランダーズ】",
+          "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE4zQW1TQ050c2poNk1MSy1rWjdSblpLWUtaZkJYeGhadEgzbG85anFLWC1EWEV5cXVGQ2p3cnE5aDQzcmRDZUU5R003cjlBUjhw?oc=5",
+          "source": "GameWith",
+          "publishedAt": "2026-12-08T21:29:04.000Z",
+          "isPR": false
+        },
+        {
           "title": "【アウトランダーズ】スティリアの評価とおすすめ最強装備・編成【モンハンアウトランダーズ】",
           "url": "https://gamewith.jp/mhoutlanders/588284",
           "source": "GameWith",
-          "publishedAt": "2026-12-08T19:08:05.000Z",
+          "publishedAt": "2026-12-08T14:30:06.000Z",
           "isPR": false
         },
         {
@@ -199,13 +214,6 @@
           "url": "https://gamewith.jp/mhoutlanders/588204",
           "source": "GameWith",
           "publishedAt": "2026-12-08T13:49:26.000Z",
-          "isPR": false
-        },
-        {
-          "title": "【アウトランダーズ】主人公(太刀)の評価とおすすめ最強装備・編成【モンハンアウトランダーズ】",
-          "url": "https://gamewith.jp/mhoutlanders/577470",
-          "source": "GameWith",
-          "publishedAt": "2026-12-08T13:38:12.000Z",
           "isPR": false
         },
         {
@@ -240,12 +248,12 @@
     }
   ],
   "churn": {
-    "previousAt": "2026-12-08T23:00:30.408Z",
+    "previousAt": "2026-12-08T23:30:27.936Z",
     "previousCount": 62,
-    "newCount": 0
+    "newCount": 3
   },
   "updateGapMin": 30,
-  "nextUpdateAt": "2026-12-09T00:00:27.936Z",
+  "nextUpdateAt": "2026-12-09T00:30:16.144Z",
   "items": [
     {
       "id": "0205fd7e36ce",
@@ -269,13 +277,34 @@
       "isNew": false
     },
     {
+      "id": "e97a50c5c638",
+      "title": "【アウトランダーズ】主人公(太刀)の評価とおすすめ最強装備・編成【モンハンアウトランダーズ】",
+      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE4zQW1TQ050c2poNk1MSy1rWjdSblpLWUtaZkJYeGhadEgzbG85anFLWC1EWEV5cXVGQ2p3cnE5aDQzcmRDZUU5R003cjlBUjhw?oc=5",
+      "host": "gamewith.jp",
+      "source": "GameWith",
+      "summary": "",
+      "publishedAt": "2026-12-08T21:29:04.000Z",
+      "image": "",
+      "categories": [
+        "guide"
+      ],
+      "series": [
+        "outlanders"
+      ],
+      "isOfficial": false,
+      "isPR": false,
+      "viaGoogle": true,
+      "sourceKind": "news",
+      "isNew": false
+    },
+    {
       "id": "dcc60bf853dc",
       "title": "【アウトランダーズ】スティリアの評価とおすすめ最強装備・編成【モンハンアウトランダーズ】",
       "url": "https://gamewith.jp/mhoutlanders/588284",
       "host": "gamewith.jp",
       "source": "GameWith",
       "summary": "",
-      "publishedAt": "2026-12-08T19:08:05.000Z",
+      "publishedAt": "2026-12-08T14:30:06.000Z",
       "image": "https://img.gamewith.jp/article/thumbnail/rectangle/588284.png?date=1795762525",
       "categories": [
         "guide"
@@ -313,12 +342,12 @@
     {
       "id": "1822a68ef9e9",
       "title": "【アウトランダーズ】SSRキャラのおすすめ凸数と心得一覧【モンハンアウトランダーズ】",
-      "url": "https://gamewith.jp/mhoutlanders/589366",
+      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBLUExTMVJjT2JESURobmUyZFRvY0VKSWFPQldUWnpmczNlbmM0a1E4Zzh4b3BVZmJvaXhmUVFNVnB1MEs2ZEdnaTNWSTBpR1d5?oc=5",
       "host": "gamewith.jp",
       "source": "GameWith",
       "summary": "",
       "publishedAt": "2026-12-08T14:15:13.000Z",
-      "image": "https://img.gamewith.jp/article/thumbnail/rectangle/589366.png?date=1795178093",
+      "image": "",
       "categories": [
         "guide"
       ],
@@ -327,7 +356,7 @@
       ],
       "isOfficial": false,
       "isPR": false,
-      "viaGoogle": false,
+      "viaGoogle": true,
       "sourceKind": "news",
       "isNew": false
     },
@@ -340,27 +369,6 @@
       "summary": "",
       "publishedAt": "2026-12-08T13:49:26.000Z",
       "image": "https://img.gamewith.jp/article/thumbnail/rectangle/588204.png?date=1794992723",
-      "categories": [
-        "guide"
-      ],
-      "series": [
-        "outlanders"
-      ],
-      "isOfficial": false,
-      "isPR": false,
-      "viaGoogle": false,
-      "sourceKind": "news",
-      "isNew": false
-    },
-    {
-      "id": "e97a50c5c638",
-      "title": "【アウトランダーズ】主人公(太刀)の評価とおすすめ最強装備・編成【モンハンアウトランダーズ】",
-      "url": "https://gamewith.jp/mhoutlanders/577470",
-      "host": "gamewith.jp",
-      "source": "GameWith",
-      "summary": "",
-      "publishedAt": "2026-12-08T13:38:12.000Z",
-      "image": "https://img.gamewith.jp/article/thumbnail/rectangle/577470.png?date=1790214930",
       "categories": [
         "guide"
       ],
@@ -794,40 +802,21 @@
       "isNew": false
     },
     {
-      "id": "7805117ab375",
-      "title": "画像ページ (2/7) 【モンハン】『MHP』／『MHP 3rd』が発売された日。“モンハン持ち”覚えてる？ 『ポータブル』シリーズの初代と大ヒット作が誕生した【今日は何の日？】",
-      "url": "https://www.famitsu.com/article/images/202612/95120/941932",
-      "host": "famitsu.com",
-      "source": "ファミ通",
-      "summary": "",
-      "publishedAt": "2026-12-08T03:10:54.000Z",
-      "image": "https://cimg.kgl-systems.io/camion/files/famitsu/95120/a69583791ec92ea752458abc041677238.jpg?x=1280",
-      "categories": [
-        "other"
-      ],
-      "series": [],
-      "isOfficial": false,
-      "isPR": false,
-      "viaGoogle": false,
-      "sourceKind": "news",
-      "isNew": false
-    },
-    {
       "id": "14b1b954d0a6",
       "title": "「モンハン」や「ロックマン」、「ストリートファイター」春麗の油絵は初展示…大カプコン展８日開幕「作品に込めた思いを楽しんで」",
-      "url": "https://www.yomiuri.co.jp/local/kansai/news/20261208-GYO1T00009/",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9qNThHZFFpV1NFSTNjRzd4SGhOXzhjMU50cVQ5S3oxWEVxMEhwQ28wTU1xR3JIS1RjaTlPM2VBaWNNSk5wcGZkU3pBT25jN0pTbWljTkwycXdJUHRPOGNIZTd4RGJEREhxU3FGZUhBclZEQQ?oc=5",
       "host": "yomiuri.co.jp",
       "source": "読売新聞",
       "summary": "",
       "publishedAt": "2026-12-08T02:13:00.000Z",
-      "image": "https://www.yomiuri.co.jp/media/2026/12/20261208-GYO1I00010-1.jpg?type=ogp",
+      "image": "",
       "categories": [
         "other"
       ],
       "series": [],
       "isOfficial": false,
       "isPR": false,
-      "viaGoogle": false,
+      "viaGoogle": true,
       "sourceKind": "news",
       "isNew": false
     },
@@ -937,7 +926,7 @@
     {
       "id": "2f5205fae854",
       "title": "【アウトランダーズ】沼地の騒動の発生条件と攻略【モンハンアウトランダーズ】",
-      "url": "https://gamewith.jp/mhoutlanders/589426",
+      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9nbjBUaFVWRXlZRGw4VUxzbHJkbE5uMjlSSFFXdE5lQ0FrbGozem1TdFdOQnZueEdkaTBfYzFXbHNxamdScnhfWWtjZEl1ZVhk?oc=5",
       "host": "gamewith.jp",
       "source": "GameWith",
       "summary": "",
@@ -951,7 +940,7 @@
       ],
       "isOfficial": false,
       "isPR": false,
-      "viaGoogle": false,
+      "viaGoogle": true,
       "sourceKind": "news",
       "isNew": false
     },
@@ -994,6 +983,27 @@
       "viaGoogle": false,
       "sourceKind": "news",
       "isNew": false
+    },
+    {
+      "id": "d1380a6141da",
+      "title": "【アウトランダーズ】主人公(ランス)の評価とおすすめ最強装備・編成【モンハンアウトランダーズ】",
+      "url": "https://gamewith.jp/mhoutlanders/577468",
+      "host": "gamewith.jp",
+      "source": "GameWith",
+      "summary": "",
+      "publishedAt": "2026-12-07T08:53:07.000Z",
+      "image": "https://img.gamewith.jp/article/thumbnail/rectangle/577468.png?date=1790214845",
+      "categories": [
+        "guide"
+      ],
+      "series": [
+        "outlanders"
+      ],
+      "isOfficial": false,
+      "isPR": false,
+      "viaGoogle": false,
+      "sourceKind": "news",
+      "isNew": true
     },
     {
       "id": "7032869adc11",
@@ -1080,7 +1090,7 @@
     {
       "id": "3ff82699b620",
       "title": "【モンハンワイルズ/参加型】14時頃まで！、楽しく狩りに行きましょう！【MHWilds】",
-      "url": "https://t.co/4NkIVZR1cb",
+      "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE1XeDlNUjZDSHFSNXFvQ2Y4LUZBSVpOZUVvVTRQelB4WXl5YlhySnNjNDZQUnJrMzZhXzA0?oc=5",
       "host": "t.co",
       "source": "Howl.Link",
       "summary": "",
@@ -1095,7 +1105,7 @@
       ],
       "isOfficial": false,
       "isPR": false,
-      "viaGoogle": false,
+      "viaGoogle": true,
       "sourceKind": "news",
       "isNew": false
     },
@@ -1186,12 +1196,12 @@
     {
       "id": "fcc6215dff8a",
       "title": "【モンハンワイルズ】ヘビィボウガンの最強装備・おすすめ装備【モンスターハンターワイルズ】",
-      "url": "https://gamewith.jp/mhwilds/484947",
+      "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFBMNzVIQ0dQb04yX0VQYzN1T1ppZlJacDFnWjlaMkgzdThYN0duUGNUeXUzTXJWUmg2cC1qRmI0a2xqRmNsVWtUUzlB?oc=5",
       "host": "gamewith.jp",
       "source": "GameWith",
       "summary": "",
       "publishedAt": "2026-12-06T12:10:28.000Z",
-      "image": "https://img.gamewith.jp/article/thumbnail/rectangle/484947.png?date=1740700274",
+      "image": "",
       "categories": [
         "guide"
       ],
@@ -1200,7 +1210,7 @@
       ],
       "isOfficial": false,
       "isPR": false,
-      "viaGoogle": false,
+      "viaGoogle": true,
       "sourceKind": "news",
       "isNew": false
     },
@@ -1354,14 +1364,33 @@
       "isNew": false
     },
     {
+      "id": "1b4f4f3448a2",
+      "title": "『モンスターハンターNowカーニバル 2026：大阪』で限定グッズ販売を実施 - www.tv-tokyo.co.jp",
+      "url": "https://www.tv-tokyo.co.jp/plus/external-pr/entry/309988.html",
+      "host": "tv-tokyo.co.jp",
+      "source": "www.tv-tokyo.co.jp",
+      "summary": "",
+      "publishedAt": "2026-12-06T08:00:00.000Z",
+      "image": "https://prtimes.jp/img/117325/164/resize/d117325-164-874e81e55a3bdbbd5320-1.jpg",
+      "categories": [
+        "goods"
+      ],
+      "series": [],
+      "isOfficial": false,
+      "isPR": false,
+      "viaGoogle": false,
+      "sourceKind": "news",
+      "isNew": true
+    },
+    {
       "id": "d8b95bbbc335",
       "title": "【アセンダンス】ラオシャンロンの最新情報まとめ【モンハンワイルズ】",
-      "url": "https://gamewith.jp/mhwilds/563040",
+      "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE1HbzVlTi1tczhaREttMXFOYVk1aGtOUkJEdFJkUGFBb0lRRjQ1eUs0YTRCQjBwQU11a05BXzEzU2Q4QjdqU2k3Y2pR?oc=5",
       "host": "gamewith.jp",
       "source": "GameWith",
       "summary": "",
       "publishedAt": "2026-12-06T06:49:19.000Z",
-      "image": "https://img.gamewith.jp/article/thumbnail/rectangle/563040.png?date=1789770455",
+      "image": "",
       "categories": [
         "other"
       ],
@@ -1370,14 +1399,14 @@
       ],
       "isOfficial": false,
       "isPR": false,
-      "viaGoogle": false,
+      "viaGoogle": true,
       "sourceKind": "news",
       "isNew": false
     },
     {
       "id": "f6dc05aed2b4",
       "title": "🕷️出る！【参加型モンハンワイルズ】久しぶりの昼モンハンだ！【星野ニア(VB29)】",
-      "url": "https://t.co/orXCEzyIP2",
+      "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE9ZaDlMaVBEaldUNnZVbUkycjhydlJ0STB4UGxnN3E4dTlVRzl3SG9IdGNTTm1pVk00Zzdv?oc=5",
       "host": "t.co",
       "source": "Howl.Link",
       "summary": "",
@@ -1391,7 +1420,7 @@
       ],
       "isOfficial": false,
       "isPR": false,
-      "viaGoogle": false,
+      "viaGoogle": true,
       "sourceKind": "news",
       "isNew": false
     },
@@ -1457,6 +1486,27 @@
       "viaGoogle": false,
       "sourceKind": "news",
       "isNew": false
+    },
+    {
+      "id": "026131522637",
+      "title": "「Nintendo Switch 2（日本語・国内専用）」と「モンハンワイルズ」のセットが本日発売「Nintendo Switch Online個人プラン3か月利用券（90日間）」も付属",
+      "url": "http://www.excite.co.jp/news/article/game_watch_1501238169810174631/",
+      "host": "excite.co.jp",
+      "source": "Excite エキサイト",
+      "summary": "",
+      "publishedAt": "2026-12-06T01:09:10.000Z",
+      "image": "",
+      "categories": [
+        "other"
+      ],
+      "series": [
+        "wilds"
+      ],
+      "isOfficial": false,
+      "isPR": false,
+      "viaGoogle": false,
+      "sourceKind": "news",
+      "isNew": true
     },
     {
       "id": "52788ae2dac3",
