@@ -1,18 +1,18 @@
 {
-  "updatedAt": "2026-12-10T17:00:18.922Z",
+  "updatedAt": "2026-12-10T17:30:20.109Z",
   "site": {
     "title": "モンハン速報",
     "tagline": "モンスターハンター関連のニュースを、あちこちから集めてまとめています。",
     "url": "https://mhmatome.gamelab.website/",
     "contactUrl": "https://docs.google.com/forms/d/e/1FAIpQLSesWyhmZ6sRS_ve-c3X2KqF_wC5PK2TgwgQbTKmnQltSlg5Jw/viewform"
   },
-  "total": 41,
+  "total": 53,
   "todayCount": 0,
   "categories": [
     {
       "id": "new",
       "label": "新作・発表",
-      "count": 6
+      "count": 7
     },
     {
       "id": "update",
@@ -27,7 +27,7 @@
     {
       "id": "collab",
       "label": "コラボ",
-      "count": 2
+      "count": 3
     },
     {
       "id": "goods",
@@ -42,7 +42,7 @@
     {
       "id": "guide",
       "label": "攻略・データ",
-      "count": 13
+      "count": 12
     },
     {
       "id": "sale",
@@ -62,14 +62,14 @@
     {
       "id": "other",
       "label": "その他",
-      "count": 19
+      "count": 30
     }
   ],
   "series": [
     {
       "id": "wilds",
       "label": "ワイルズ",
-      "count": 14
+      "count": 20
     },
     {
       "id": "rise",
@@ -79,7 +79,7 @@
     {
       "id": "world",
       "label": "ワールド / アイスボーン",
-      "count": 1
+      "count": 5
     },
     {
       "id": "now",
@@ -94,7 +94,7 @@
     {
       "id": "outlanders",
       "label": "アウトランダーズ",
-      "count": 16
+      "count": 15
     }
   ],
   "sources": [
@@ -104,14 +104,26 @@
     },
     {
       "name": "ファミ通",
-      "count": 9
+      "count": 11
     },
     {
       "name": "Howl.Link",
-      "count": 4
+      "count": 9
+    },
+    {
+      "name": "PR TIMES",
+      "count": 2
+    },
+    {
+      "name": "ウォーカープラス",
+      "count": 2
     },
     {
       "name": "ニコニコニュース",
+      "count": 1
+    },
+    {
+      "name": "にじめん",
       "count": 1
     },
     {
@@ -123,10 +135,6 @@
       "count": 1
     },
     {
-      "name": "PR TIMES",
-      "count": 1
-    },
-    {
       "name": "4Gamer.net",
       "count": 1
     },
@@ -135,15 +143,19 @@
       "count": 1
     },
     {
+      "name": "Dellows News",
+      "count": 1
+    },
+    {
+      "name": "日本経済新聞",
+      "count": 1
+    },
+    {
       "name": "EAA FPS",
       "count": 1
     },
     {
       "name": "4Gamer",
-      "count": 1
-    },
-    {
-      "name": "Yahoo!ニュース",
       "count": 1
     },
     {
@@ -165,32 +177,6 @@
   ],
   "topics": [
     {
-      "id": "ff8f188f7e40",
-      "title": "【ソフト＆ハード週間販売数】『ドラクエモンスターズ4』が初登場で1・2・4位を獲得！ Switch2版『モンハンワイルズ』もランクイン【11/30～12/6】",
-      "summary": "",
-      "url": "https://www.famitsu.com/article/202612/96837",
-      "image": "https://cimg.kgl-systems.io/camion/files/96837/ogp_MvYF.jpg?x=1280",
-      "leadSource": "ファミ通",
-      "publishedAt": "2026-12-10T13:00:00.000Z",
-      "sourceCount": 2,
-      "articleCount": 2,
-      "categories": [
-        "other"
-      ],
-      "keywords": [
-        "モンハンワイルズ"
-      ],
-      "articles": [
-        {
-          "title": "モンハンワイルズの傷口攻撃は控えるべき？",
-          "url": "https://news.nicovideo.jp/watch/nw20111419?news_ref",
-          "source": "ニコニコニュース",
-          "publishedAt": "2026-12-10T10:03:12.000Z",
-          "isPR": false
-        }
-      ]
-    },
-    {
       "id": "8751bd263031",
       "title": "『モンハン』のモンスターをイメージした指輪にシルバーモデルが登場。リオレウスやジンオウガ、アルシュベルドなど、17種類から選べるモンスターをイメージした刻印デザイン",
       "summary": "12月10日、株式会社ユートレジャーは、『ハンターの指輪』の新作「ハンターの指輪 シルバー」の予約販売を開始した。 同商品は、カプコンが展開するハンティングアクションゲーム『モンスターハンター』シリーズとコラボレーションした指輪だ。2027年1月25日23:59まで、ユートレジャーオンラインショップ、ユートレジャーコ…",
@@ -198,23 +184,86 @@
       "image": "https://news.denfaminicogamer.jp/wp-content/uploads/2026/12/main-31-1024x536.jpg",
       "leadSource": "電ファミニコゲーマー",
       "publishedAt": "2026-12-10T09:35:34.000Z",
-      "sourceCount": 2,
-      "articleCount": 2,
+      "sourceCount": 5,
+      "articleCount": 5,
       "categories": [
         "new",
         "collab"
       ],
       "keywords": [
         "シルバー",
-        "モデル",
-        "指輪"
+        "指輪",
+        "モンスター"
       ],
       "articles": [
         {
           "title": "『モンスターハンター』の「ハンターの指輪」にシルバー925モデル登場！ 12月10日から予約開始",
-          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE83N1h3b3k3R0ZhbXE4MWpJQnVKYXhtN00tbEtnT0Q2Zk5lNXJyUWdRejZ0cWVfMzlIQmNYZlVReVdqR1g1ckZRTnZtQzRmZk1jbkhSRUFoN1NXVzZzQUs4SjBJSVZLUWc5ZlE?oc=5",
+          "url": "https://www.appbank.net/2026/12/10/iphone-news/3197789.php",
           "source": "AppBank",
           "publishedAt": "2026-12-10T09:35:34.000Z",
+          "isPR": false
+        },
+        {
+          "title": "「モンスターハンター」シリーズ。ブライダルリングとして展開してきた『ハンターの指輪』が、もっと身近に。シルバー925モデルが期間限定で登場！",
+          "url": "https://prtimes.jp/main/html/rd/p/000001048.000037605.html",
+          "source": "PR TIMES",
+          "publishedAt": "2026-12-10T03:00:02.000Z",
+          "isPR": true
+        },
+        {
+          "title": "モンスターハンター「ハンターの指輪 シルバー」を予約販売へ",
+          "url": "https://news.dellows.jp/1614138/",
+          "source": "Dellows News",
+          "publishedAt": "2026-12-10T03:00:02.000Z",
+          "isPR": false
+        },
+        {
+          "title": "ケイ・ウノ[259A]：「モンスターハンター」シリーズ。ブライダルリングとして展開してきた『ハンターの指輪』が、もっと身近に。シルバー925モデルが期間限定で登場！ 2026年12月10日(適時開示) ：日経会社情報DIGITAL",
+          "url": "https://www.nikkei.com/markets/company/sys/redirect_dis.aspr?ano",
+          "source": "日本経済新聞",
+          "publishedAt": "2026-12-10T03:00:00.000Z",
+          "isPR": false
+        }
+      ]
+    },
+    {
+      "id": "7a5106b8519f",
+      "title": "【MHWilds】今日のラギアクルス 2026.12.10 - 18.25",
+      "summary": "",
+      "url": "https://t.co/PA4rcoNBr0",
+      "image": "",
+      "leadSource": "Howl.Link",
+      "publishedAt": "2026-12-10T13:45:00.000Z",
+      "sourceCount": 2,
+      "articleCount": 4,
+      "categories": [
+        "other"
+      ],
+      "keywords": [
+        "モンハンワイルズ",
+        "mhwilds",
+        "参加型"
+      ],
+      "articles": [
+        {
+          "title": "【モンハンワイルズ/参加型】クエスト自由でひと狩りいこうぜっ🗽💜【MHWilds】【初見様大歓迎】【紫桜りいち/Vtuber】",
+          "url": "https://t.co/3PvuntZOoS",
+          "source": "Howl.Link",
+          "publishedAt": "2026-12-10T11:06:13.000Z",
+          "isPR": false
+        },
+        {
+          "title": "モンハンワイルズの傷口攻撃は控えるべき？",
+          "url": "https://news.nicovideo.jp/watch/nw20111419?news_ref",
+          "source": "ニコニコニュース",
+          "publishedAt": "2026-12-10T10:03:12.000Z",
+          "isPR": false
+        },
+        {
+          "title": "久しぶりにソロ王アルシュ♡土曜のお昼は参加型♡【モンハンワイルズ】",
+          "url": "https://t.co/Ahn1OfzjVh",
+          "source": "Howl.Link",
+          "publishedAt": "2026-12-08T14:03:21.000Z",
           "isPR": false
         }
       ]
@@ -240,50 +289,44 @@
       "articles": [
         {
           "title": "画像ギャラリー | スマホゲームのセルラン分析（2026年11月26日〜12月2日）。今週の1位は「モンハンアウトランダーズ」。7月〜9月の国内DL数ランキングも紹介",
-          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNWnNnR1VCcmVZeF9tb0JSM1A0Q3k1SXV6U1pqQnJCTmZtSExJcEJOblFjZnZ1LXYxMlhSUWpWT2NwaUEtLVZEUk43akdvWk5TcXpsZWpMb0NERTAxX21KdjljTkdHYkY2UHRTUkFYMDR2a2wzM2VUVmNJUXlwNnpwUmN2Q09SQms?oc=5",
+          "url": "https://www.4gamer.net/games/667/G066758/20261209008/screenshot.html?mode",
           "source": "4Gamer.net",
           "publishedAt": "2026-12-10T06:22:30.000Z",
-          "isPR": false
-        }
-      ]
-    },
-    {
-      "id": "2447ba5006c3",
-      "title": "画像ページ (8/8) 【MH3G】『モンスターハンター3（トライ）G』15周年。3DS初の『モンハン』は携帯機の機能をフル活用。ブラキディオスの爆破攻撃にも泣かされた思い出【今日は何の日？】",
-      "summary": "",
-      "url": "https://www.famitsu.com/article/images/202612/96521/956201",
-      "image": "https://cimg.kgl-systems.io/camion/files/famitsu/96521/afac4ef5554f69012fe38d2f1d4e245a6.jpg?x=1280",
-      "leadSource": "ファミ通",
-      "publishedAt": "2026-12-09T17:30:34.000Z",
-      "sourceCount": 2,
-      "articleCount": 2,
-      "categories": [
-        "other"
-      ],
-      "keywords": [
-        "mh3g",
-        "トライ",
-        "ブラキディオス"
-      ],
-      "articles": [
-        {
-          "title": "【MH3G】『モンスターハンター3（トライ）G』15周年。3DS初の『モンハン』は携帯機の機能をフル活用。ブラキディオスの爆破攻撃にも泣かされた思い出【今日は何の日？】 (ファミ通.com)",
-          "url": "https://news.yahoo.co.jp/articles/149cb4ba5370ce67dc46b5a6b28abca22984cb73/images/001",
-          "source": "Yahoo!ニュース",
-          "publishedAt": "2026-12-09T15:00:00.000Z",
           "isPR": false
         }
       ]
     }
   ],
   "churn": {
-    "previousAt": "2026-12-10T16:30:19.151Z",
-    "previousCount": 53,
-    "newCount": 1
+    "previousAt": "2026-12-10T17:00:18.922Z",
+    "previousCount": 41,
+    "newCount": 16
   },
   "updateGapMin": 30,
-  "nextUpdateAt": "2026-12-10T17:30:18.922Z",
+  "nextUpdateAt": "2026-12-10T18:00:20.109Z",
   "items": [
+    {
+      "id": "7a5106b8519f",
+      "title": "【MHWilds】今日のラギアクルス 2026.12.10 - 18.25",
+      "url": "https://t.co/PA4rcoNBr0",
+      "host": "t.co",
+      "source": "Howl.Link",
+      "summary": "",
+      "publishedAt": "2026-12-10T13:45:00.000Z",
+      "image": "",
+      "categories": [
+        "other"
+      ],
+      "series": [
+        "wilds",
+        "world"
+      ],
+      "isOfficial": false,
+      "isPR": false,
+      "viaGoogle": false,
+      "sourceKind": "news",
+      "isNew": true
+    },
     {
       "id": "ff8f188f7e40",
       "title": "【ソフト＆ハード週間販売数】『ドラクエモンスターズ4』が初登場で1・2・4位を獲得！ Switch2版『モンハンワイルズ』もランクイン【11/30～12/6】",
@@ -370,6 +413,27 @@
       "isNew": false
     },
     {
+      "id": "e59f7a4d2864",
+      "title": "冬北霜助のマタギ暮らし Episode.4「何故 私はまだ生きてるんだ！？」(モンスターハンターワールド)",
+      "url": "https://t.co/FjwVFYzXxb",
+      "host": "t.co",
+      "source": "Howl.Link",
+      "summary": "",
+      "publishedAt": "2026-12-10T10:21:22.000Z",
+      "image": "",
+      "categories": [
+        "other"
+      ],
+      "series": [
+        "world"
+      ],
+      "isOfficial": false,
+      "isPR": false,
+      "viaGoogle": false,
+      "sourceKind": "news",
+      "isNew": true
+    },
+    {
       "id": "e58f8eaef192",
       "title": "モンハンワイルズの傷口攻撃は控えるべき？",
       "url": "https://news.nicovideo.jp/watch/nw20111419?news_ref",
@@ -391,21 +455,42 @@
       "isNew": false
     },
     {
+      "id": "b1d98a16b0f9",
+      "title": "モンハンワイルズの傷口攻撃は控えるべき？ 始めたばかりのプレイヤーの疑問に、武器ごとの事情の説明と、まずは楽しんでという助言が集まる",
+      "url": "https://nijimen.kusuguru.co.jp/topics/682161",
+      "host": "nijimen.kusuguru.co.jp",
+      "source": "にじめん",
+      "summary": "",
+      "publishedAt": "2026-12-10T10:02:00.000Z",
+      "image": "https://nijimen.kusuguru.co.jp/wp-content/uploads/2026/12/636a9672bf814fdd8064817dffc2f072.png",
+      "categories": [
+        "other"
+      ],
+      "series": [
+        "wilds"
+      ],
+      "isOfficial": false,
+      "isPR": false,
+      "viaGoogle": false,
+      "sourceKind": "news",
+      "isNew": true
+    },
+    {
       "id": "acea7a00cca1",
       "title": "『モンスターハンター』の「ハンターの指輪」にシルバー925モデル登場！ 12月10日から予約開始",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE83N1h3b3k3R0ZhbXE4MWpJQnVKYXhtN00tbEtnT0Q2Zk5lNXJyUWdRejZ0cWVfMzlIQmNYZlVReVdqR1g1ckZRTnZtQzRmZk1jbkhSRUFoN1NXVzZzQUs4SjBJSVZLUWc5ZlE?oc=5",
+      "url": "https://www.appbank.net/2026/12/10/iphone-news/3197789.php",
       "host": "appbank.net",
       "source": "AppBank",
       "summary": "",
       "publishedAt": "2026-12-10T09:35:34.000Z",
-      "image": "",
+      "image": "https://www.appbank.net/wp-content/uploads/2026/12/20261210_132823_268_01.webp",
       "categories": [
         "new"
       ],
       "series": [],
       "isOfficial": false,
       "isPR": false,
-      "viaGoogle": true,
+      "viaGoogle": false,
       "sourceKind": "news",
       "isNew": false
     },
@@ -429,6 +514,27 @@
       "viaGoogle": false,
       "sourceKind": "news",
       "isNew": false
+    },
+    {
+      "id": "46ab930cbc6c",
+      "title": "【アセンダンス】登場モンスター一覧【モンハンワイルズ】",
+      "url": "https://gamewith.jp/mhwilds/563077",
+      "host": "gamewith.jp",
+      "source": "GameWith",
+      "summary": "",
+      "publishedAt": "2026-12-10T08:03:14.000Z",
+      "image": "https://img.gamewith.jp/article/thumbnail/rectangle/563077.png?date=1789769506",
+      "categories": [
+        "other"
+      ],
+      "series": [
+        "wilds"
+      ],
+      "isOfficial": false,
+      "isPR": false,
+      "viaGoogle": false,
+      "sourceKind": "news",
+      "isNew": true
     },
     {
       "id": "52e9f04d239c",
@@ -492,35 +598,14 @@
       "isNew": false
     },
     {
-      "id": "3c93af39972d",
-      "title": "【アウトランダーズ】ミドリの評価とおすすめ最強装備・編成【モンハンアウトランダーズ】",
-      "url": "https://gamewith.jp/mhoutlanders/577465",
-      "host": "gamewith.jp",
-      "source": "GameWith",
-      "summary": "",
-      "publishedAt": "2026-12-10T06:30:07.000Z",
-      "image": "https://img.gamewith.jp/article/thumbnail/rectangle/577465.png?date=1790214699",
-      "categories": [
-        "guide"
-      ],
-      "series": [
-        "outlanders"
-      ],
-      "isOfficial": false,
-      "isPR": false,
-      "viaGoogle": false,
-      "sourceKind": "news",
-      "isNew": false
-    },
-    {
       "id": "e54b8265bd96",
       "title": "画像ギャラリー | スマホゲームのセルラン分析（2026年11月26日〜12月2日）。今週の1位は「モンハンアウトランダーズ」。7月〜9月の国内DL数ランキングも紹介",
-      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNWnNnR1VCcmVZeF9tb0JSM1A0Q3k1SXV6U1pqQnJCTmZtSExJcEJOblFjZnZ1LXYxMlhSUWpWT2NwaUEtLVZEUk43akdvWk5TcXpsZWpMb0NERTAxX21KdjljTkdHYkY2UHRTUkFYMDR2a2wzM2VUVmNJUXlwNnpwUmN2Q09SQms?oc=5",
+      "url": "https://www.4gamer.net/games/667/G066758/20261209008/screenshot.html?mode",
       "host": "4gamer.net",
       "source": "4Gamer.net",
       "summary": "",
       "publishedAt": "2026-12-10T06:22:30.000Z",
-      "image": "",
+      "image": "https://www.4gamer.net/games/667/G066758/20261209008/SS/002.jpg",
       "categories": [
         "sales"
       ],
@@ -529,7 +614,7 @@
       ],
       "isOfficial": false,
       "isPR": false,
-      "viaGoogle": true,
+      "viaGoogle": false,
       "sourceKind": "news",
       "isNew": false
     },
@@ -575,46 +660,82 @@
       "isNew": false
     },
     {
-      "id": "140b6b8decfd",
-      "title": "【アウトランダーズ】クレスの評価とおすすめ最強装備・編成【モンハンアウトランダーズ】",
-      "url": "https://gamewith.jp/mhoutlanders/577459",
-      "host": "gamewith.jp",
-      "source": "GameWith",
+      "id": "1b1a5ad78a08",
+      "title": "【ネタバレ注意】14時までわいわいワイルズ参加型✨【#ワイルズ】#モンスターハンター#wilds#ascendance#monsterhunter#live#short",
+      "url": "https://t.co/toyuhvKjmH",
+      "host": "t.co",
+      "source": "Howl.Link",
       "summary": "",
-      "publishedAt": "2026-12-10T03:58:24.000Z",
-      "image": "https://img.gamewith.jp/article/thumbnail/rectangle/577459.png?date=1790214418",
+      "publishedAt": "2026-12-10T03:10:49.000Z",
+      "image": "",
       "categories": [
-        "guide"
+        "other"
       ],
       "series": [
-        "outlanders"
+        "wilds"
       ],
       "isOfficial": false,
       "isPR": false,
       "viaGoogle": false,
       "sourceKind": "news",
-      "isNew": false
+      "isNew": true
     },
     {
-      "id": "c5a9ba790304",
-      "title": "【アウトランダーズ】ブリックスの評価とおすすめ最強装備・編成【モンハンアウトランダーズ】",
-      "url": "https://gamewith.jp/mhoutlanders/577456",
-      "host": "gamewith.jp",
-      "source": "GameWith",
+      "id": "b5adaa55da1b",
+      "title": "「モンスターハンター」シリーズ。ブライダルリングとして展開してきた『ハンターの指輪』が、もっと身近に。シルバー925モデルが期間限定で登場！",
+      "url": "https://prtimes.jp/main/html/rd/p/000001048.000037605.html",
+      "host": "prtimes.jp",
+      "source": "PR TIMES",
       "summary": "",
-      "publishedAt": "2026-12-10T03:15:21.000Z",
-      "image": "https://img.gamewith.jp/article/thumbnail/rectangle/577456.png?date=1790214292",
+      "publishedAt": "2026-12-10T03:00:02.000Z",
+      "image": "https://prcdn.freetls.fastly.net/release_image/37605/1048/37605-1048-e2243f731954f27fb5072762c39708ec-1200x628.jpg?format=jpeg&auto=webp&fit=bounds&width=2400&height=1260",
       "categories": [
-        "guide"
+        "other"
       ],
-      "series": [
-        "outlanders"
+      "series": [],
+      "isOfficial": false,
+      "isPR": true,
+      "viaGoogle": false,
+      "sourceKind": "news",
+      "isNew": true
+    },
+    {
+      "id": "f7a12227d255",
+      "title": "モンスターハンター「ハンターの指輪 シルバー」を予約販売へ",
+      "url": "https://news.dellows.jp/1614138/",
+      "host": "news.dellows.jp",
+      "source": "Dellows News",
+      "summary": "",
+      "publishedAt": "2026-12-10T03:00:02.000Z",
+      "image": "https://news.dellows.jp/wp-content/uploads/2026/12/1614138_1.jpg",
+      "categories": [
+        "new"
       ],
+      "series": [],
       "isOfficial": false,
       "isPR": false,
       "viaGoogle": false,
       "sourceKind": "news",
-      "isNew": false
+      "isNew": true
+    },
+    {
+      "id": "794e0645ddac",
+      "title": "ケイ・ウノ[259A]：「モンスターハンター」シリーズ。ブライダルリングとして展開してきた『ハンターの指輪』が、もっと身近に。シルバー925モデルが期間限定で登場！ 2026年12月10日(適時開示) ：日経会社情報DIGITAL",
+      "url": "https://www.nikkei.com/markets/company/sys/redirect_dis.aspr?ano",
+      "host": "nikkei.com",
+      "source": "日本経済新聞",
+      "summary": "",
+      "publishedAt": "2026-12-10T03:00:00.000Z",
+      "image": "",
+      "categories": [
+        "other"
+      ],
+      "series": [],
+      "isOfficial": false,
+      "isPR": false,
+      "viaGoogle": false,
+      "sourceKind": "news",
+      "isNew": true
     },
     {
       "id": "770c1fc993ca",
@@ -659,14 +780,14 @@
       "isNew": false
     },
     {
-      "id": "e97a50c5c638",
-      "title": "【アウトランダーズ】主人公(太刀)の評価とおすすめ最強装備・編成【モンハンアウトランダーズ】",
-      "url": "https://gamewith.jp/mhoutlanders/577470",
+      "id": "3f0f828f5436",
+      "title": "【アウトランダーズ】アケニアの評価とおすすめ最強装備・編成【モンハンアウトランダーズ】",
+      "url": "https://gamewith.jp/mhoutlanders/577458",
       "host": "gamewith.jp",
       "source": "GameWith",
       "summary": "",
-      "publishedAt": "2026-12-10T00:25:09.000Z",
-      "image": "https://img.gamewith.jp/article/thumbnail/rectangle/577470.png?date=1790214930",
+      "publishedAt": "2026-12-10T00:41:10.000Z",
+      "image": "https://img.gamewith.jp/article/thumbnail/rectangle/577458.png?date=1790214381",
       "categories": [
         "guide"
       ],
@@ -677,7 +798,7 @@
       "isPR": false,
       "viaGoogle": false,
       "sourceKind": "news",
-      "isNew": false
+      "isNew": true
     },
     {
       "id": "88c9aff476be",
@@ -783,6 +904,25 @@
       "isNew": false
     },
     {
+      "id": "e2bf7860ebd7",
+      "title": "画像ページ (5/8) 【MH3G】『モンスターハンター3（トライ）G』15周年。3DS初の『モンハン』は携帯機の機能をフル活用。ブラキディオスの爆破攻撃にも泣かされた思い出【今日は何の日？】",
+      "url": "https://www.famitsu.com/article/images/202612/96521/956199",
+      "host": "famitsu.com",
+      "source": "ファミ通",
+      "summary": "",
+      "publishedAt": "2026-12-09T17:30:35.000Z",
+      "image": "https://cimg.kgl-systems.io/camion/files/famitsu/96521/a2de40e0d504f583cda7465979f958a98.jpg?x=1280",
+      "categories": [
+        "other"
+      ],
+      "series": [],
+      "isOfficial": false,
+      "isPR": false,
+      "viaGoogle": false,
+      "sourceKind": "news",
+      "isNew": true
+    },
+    {
       "id": "2447ba5006c3",
       "title": "画像ページ (8/8) 【MH3G】『モンスターハンター3（トライ）G』15周年。3DS初の『モンハン』は携帯機の機能をフル活用。ブラキディオスの爆破攻撃にも泣かされた思い出【今日は何の日？】",
       "url": "https://www.famitsu.com/article/images/202612/96521/956201",
@@ -803,13 +943,13 @@
     },
     {
       "id": "f6c43c10d666",
-      "title": "【MH3G】『モンスターハンター3（トライ）G』15周年。3DS初の『モンハン』は携帯機の機能をフル活用。ブラキディオスの爆破攻撃にも泣かされた思い出【今日は何の日？】 (ファミ通.com)",
-      "url": "https://news.yahoo.co.jp/articles/149cb4ba5370ce67dc46b5a6b28abca22984cb73/images/001",
-      "host": "news.yahoo.co.jp",
-      "source": "Yahoo!ニュース",
+      "title": "【MH3G】『モンスターハンター3（トライ）G』15周年。3DS初の『モンハン』は携帯機の機能をフル活用。ブラキディオスの爆破攻撃にも泣かされた思い出【今日は何の日？】",
+      "url": "https://www.famitsu.com/article/202612/96521",
+      "host": "famitsu.com",
+      "source": "ファミ通",
       "summary": "",
       "publishedAt": "2026-12-09T15:00:00.000Z",
-      "image": "https://news-pctr.c.yimg.jp/uUzvQ3lML_bkIqyakc1vFhNrRI0RUQxg5aFkrX0xDg1_T0wXrbEJjtNGtrf1o9y3VbmSmBtklw3GvXFJcROJ43zqYPswbyWSxdoAku56lRaqz4mKY1DNT96eZRTl0g4C_g_mHueGPJpPrt0Pf5mnUeVtua-3D7flywIc8E_reWHlyzwA2wmYmrSpWvikxhdm",
+      "image": "https://cimg.kgl-systems.io/camion/files/96521/thumbnail_rHCJ.jpg?x=1280",
       "categories": [
         "other"
       ],
@@ -903,6 +1043,28 @@
       "isNew": false
     },
     {
+      "id": "ed6e662a753b",
+      "title": "[MHWilds]★9歴戦セルレギオス 火事場 生産ヘビィソロ 03'37'73",
+      "url": "https://t.co/sqrDPNR7Me",
+      "host": "t.co",
+      "source": "Howl.Link",
+      "summary": "",
+      "publishedAt": "2026-12-09T08:00:21.000Z",
+      "image": "",
+      "categories": [
+        "other"
+      ],
+      "series": [
+        "wilds",
+        "world"
+      ],
+      "isOfficial": false,
+      "isPR": false,
+      "viaGoogle": false,
+      "sourceKind": "news",
+      "isNew": true
+    },
+    {
       "id": "fafb72973e76",
       "title": "モンスターハンターワイルズ まったり参加型プレイ❗護石も集めていく❗",
       "url": "https://t.co/Qp9EPtuWOv",
@@ -924,6 +1086,25 @@
       "isNew": false
     },
     {
+      "id": "55b0bd5ff9cd",
+      "title": "秋葉原に期間限定「モンハン」ショップが登場！",
+      "url": "https://www.walkerplus.com/article/63257/",
+      "host": "walkerplus.com",
+      "source": "ウォーカープラス",
+      "summary": "",
+      "publishedAt": "2026-12-09T04:04:42.000Z",
+      "image": "https://news.walkerplus.com/article/63257/352473_615.jpg",
+      "categories": [
+        "other"
+      ],
+      "series": [],
+      "isOfficial": false,
+      "isPR": false,
+      "viaGoogle": false,
+      "sourceKind": "news",
+      "isNew": true
+    },
+    {
       "id": "b0feb0580a8d",
       "title": "画像ページ (5/11) 【モンハン】『MHX（クロス）』が発売された日。4種のメインモンスターにワクワクが止まらなかった。ハンターの行動を特化させる狩猟スタイルと狩技も魅力【今日は何の日？】",
       "url": "https://www.famitsu.com/article/images/202611/94971/940534",
@@ -941,6 +1122,48 @@
       "viaGoogle": false,
       "sourceKind": "news",
       "isNew": false
+    },
+    {
+      "id": "effd54217c7e",
+      "title": "【アウトランダーズ】主人公(双剣)の評価とおすすめ最強装備・編成【モンハンアウトランダーズ】",
+      "url": "https://gamewith.jp/mhoutlanders/577469",
+      "host": "gamewith.jp",
+      "source": "GameWith",
+      "summary": "",
+      "publishedAt": "2026-12-09T03:00:18.000Z",
+      "image": "https://img.gamewith.jp/article/thumbnail/rectangle/577469.png?date=1790214889",
+      "categories": [
+        "guide"
+      ],
+      "series": [
+        "outlanders"
+      ],
+      "isOfficial": false,
+      "isPR": false,
+      "viaGoogle": false,
+      "sourceKind": "news",
+      "isNew": true
+    },
+    {
+      "id": "620baae43e82",
+      "title": "【アウトランダーズ】課金要素まとめとおすすめパック【モンハンアウトランダーズ】",
+      "url": "https://gamewith.jp/mhoutlanders/560244",
+      "host": "gamewith.jp",
+      "source": "GameWith",
+      "summary": "",
+      "publishedAt": "2026-12-08T23:56:10.000Z",
+      "image": "https://img.gamewith.jp/article/thumbnail/rectangle/560244.png?date=1793262813",
+      "categories": [
+        "guide"
+      ],
+      "series": [
+        "outlanders"
+      ],
+      "isOfficial": false,
+      "isPR": false,
+      "viaGoogle": false,
+      "sourceKind": "news",
+      "isNew": true
     },
     {
       "id": "536bbe835dfe",
@@ -1066,7 +1289,7 @@
       "isPR": false,
       "viaGoogle": false,
       "sourceKind": "news",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "d408105e2d4e",
@@ -1088,6 +1311,47 @@
       "viaGoogle": false,
       "sourceKind": "news",
       "isNew": false
+    },
+    {
+      "id": "3efd5b83eb08",
+      "title": "【USJ】モンハン｢XR WALK｣でマジ狩り！リアルな\"モンハン飯\"にも感動のコラボ体験レポ(1/3)",
+      "url": "https://www.walkerplus.com/article/1185229/",
+      "host": "walkerplus.com",
+      "source": "ウォーカープラス",
+      "summary": "",
+      "publishedAt": "2026-12-08T08:00:00.000Z",
+      "image": "https://news.walkerplus.com/article/1185229/12771718_615.jpg",
+      "categories": [
+        "collab"
+      ],
+      "series": [],
+      "isOfficial": false,
+      "isPR": false,
+      "viaGoogle": false,
+      "sourceKind": "news",
+      "isNew": true
+    },
+    {
+      "id": "30b1c1cec0ea",
+      "title": "【Switch2 版 MHWilds/ロビー解放 参加型】#4/HR100未満限定ロビー！！24時頃ラスクエ宣言。ストーリー進行中の方、HR上げの方歓迎。【モンハンワイルズ】",
+      "url": "https://t.co/re8uUBeHlr",
+      "host": "t.co",
+      "source": "Howl.Link",
+      "summary": "",
+      "publishedAt": "2026-12-08T03:48:45.000Z",
+      "image": "",
+      "categories": [
+        "other"
+      ],
+      "series": [
+        "wilds",
+        "world"
+      ],
+      "isOfficial": false,
+      "isPR": false,
+      "viaGoogle": false,
+      "sourceKind": "news",
+      "isNew": true
     },
     {
       "id": "14b1b954d0a6",
