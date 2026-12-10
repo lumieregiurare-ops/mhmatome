@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-10T19:30:19.465Z",
+  "updatedAt": "2026-12-10T20:00:20.740Z",
   "site": {
     "title": "モンハン速報",
     "tagline": "モンスターハンター関連のニュースを、あちこちから集めてまとめています。",
@@ -7,7 +7,7 @@
     "contactUrl": "https://docs.google.com/forms/d/e/1FAIpQLSesWyhmZ6sRS_ve-c3X2KqF_wC5PK2TgwgQbTKmnQltSlg5Jw/viewform"
   },
   "total": 47,
-  "todayCount": 1,
+  "todayCount": 2,
   "categories": [
     {
       "id": "new",
@@ -79,7 +79,7 @@
     {
       "id": "world",
       "label": "ワールド / アイスボーン",
-      "count": 6
+      "count": 5
     },
     {
       "id": "now",
@@ -99,16 +99,16 @@
   ],
   "sources": [
     {
+      "name": "GameWith",
+      "count": 11
+    },
+    {
       "name": "ファミ通",
       "count": 11
     },
     {
-      "name": "GameWith",
-      "count": 10
-    },
-    {
       "name": "Howl.Link",
-      "count": 10
+      "count": 9
     },
     {
       "name": "PR TIMES",
@@ -212,15 +212,15 @@
       ]
     },
     {
-      "id": "8a832092d96a",
-      "title": "【アセンダンス】ヘビィボウガンの操作と新要素・ブーストアクション【モンハンワイルズ】",
+      "id": "031bbf22f5e1",
+      "title": "【アセンダンス】フルフルの最新情報まとめ【モンハンワイルズ】",
       "summary": "",
-      "url": "https://gamewith.jp/mhwilds/483978",
-      "image": "https://img.gamewith.jp/article/thumbnail/rectangle/483978.png?date=1789766295",
+      "url": "https://gamewith.jp/mhwilds/485478",
+      "image": "https://img.gamewith.jp/article/thumbnail/rectangle/485478.png?date=1789795071",
       "leadSource": "GameWith",
-      "publishedAt": "2026-12-10T15:08:12.000Z",
+      "publishedAt": "2026-12-10T16:13:49.000Z",
       "sourceCount": 2,
-      "articleCount": 3,
+      "articleCount": 4,
       "categories": [
         "other"
       ],
@@ -229,6 +229,13 @@
         "アセンダンス"
       ],
       "articles": [
+        {
+          "title": "【アセンダンス】ヘビィボウガンの操作と新要素・ブーストアクション【モンハンワイルズ】",
+          "url": "https://gamewith.jp/mhwilds/483978",
+          "source": "GameWith",
+          "publishedAt": "2026-12-10T15:08:12.000Z",
+          "isPR": false
+        },
         {
           "title": "モンハンワイルズの傷口攻撃は控えるべき？",
           "url": "https://news.nicovideo.jp/watch/nw20111419?news_ref",
@@ -275,13 +282,34 @@
     }
   ],
   "churn": {
-    "previousAt": "2026-12-10T19:00:18.083Z",
-    "previousCount": 49,
-    "newCount": 0
+    "previousAt": "2026-12-10T19:30:19.465Z",
+    "previousCount": 47,
+    "newCount": 1
   },
   "updateGapMin": 30,
-  "nextUpdateAt": "2026-12-10T20:00:19.465Z",
+  "nextUpdateAt": "2026-12-10T20:30:20.740Z",
   "items": [
+    {
+      "id": "031bbf22f5e1",
+      "title": "【アセンダンス】フルフルの最新情報まとめ【モンハンワイルズ】",
+      "url": "https://gamewith.jp/mhwilds/485478",
+      "host": "gamewith.jp",
+      "source": "GameWith",
+      "summary": "",
+      "publishedAt": "2026-12-10T16:13:49.000Z",
+      "image": "https://img.gamewith.jp/article/thumbnail/rectangle/485478.png?date=1789795071",
+      "categories": [
+        "other"
+      ],
+      "series": [
+        "wilds"
+      ],
+      "isOfficial": false,
+      "isPR": false,
+      "viaGoogle": false,
+      "sourceKind": "news",
+      "isNew": true
+    },
     {
       "id": "8a832092d96a",
       "title": "【アセンダンス】ヘビィボウガンの操作と新要素・ブーストアクション【モンハンワイルズ】",
@@ -1200,28 +1228,6 @@
         "collab"
       ],
       "series": [],
-      "isOfficial": false,
-      "isPR": false,
-      "viaGoogle": false,
-      "sourceKind": "news",
-      "isNew": false
-    },
-    {
-      "id": "30b1c1cec0ea",
-      "title": "【Switch2 版 MHWilds/ロビー解放 参加型】#4/HR100未満限定ロビー！！24時頃ラスクエ宣言。ストーリー進行中の方、HR上げの方歓迎。【モンハンワイルズ】",
-      "url": "https://t.co/re8uUBeHlr",
-      "host": "t.co",
-      "source": "Howl.Link",
-      "summary": "",
-      "publishedAt": "2026-12-08T03:48:45.000Z",
-      "image": "",
-      "categories": [
-        "other"
-      ],
-      "series": [
-        "wilds",
-        "world"
-      ],
       "isOfficial": false,
       "isPR": false,
       "viaGoogle": false,
