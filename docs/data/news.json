@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-10T14:00:26.272Z",
+  "updatedAt": "2026-12-10T14:30:18.334Z",
   "site": {
     "title": "モンハン速報",
     "tagline": "モンスターハンター関連のニュースを、あちこちから集めてまとめています。",
@@ -7,7 +7,7 @@
     "contactUrl": "https://docs.google.com/forms/d/e/1FAIpQLSesWyhmZ6sRS_ve-c3X2KqF_wC5PK2TgwgQbTKmnQltSlg5Jw/viewform"
   },
   "total": 59,
-  "todayCount": 41,
+  "todayCount": 42,
   "categories": [
     {
       "id": "new",
@@ -42,7 +42,7 @@
     {
       "id": "guide",
       "label": "攻略・データ",
-      "count": 22
+      "count": 23
     },
     {
       "id": "sale",
@@ -57,19 +57,19 @@
     {
       "id": "sales",
       "label": "売上・記録",
-      "count": 4
+      "count": 5
     },
     {
       "id": "other",
       "label": "その他",
-      "count": 26
+      "count": 24
     }
   ],
   "series": [
     {
       "id": "wilds",
       "label": "ワイルズ",
-      "count": 19
+      "count": 18
     },
     {
       "id": "rise",
@@ -79,7 +79,7 @@
     {
       "id": "world",
       "label": "ワールド / アイスボーン",
-      "count": 2
+      "count": 3
     },
     {
       "id": "now",
@@ -94,7 +94,7 @@
     {
       "id": "outlanders",
       "label": "アウトランダーズ",
-      "count": 26
+      "count": 27
     }
   ],
   "sources": [
@@ -108,14 +108,14 @@
     },
     {
       "name": "Howl.Link",
-      "count": 7
-    },
-    {
-      "name": "PR TIMES",
-      "count": 2
+      "count": 6
     },
     {
       "name": "4Gamer.net",
+      "count": 3
+    },
+    {
+      "name": "PR TIMES",
       "count": 2
     },
     {
@@ -218,9 +218,9 @@
       "url": "https://www.4gamer.net/games/667/G066758/20261209008/",
       "image": "https://www.4gamer.net/games/667/G066758/20261209008/SS/002.jpg",
       "leadSource": "4Gamer",
-      "publishedAt": "2026-12-10T06:28:45.000Z",
+      "publishedAt": "2026-12-10T06:30:05.000Z",
       "sourceCount": 3,
-      "articleCount": 4,
+      "articleCount": 5,
       "categories": [
         "sales"
       ],
@@ -230,6 +230,13 @@
         "ランキング"
       ],
       "articles": [
+        {
+          "title": "画像ギャラリー No.015 | スマホゲームのセルラン分析（2026年11月26日〜12月2日）。今週の1位は「モンハンアウトランダーズ」。7月〜9月の国内DL数ランキングも紹介",
+          "url": "https://www.4gamer.net/games/667/G066758/20261209008/screenshot.html?num",
+          "source": "4Gamer.net",
+          "publishedAt": "2026-12-10T06:30:05.000Z",
+          "isPR": false
+        },
         {
           "title": "画像ギャラリー No.002 | スマホゲームのセルラン分析（2026年11月26日〜12月2日）。今週の1位は「モンハンアウトランダーズ」。7月〜9月の国内DL数ランキングも紹介",
           "url": "https://www.4gamer.net/games/667/G066758/20261209008/screenshot.html?num",
@@ -281,12 +288,12 @@
     }
   ],
   "churn": {
-    "previousAt": "2026-12-10T13:30:16.596Z",
-    "previousCount": 62,
-    "newCount": 2
+    "previousAt": "2026-12-10T14:00:26.272Z",
+    "previousCount": 59,
+    "newCount": 3
   },
   "updateGapMin": 30,
-  "nextUpdateAt": "2026-12-10T14:30:26.272Z",
+  "nextUpdateAt": "2026-12-10T15:00:18.334Z",
   "items": [
     {
       "id": "ff8f188f7e40",
@@ -329,7 +336,7 @@
       "isPR": false,
       "viaGoogle": false,
       "sourceKind": "news",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "e58f8eaef192",
@@ -360,7 +367,7 @@
       "source": "Excite エキサイト",
       "summary": "",
       "publishedAt": "2026-12-10T10:02:00.000Z",
-      "image": "https://s.eximg.jp/exnews/feed/Nijimen/a0/Nijimen_0000000000682161/Nijimen_0000000000682161_1.png",
+      "image": "",
       "categories": [
         "other"
       ],
@@ -371,7 +378,7 @@
       "isPR": false,
       "viaGoogle": false,
       "sourceKind": "news",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "b0b9c4fb9f93",
@@ -557,6 +564,27 @@
       "viaGoogle": false,
       "sourceKind": "news",
       "isNew": false
+    },
+    {
+      "id": "8bd88eda2c8b",
+      "title": "画像ギャラリー No.015 | スマホゲームのセルラン分析（2026年11月26日〜12月2日）。今週の1位は「モンハンアウトランダーズ」。7月〜9月の国内DL数ランキングも紹介",
+      "url": "https://www.4gamer.net/games/667/G066758/20261209008/screenshot.html?num",
+      "host": "4gamer.net",
+      "source": "4Gamer.net",
+      "summary": "",
+      "publishedAt": "2026-12-10T06:30:05.000Z",
+      "image": "https://www.4gamer.net/games/667/G066758/20261209008/SS/002.jpg",
+      "categories": [
+        "sales"
+      ],
+      "series": [
+        "outlanders"
+      ],
+      "isOfficial": false,
+      "isPR": false,
+      "viaGoogle": false,
+      "sourceKind": "news",
+      "isNew": true
     },
     {
       "id": "dacfbd39c3ce",
@@ -827,27 +855,6 @@
       "isNew": false
     },
     {
-      "id": "6cbc63eb3004",
-      "title": "【アウトランダーズ】シーズン1「灼日の空、蒼光の夜」の開始日と新要素【モンハンアウトランダーズ】",
-      "url": "https://gamewith.jp/mhoutlanders/595065",
-      "host": "gamewith.jp",
-      "source": "GameWith",
-      "summary": "",
-      "publishedAt": "2026-12-10T02:04:41.000Z",
-      "image": "https://img.gamewith.jp/article/thumbnail/rectangle/595065.png?date=1796873699",
-      "categories": [
-        "other"
-      ],
-      "series": [
-        "outlanders"
-      ],
-      "isOfficial": false,
-      "isPR": false,
-      "viaGoogle": false,
-      "sourceKind": "news",
-      "isNew": false
-    },
-    {
       "id": "ebe0f30bc1c3",
       "title": "【アウトランダーズ】ルカの評価とおすすめ最強装備・編成【モンハンアウトランダーズ】",
       "url": "https://gamewith.jp/mhoutlanders/577461",
@@ -888,6 +895,27 @@
       "viaGoogle": false,
       "sourceKind": "news",
       "isNew": false
+    },
+    {
+      "id": "3f0f828f5436",
+      "title": "【アウトランダーズ】アケニアの評価とおすすめ最強装備・編成【モンハンアウトランダーズ】",
+      "url": "https://gamewith.jp/mhoutlanders/577458",
+      "host": "gamewith.jp",
+      "source": "GameWith",
+      "summary": "",
+      "publishedAt": "2026-12-10T00:41:10.000Z",
+      "image": "https://img.gamewith.jp/article/thumbnail/rectangle/577458.png?date=1790214381",
+      "categories": [
+        "guide"
+      ],
+      "series": [
+        "outlanders"
+      ],
+      "isOfficial": false,
+      "isPR": false,
+      "viaGoogle": false,
+      "sourceKind": "news",
+      "isNew": true
     },
     {
       "id": "209c1f66a53d",
@@ -1425,6 +1453,28 @@
       "isNew": false
     },
     {
+      "id": "30b1c1cec0ea",
+      "title": "【Switch2 版 MHWilds/ロビー解放 参加型】#4/HR100未満限定ロビー！！24時頃ラスクエ宣言。ストーリー進行中の方、HR上げの方歓迎。【モンハンワイルズ】",
+      "url": "https://t.co/re8uUBeHlr",
+      "host": "t.co",
+      "source": "Howl.Link",
+      "summary": "",
+      "publishedAt": "2026-12-08T03:48:45.000Z",
+      "image": "",
+      "categories": [
+        "other"
+      ],
+      "series": [
+        "wilds",
+        "world"
+      ],
+      "isOfficial": false,
+      "isPR": false,
+      "viaGoogle": false,
+      "sourceKind": "news",
+      "isNew": true
+    },
+    {
       "id": "14b1b954d0a6",
       "title": "「モンハン」や「ロックマン」、「ストリートファイター」春麗の油絵は初展示…大カプコン展８日開幕「作品に込めた思いを楽しんで」",
       "url": "https://www.yomiuri.co.jp/local/kansai/news/20261208-GYO1T00009/",
@@ -1454,48 +1504,6 @@
       "image": "https://img.gamewith.jp/article/thumbnail/rectangle/492800.png?date=1744168629",
       "categories": [
         "guide"
-      ],
-      "series": [
-        "wilds"
-      ],
-      "isOfficial": false,
-      "isPR": false,
-      "viaGoogle": false,
-      "sourceKind": "news",
-      "isNew": false
-    },
-    {
-      "id": "f6ca7d8e27cb",
-      "title": "初心者だけど一狩りいくぞ！🐉実はモンハンワイルズのサダメメメ！！！4⚡メインストーリー3-1🍖詰まったら参加型【モンスターハンターワイルズ🐉monsterhunterwilds】",
-      "url": "https://t.co/lqAJ2HXKRK",
-      "host": "t.co",
-      "source": "Howl.Link",
-      "summary": "",
-      "publishedAt": "2026-12-07T14:29:35.000Z",
-      "image": "",
-      "categories": [
-        "other"
-      ],
-      "series": [
-        "wilds"
-      ],
-      "isOfficial": false,
-      "isPR": false,
-      "viaGoogle": false,
-      "sourceKind": "news",
-      "isNew": false
-    },
-    {
-      "id": "a6f19d3abf0f",
-      "title": "【モンハンワイルズ】完全初見&ゲーム初心者 #09【#新人vtuber ＃のえるお】",
-      "url": "https://t.co/gQMrRssY3a",
-      "host": "t.co",
-      "source": "Howl.Link",
-      "summary": "",
-      "publishedAt": "2026-12-07T14:00:53.000Z",
-      "image": "",
-      "categories": [
-        "other"
       ],
       "series": [
         "wilds"
