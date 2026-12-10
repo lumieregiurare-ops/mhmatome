@@ -1,18 +1,18 @@
 {
-  "updatedAt": "2026-12-10T18:30:19.098Z",
+  "updatedAt": "2026-12-10T19:00:18.083Z",
   "site": {
     "title": "モンハン速報",
     "tagline": "モンスターハンター関連のニュースを、あちこちから集めてまとめています。",
     "url": "https://mhmatome.gamelab.website/",
     "contactUrl": "https://docs.google.com/forms/d/e/1FAIpQLSesWyhmZ6sRS_ve-c3X2KqF_wC5PK2TgwgQbTKmnQltSlg5Jw/viewform"
   },
-  "total": 53,
+  "total": 49,
   "todayCount": 1,
   "categories": [
     {
       "id": "new",
       "label": "新作・発表",
-      "count": 7
+      "count": 6
     },
     {
       "id": "update",
@@ -42,7 +42,7 @@
     {
       "id": "guide",
       "label": "攻略・データ",
-      "count": 9
+      "count": 7
     },
     {
       "id": "sale",
@@ -62,14 +62,14 @@
     {
       "id": "other",
       "label": "その他",
-      "count": 32
+      "count": 31
     }
   ],
   "series": [
     {
       "id": "wilds",
       "label": "ワイルズ",
-      "count": 22
+      "count": 21
     },
     {
       "id": "rise",
@@ -94,17 +94,17 @@
     {
       "id": "outlanders",
       "label": "アウトランダーズ",
-      "count": 12
+      "count": 10
     }
   ],
   "sources": [
     {
-      "name": "GameWith",
-      "count": 13
-    },
-    {
       "name": "ファミ通",
       "count": 11
+    },
+    {
+      "name": "GameWith",
+      "count": 10
     },
     {
       "name": "Howl.Link",
@@ -112,10 +112,6 @@
     },
     {
       "name": "PR TIMES",
-      "count": 2
-    },
-    {
-      "name": "Dellows News",
       "count": 2
     },
     {
@@ -127,7 +123,7 @@
       "count": 1
     },
     {
-      "name": "Excite エキサイト",
+      "name": "にじめん",
       "count": 1
     },
     {
@@ -136,6 +132,10 @@
     },
     {
       "name": "AppMedia",
+      "count": 1
+    },
+    {
+      "name": "Dellows News",
       "count": 1
     },
     {
@@ -184,16 +184,16 @@
       "image": "https://news.denfaminicogamer.jp/wp-content/uploads/2026/12/main-31-1024x536.jpg",
       "leadSource": "電ファミニコゲーマー",
       "publishedAt": "2026-12-10T09:35:34.000Z",
-      "sourceCount": 5,
-      "articleCount": 5,
+      "sourceCount": 4,
+      "articleCount": 4,
       "categories": [
         "new",
         "collab"
       ],
       "keywords": [
         "シルバー",
-        "指輪",
-        "モンスター"
+        "モデル",
+        "指輪"
       ],
       "articles": [
         {
@@ -209,13 +209,6 @@
           "source": "PR TIMES",
           "publishedAt": "2026-12-10T03:00:02.000Z",
           "isPR": true
-        },
-        {
-          "title": "モンスターハンター「ハンターの指輪 シルバー」を予約販売へ",
-          "url": "https://news.dellows.jp/1614138/",
-          "source": "Dellows News",
-          "publishedAt": "2026-12-10T03:00:02.000Z",
-          "isPR": false
         },
         {
           "title": "ケイ・ウノ[259A]：「モンスターハンター」シリーズ。ブライダルリングとして展開してきた『ハンターの指輪』が、もっと身近に。シルバー925モデルが期間限定で登場！ 2026年12月10日(適時開示) ：日経会社情報DIGITAL",
@@ -318,12 +311,12 @@
     }
   ],
   "churn": {
-    "previousAt": "2026-12-10T18:00:18.799Z",
-    "previousCount": 52,
-    "newCount": 3
+    "previousAt": "2026-12-10T18:30:19.098Z",
+    "previousCount": 53,
+    "newCount": 0
   },
   "updateGapMin": 30,
-  "nextUpdateAt": "2026-12-10T19:00:19.098Z",
+  "nextUpdateAt": "2026-12-10T19:30:18.083Z",
   "items": [
     {
       "id": "8a832092d96a",
@@ -499,12 +492,12 @@
     {
       "id": "b1d98a16b0f9",
       "title": "モンハンワイルズの傷口攻撃は控えるべき？ 始めたばかりのプレイヤーの疑問に、武器ごとの事情の説明と、まずは楽しんでという助言が集まる",
-      "url": "http://www.excite.co.jp/news/article/Nijimen_0000000000682161/",
-      "host": "excite.co.jp",
-      "source": "Excite エキサイト",
+      "url": "https://nijimen.kusuguru.co.jp/topics/682161",
+      "host": "nijimen.kusuguru.co.jp",
+      "source": "にじめん",
       "summary": "",
       "publishedAt": "2026-12-10T10:02:00.000Z",
-      "image": "",
+      "image": "https://nijimen.kusuguru.co.jp/wp-content/uploads/2026/12/636a9672bf814fdd8064817dffc2f072.png",
       "categories": [
         "other"
       ],
@@ -700,27 +693,6 @@
       "isNew": false
     },
     {
-      "id": "140b6b8decfd",
-      "title": "【アウトランダーズ】クレスの評価とおすすめ最強装備・編成【モンハンアウトランダーズ】",
-      "url": "https://gamewith.jp/mhoutlanders/577459",
-      "host": "gamewith.jp",
-      "source": "GameWith",
-      "summary": "",
-      "publishedAt": "2026-12-10T03:58:24.000Z",
-      "image": "https://img.gamewith.jp/article/thumbnail/rectangle/577459.png?date=1790214418",
-      "categories": [
-        "guide"
-      ],
-      "series": [
-        "outlanders"
-      ],
-      "isOfficial": false,
-      "isPR": false,
-      "viaGoogle": false,
-      "sourceKind": "news",
-      "isNew": false
-    },
-    {
       "id": "1b1a5ad78a08",
       "title": "【ネタバレ注意】14時までわいわいワイルズ参加型✨【#ワイルズ】#モンスターハンター#wilds#ascendance#monsterhunter#live#short",
       "url": "https://t.co/toyuhvKjmH",
@@ -759,25 +731,6 @@
       "viaGoogle": false,
       "sourceKind": "news",
       "isNew": false
-    },
-    {
-      "id": "f7a12227d255",
-      "title": "モンスターハンター「ハンターの指輪 シルバー」を予約販売へ",
-      "url": "https://news.dellows.jp/1614138/",
-      "host": "news.dellows.jp",
-      "source": "Dellows News",
-      "summary": "",
-      "publishedAt": "2026-12-10T03:00:02.000Z",
-      "image": "https://news.dellows.jp/wp-content/uploads/2026/12/1614138_1.jpg",
-      "categories": [
-        "new"
-      ],
-      "series": [],
-      "isOfficial": false,
-      "isPR": false,
-      "viaGoogle": false,
-      "sourceKind": "news",
-      "isNew": true
     },
     {
       "id": "794e0645ddac",
@@ -902,27 +855,6 @@
       "isNew": false
     },
     {
-      "id": "9ad974a0f0ba",
-      "title": "【アウトランダーズ】主人公(弓)の評価とおすすめ最強装備・編成【モンハンアウトランダーズ】",
-      "url": "https://gamewith.jp/mhoutlanders/577466",
-      "host": "gamewith.jp",
-      "source": "GameWith",
-      "summary": "",
-      "publishedAt": "2026-12-09T19:13:08.000Z",
-      "image": "https://img.gamewith.jp/article/thumbnail/rectangle/577466.png?date=1790214739",
-      "categories": [
-        "guide"
-      ],
-      "series": [
-        "outlanders"
-      ],
-      "isOfficial": false,
-      "isPR": false,
-      "viaGoogle": false,
-      "sourceKind": "news",
-      "isNew": false
-    },
-    {
       "id": "acaac1d0c3dd",
       "title": "画像ページ (3/8) 【MH3G】『モンスターハンター3（トライ）G』15周年。3DS初の『モンハン』は携帯機の機能をフル活用。ブラキディオスの爆破攻撃にも泣かされた思い出【今日は何の日？】",
       "url": "https://www.famitsu.com/article/images/202612/96521/956197",
@@ -939,7 +871,7 @@
       "isPR": false,
       "viaGoogle": false,
       "sourceKind": "news",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "2447ba5006c3",
@@ -1348,7 +1280,7 @@
       "isPR": false,
       "viaGoogle": false,
       "sourceKind": "news",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "30b1c1cec0ea",
@@ -1385,27 +1317,6 @@
         "other"
       ],
       "series": [],
-      "isOfficial": false,
-      "isPR": false,
-      "viaGoogle": false,
-      "sourceKind": "news",
-      "isNew": false
-    },
-    {
-      "id": "2d0445e02b01",
-      "title": "【モンハンワイルズ】スナノリュウセイはどこ？捕獲方法と場所【モンスターハンターワイルズ】",
-      "url": "https://gamewith.jp/mhwilds/471201",
-      "host": "gamewith.jp",
-      "source": "GameWith",
-      "summary": "",
-      "publishedAt": "2026-12-07T18:31:11.000Z",
-      "image": "https://img.gamewith.jp/article/thumbnail/rectangle/471201.png?date=1743502172",
-      "categories": [
-        "other"
-      ],
-      "series": [
-        "wilds"
-      ],
       "isOfficial": false,
       "isPR": false,
       "viaGoogle": false,
