@@ -1,12 +1,12 @@
 {
-  "updatedAt": "2026-12-10T23:30:17.904Z",
+  "updatedAt": "2026-12-11T00:00:20.178Z",
   "site": {
     "title": "モンハン速報",
     "tagline": "モンスターハンター関連のニュースを、あちこちから集めてまとめています。",
     "url": "https://mhmatome.gamelab.website/",
     "contactUrl": "https://docs.google.com/forms/d/e/1FAIpQLSesWyhmZ6sRS_ve-c3X2KqF_wC5PK2TgwgQbTKmnQltSlg5Jw/viewform"
   },
-  "total": 48,
+  "total": 50,
   "todayCount": 3,
   "categories": [
     {
@@ -42,7 +42,7 @@
     {
       "id": "guide",
       "label": "攻略・データ",
-      "count": 4
+      "count": 5
     },
     {
       "id": "sale",
@@ -62,14 +62,14 @@
     {
       "id": "other",
       "label": "その他",
-      "count": 33
+      "count": 34
     }
   ],
   "series": [
     {
       "id": "wilds",
       "label": "ワイルズ",
-      "count": 21
+      "count": 22
     },
     {
       "id": "rise",
@@ -100,7 +100,7 @@
   "sources": [
     {
       "name": "ファミ通",
-      "count": 11
+      "count": 12
     },
     {
       "name": "GameWith",
@@ -124,6 +124,10 @@
     },
     {
       "name": "ニコニコニュース",
+      "count": 1
+    },
+    {
+      "name": "Excite エキサイト",
       "count": 1
     },
     {
@@ -208,7 +212,7 @@
         },
         {
           "title": "モンスターハンター「ハンターの指輪 シルバー」を予約販売へ",
-          "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE00Y1NicS1Fc2djcklBUlQzTlE2SVozaTdvckV1ZGlkdkFQTkRyMHphT1NJR2JDS0NzRjZLNHEtZnFTeFpfX1FN?oc=5",
+          "url": "https://news.dellows.jp/1614138/",
           "source": "Dellows News",
           "publishedAt": "2026-12-10T03:00:02.000Z",
           "isPR": false
@@ -301,22 +305,22 @@
     }
   ],
   "churn": {
-    "previousAt": "2026-12-10T23:00:15.432Z",
-    "previousCount": 49,
-    "newCount": 2
+    "previousAt": "2026-12-10T23:30:17.904Z",
+    "previousCount": 48,
+    "newCount": 3
   },
   "updateGapMin": 30,
-  "nextUpdateAt": "2026-12-11T00:00:17.904Z",
+  "nextUpdateAt": "2026-12-11T00:30:20.178Z",
   "items": [
     {
       "id": "5c5a340119cb",
       "title": "【モンハンストーリーズ3】タルアイルーの倒し方と出現場所【MHST3】",
-      "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFAwREQtS21MSHk5Z2hPNkNFN3Q1RmluYnZfekZtUG5LazBlVjZhOEN6Qnd3QmNQNDdhOXVOQkZWMkEza1UyMEdhcDRB?oc=5",
+      "url": "https://appmedia.jp/mhst3/79819751",
       "host": "appmedia.jp",
       "source": "AppMedia",
       "summary": "",
       "publishedAt": "2026-12-10T19:53:29.000Z",
-      "image": "",
+      "image": "https://appmedia.jp/wp-content/uploads/2026/03/124144_ylvib.webp",
       "categories": [
         "other"
       ],
@@ -325,9 +329,9 @@
       ],
       "isOfficial": false,
       "isPR": false,
-      "viaGoogle": true,
+      "viaGoogle": false,
       "sourceKind": "news",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "031bbf22f5e1",
@@ -444,7 +448,7 @@
       "source": "GameWith",
       "summary": "",
       "publishedAt": "2026-12-10T11:51:55.000Z",
-      "image": "https://img.gamewith.jp/article/thumbnail/rectangle/576028.png?date=1790662033",
+      "image": "",
       "categories": [
         "other"
       ],
@@ -520,6 +524,27 @@
       "viaGoogle": false,
       "sourceKind": "news",
       "isNew": false
+    },
+    {
+      "id": "b1d98a16b0f9",
+      "title": "モンハンワイルズの傷口攻撃は控えるべき？ 始めたばかりのプレイヤーの疑問に、武器ごとの事情の説明と、まずは楽しんでという助言が集まる",
+      "url": "http://www.excite.co.jp/news/article/Nijimen_0000000000682161/",
+      "host": "excite.co.jp",
+      "source": "Excite エキサイト",
+      "summary": "",
+      "publishedAt": "2026-12-10T10:02:00.000Z",
+      "image": "",
+      "categories": [
+        "other"
+      ],
+      "series": [
+        "wilds"
+      ],
+      "isOfficial": false,
+      "isPR": false,
+      "viaGoogle": false,
+      "sourceKind": "news",
+      "isNew": true
     },
     {
       "id": "acea7a00cca1",
@@ -748,19 +773,19 @@
     {
       "id": "f7a12227d255",
       "title": "モンスターハンター「ハンターの指輪 シルバー」を予約販売へ",
-      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE00Y1NicS1Fc2djcklBUlQzTlE2SVozaTdvckV1ZGlkdkFQTkRyMHphT1NJR2JDS0NzRjZLNHEtZnFTeFpfX1FN?oc=5",
+      "url": "https://news.dellows.jp/1614138/",
       "host": "news.dellows.jp",
       "source": "Dellows News",
       "summary": "",
       "publishedAt": "2026-12-10T03:00:02.000Z",
-      "image": "",
+      "image": "https://news.dellows.jp/wp-content/uploads/2026/12/1614138_1.jpg",
       "categories": [
         "new"
       ],
       "series": [],
       "isOfficial": false,
       "isPR": false,
-      "viaGoogle": true,
+      "viaGoogle": false,
       "sourceKind": "news",
       "isNew": false
     },
@@ -791,7 +816,7 @@
       "source": "GameWith",
       "summary": "",
       "publishedAt": "2026-12-10T02:05:27.000Z",
-      "image": "",
+      "image": "https://img.gamewith.jp/article/thumbnail/rectangle/587010.png?date=1794213273",
       "categories": [
         "guide"
       ],
@@ -901,7 +926,7 @@
       "isPR": false,
       "viaGoogle": false,
       "sourceKind": "news",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "f6c43c10d666",
@@ -916,27 +941,6 @@
         "other"
       ],
       "series": [],
-      "isOfficial": false,
-      "isPR": false,
-      "viaGoogle": false,
-      "sourceKind": "news",
-      "isNew": false
-    },
-    {
-      "id": "8538da1deffa",
-      "title": "【アウトランダーズ】匿名依頼クエストの報酬と進め方【モンハンアウトランダーズ】",
-      "url": "https://gamewith.jp/mhoutlanders/587111",
-      "host": "gamewith.jp",
-      "source": "GameWith",
-      "summary": "",
-      "publishedAt": "2026-12-09T13:14:29.000Z",
-      "image": "",
-      "categories": [
-        "other"
-      ],
-      "series": [
-        "outlanders"
-      ],
       "isOfficial": false,
       "isPR": false,
       "viaGoogle": false,
@@ -1006,6 +1010,25 @@
       "isNew": false
     },
     {
+      "id": "4e5e0dc9b5c5",
+      "title": "画像ページ (9/11) 【モンハン】『MHX（クロス）』が発売された日。4種のメインモンスターにワクワクが止まらなかった。ハンターの行動を特化させる狩猟スタイルと狩技も魅力【今日は何の日？】",
+      "url": "https://www.famitsu.com/article/images/202611/94971/940538",
+      "host": "famitsu.com",
+      "source": "ファミ通",
+      "summary": "",
+      "publishedAt": "2026-12-09T04:54:17.000Z",
+      "image": "https://cimg.kgl-systems.io/camion/files/famitsu/94971/a1058abae0dc372f4432cbea7fa123512.jpg?x=1280",
+      "categories": [
+        "other"
+      ],
+      "series": [],
+      "isOfficial": false,
+      "isPR": false,
+      "viaGoogle": false,
+      "sourceKind": "news",
+      "isNew": true
+    },
+    {
       "id": "55b0bd5ff9cd",
       "title": "秋葉原に期間限定「モンハン」ショップが登場！",
       "url": "https://www.walkerplus.com/article/63257/",
@@ -1051,7 +1074,7 @@
       "source": "GameWith",
       "summary": "",
       "publishedAt": "2026-12-09T03:00:18.000Z",
-      "image": "https://img.gamewith.jp/article/thumbnail/rectangle/577469.png?date=1790214889",
+      "image": "",
       "categories": [
         "guide"
       ],
@@ -1063,6 +1086,27 @@
       "viaGoogle": false,
       "sourceKind": "news",
       "isNew": false
+    },
+    {
+      "id": "620baae43e82",
+      "title": "【アウトランダーズ】課金要素まとめとおすすめパック【モンハンアウトランダーズ】",
+      "url": "https://gamewith.jp/mhoutlanders/560244",
+      "host": "gamewith.jp",
+      "source": "GameWith",
+      "summary": "",
+      "publishedAt": "2026-12-08T23:56:10.000Z",
+      "image": "https://img.gamewith.jp/article/thumbnail/rectangle/560244.png?date=1793262813",
+      "categories": [
+        "guide"
+      ],
+      "series": [
+        "outlanders"
+      ],
+      "isOfficial": false,
+      "isPR": false,
+      "viaGoogle": false,
+      "sourceKind": "news",
+      "isNew": true
     },
     {
       "id": "536bbe835dfe",
