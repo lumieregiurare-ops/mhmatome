@@ -1,18 +1,18 @@
 {
-  "updatedAt": "2026-12-11T09:00:17.840Z",
+  "updatedAt": "2026-12-11T09:30:17.851Z",
   "site": {
     "title": "モンハン速報",
     "tagline": "モンスターハンター関連のニュースを、あちこちから集めてまとめています。",
     "url": "https://mhmatome.gamelab.website/",
     "contactUrl": "https://docs.google.com/forms/d/e/1FAIpQLSesWyhmZ6sRS_ve-c3X2KqF_wC5PK2TgwgQbTKmnQltSlg5Jw/viewform"
   },
-  "total": 46,
-  "todayCount": 28,
+  "total": 48,
+  "todayCount": 30,
   "categories": [
     {
       "id": "new",
       "label": "新作・発表",
-      "count": 19
+      "count": 21
     },
     {
       "id": "update",
@@ -32,7 +32,7 @@
     {
       "id": "goods",
       "label": "グッズ・フィギュア",
-      "count": 0
+      "count": 1
     },
     {
       "id": "media",
@@ -62,14 +62,14 @@
     {
       "id": "other",
       "label": "その他",
-      "count": 20
+      "count": 19
     }
   ],
   "series": [
     {
       "id": "wilds",
       "label": "ワイルズ",
-      "count": 33
+      "count": 34
     },
     {
       "id": "rise",
@@ -79,7 +79,7 @@
     {
       "id": "world",
       "label": "ワールド / アイスボーン",
-      "count": 4
+      "count": 3
     },
     {
       "id": "now",
@@ -99,15 +99,23 @@
   ],
   "sources": [
     {
-      "name": "Howl.Link",
+      "name": "ファミ通",
       "count": 7
     },
     {
-      "name": "ファミ通",
+      "name": "Howl.Link",
       "count": 6
     },
     {
+      "name": "Infoseek",
+      "count": 3
+    },
+    {
       "name": "4Gamer",
+      "count": 2
+    },
+    {
+      "name": "電ファミニコゲーマー",
       "count": 2
     },
     {
@@ -120,10 +128,6 @@
     },
     {
       "name": "AppBank",
-      "count": 2
-    },
-    {
-      "name": "Infoseek",
       "count": 2
     },
     {
@@ -191,10 +195,6 @@
       "count": 1
     },
     {
-      "name": "電ファミニコゲーマー",
-      "count": 1
-    },
-    {
       "name": "AppMedia",
       "count": 1
     },
@@ -223,12 +223,12 @@
       "url": "https://automaton-media.com/articles/newsjp/20261211-484443/",
       "image": "https://automaton-media.com/wp-content/uploads/2026/12/20261211-484443-header.jpg",
       "leadSource": "AUTOMATON",
-      "publishedAt": "2026-12-11T06:58:14.000Z",
+      "publishedAt": "2026-12-11T07:04:02.000Z",
       "sourceCount": 12,
-      "articleCount": 12,
+      "articleCount": 13,
       "categories": [
-        "other",
-        "new"
+        "new",
+        "other"
       ],
       "keywords": [
         "モンハンワイルズ",
@@ -236,6 +236,13 @@
         "テスト"
       ],
       "articles": [
+        {
+          "title": "画像ページ[8/14] 『モンハンワイルズ アセンダンス』オープンベータテストが“本日14時”から開始へ！",
+          "url": "https://news.denfaminicogamer.jp/news/261211h/attachment/sub5-3608",
+          "source": "電ファミニコゲーマー",
+          "publishedAt": "2026-12-11T07:04:02.000Z",
+          "isPR": false
+        },
         {
           "title": "『モンハンワイルズ：アセンダンス』ベータテスト参加ページ公開！14時からの開始に備えよう",
           "url": "http://www.gamespark.jp/article/2026/12/11/175990.html",
@@ -283,13 +290,6 @@
           "url": "https://news.infoseek.co.jp/article/inside_192464/",
           "source": "Infoseek",
           "publishedAt": "2026-12-11T00:47:32.000Z",
-          "isPR": false
-        },
-        {
-          "title": "『モンハンワイルズ：アセンダンス』βテストが本日より開催決定【The Game Awards 2026】",
-          "url": "https://dengekionline.com/article/202612/96984",
-          "source": "電撃オンライン",
-          "publishedAt": "2026-12-11T00:45:00.000Z",
           "isPR": false
         }
       ]
@@ -451,12 +451,12 @@
     }
   ],
   "churn": {
-    "previousAt": "2026-12-11T08:30:17.335Z",
-    "previousCount": 45,
-    "newCount": 3
+    "previousAt": "2026-12-11T09:00:17.840Z",
+    "previousCount": 46,
+    "newCount": 4
   },
   "updateGapMin": 30,
-  "nextUpdateAt": "2026-12-11T09:30:17.840Z",
+  "nextUpdateAt": "2026-12-11T10:00:17.851Z",
   "items": [
     {
       "id": "11c1f3e644fc",
@@ -471,6 +471,46 @@
         "sales"
       ],
       "series": [],
+      "isOfficial": false,
+      "isPR": false,
+      "viaGoogle": false,
+      "sourceKind": "news",
+      "isNew": false
+    },
+    {
+      "id": "f9e3d5116916",
+      "title": "「モンスターハンター」グッズコーナーの装飾を更新！｜Infoseekニュース",
+      "url": "https://news.infoseek.co.jp/article/prtimes_000006214_000013450/",
+      "host": "news.infoseek.co.jp",
+      "source": "Infoseek",
+      "summary": "",
+      "publishedAt": "2026-12-11T08:00:00.000Z",
+      "image": "https://media.image.infoseek.co.jp/isnews/pc/img/noimage_203x120_busi-econ-1.0.png",
+      "categories": [
+        "goods"
+      ],
+      "series": [],
+      "isOfficial": false,
+      "isPR": false,
+      "viaGoogle": false,
+      "sourceKind": "news",
+      "isNew": true
+    },
+    {
+      "id": "c734c487162e",
+      "title": "画像ページ[8/14] 『モンハンワイルズ アセンダンス』オープンベータテストが“本日14時”から開始へ！",
+      "url": "https://news.denfaminicogamer.jp/news/261211h/attachment/sub5-3608",
+      "host": "news.denfaminicogamer.jp",
+      "source": "電ファミニコゲーマー",
+      "summary": "",
+      "publishedAt": "2026-12-11T07:04:02.000Z",
+      "image": "https://news.denfaminicogamer.jp/news/261211h/attachment/sub5-3608",
+      "categories": [
+        "new"
+      ],
+      "series": [
+        "wilds"
+      ],
       "isOfficial": false,
       "isPR": false,
       "viaGoogle": false,
@@ -826,7 +866,7 @@
       "isPR": false,
       "viaGoogle": false,
       "sourceKind": "news",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "a8ba19c57198",
@@ -1031,28 +1071,6 @@
       ],
       "series": [
         "wilds"
-      ],
-      "isOfficial": false,
-      "isPR": false,
-      "viaGoogle": false,
-      "sourceKind": "news",
-      "isNew": false
-    },
-    {
-      "id": "7a5106b8519f",
-      "title": "【MHWilds】今日のラギアクルス 2026.12.10 - 18.25",
-      "url": "https://t.co/PA4rcoNBr0",
-      "host": "t.co",
-      "source": "Howl.Link",
-      "summary": "",
-      "publishedAt": "2026-12-10T13:45:00.000Z",
-      "image": "",
-      "categories": [
-        "other"
-      ],
-      "series": [
-        "wilds",
-        "world"
       ],
       "isOfficial": false,
       "isPR": false,
@@ -1307,14 +1325,14 @@
       "isNew": false
     },
     {
-      "id": "2447ba5006c3",
-      "title": "画像ページ (8/8) 【MH3G】『モンスターハンター3（トライ）G』15周年。3DS初の『モンハン』は携帯機の機能をフル活用。ブラキディオスの爆破攻撃にも泣かされた思い出【今日は何の日？】",
-      "url": "https://www.famitsu.com/article/images/202612/96521/956201",
+      "id": "b1ace81c8023",
+      "title": "画像ページ (6/8) 【MH3G】『モンスターハンター3（トライ）G』15周年。3DS初の『モンハン』は携帯機の機能をフル活用。ブラキディオスの爆破攻撃にも泣かされた思い出【今日は何の日？】",
+      "url": "https://www.famitsu.com/article/images/202612/96521/956244",
       "host": "famitsu.com",
       "source": "ファミ通",
       "summary": "",
       "publishedAt": "2026-12-09T17:30:34.000Z",
-      "image": "https://cimg.kgl-systems.io/camion/files/famitsu/96521/afac4ef5554f69012fe38d2f1d4e245a6.jpg?x=1280",
+      "image": "https://cimg.kgl-systems.io/camion/files/famitsu/96521/a1e92d9ef6c26b2abe20dc66941986ef6.jpg?x=1280",
       "categories": [
         "other"
       ],
@@ -1343,6 +1361,27 @@
       "viaGoogle": false,
       "sourceKind": "news",
       "isNew": false
+    },
+    {
+      "id": "4759e8cdaa84",
+      "title": "画像ページ (1/16) 【12月発売Switch/Switch2新作ゲーム】『ドラクエモンスターズ4』『モンハンワイルズ』『レイトン教授と蒸気の新世界』など最新作を紹介！",
+      "url": "https://www.famitsu.com/article/images/202612/95794/950064",
+      "host": "famitsu.com",
+      "source": "ファミ通",
+      "summary": "",
+      "publishedAt": "2026-12-09T13:49:00.000Z",
+      "image": "https://cimg.kgl-systems.io/camion/files/famitsu/95794/afe5df232cafa4c4e0f1a0294418e5660.jpg?x=1280",
+      "categories": [
+        "new"
+      ],
+      "series": [
+        "wilds"
+      ],
+      "isOfficial": false,
+      "isPR": false,
+      "viaGoogle": false,
+      "sourceKind": "news",
+      "isNew": true
     },
     {
       "id": "140270f3e2c8",
