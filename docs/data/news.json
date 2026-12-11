@@ -1,12 +1,12 @@
 {
-  "updatedAt": "2026-12-11T15:30:18.328Z",
+  "updatedAt": "2026-12-11T16:00:14.887Z",
   "site": {
     "title": "モンハン速報",
     "tagline": "モンスターハンター関連のニュースを、あちこちから集めてまとめています。",
     "url": "https://mhmatome.gamelab.website/",
     "contactUrl": "https://docs.google.com/forms/d/e/1FAIpQLSesWyhmZ6sRS_ve-c3X2KqF_wC5PK2TgwgQbTKmnQltSlg5Jw/viewform"
   },
-  "total": 51,
+  "total": 49,
   "todayCount": 0,
   "categories": [
     {
@@ -47,7 +47,7 @@
     {
       "id": "sale",
       "label": "セール",
-      "count": 2
+      "count": 1
     },
     {
       "id": "community",
@@ -62,24 +62,24 @@
     {
       "id": "other",
       "label": "その他",
-      "count": 20
+      "count": 19
     }
   ],
   "series": [
     {
       "id": "wilds",
       "label": "ワイルズ",
-      "count": 36
+      "count": 34
     },
     {
       "id": "rise",
       "label": "ライズ / サンブレイク",
-      "count": 1
+      "count": 0
     },
     {
       "id": "world",
       "label": "ワールド / アイスボーン",
-      "count": 3
+      "count": 2
     },
     {
       "id": "now",
@@ -100,7 +100,7 @@
   "sources": [
     {
       "name": "ファミ通",
-      "count": 7
+      "count": 6
     },
     {
       "name": "Howl.Link",
@@ -123,15 +123,15 @@
       "count": 3
     },
     {
-      "name": "インサイド",
-      "count": 3
-    },
-    {
       "name": "Infoseek",
       "count": 2
     },
     {
       "name": "AppBank",
+      "count": 2
+    },
+    {
+      "name": "インサイド",
       "count": 2
     },
     {
@@ -164,6 +164,10 @@
     },
     {
       "name": "gamebiz【ゲームビズ】",
+      "count": 1
+    },
+    {
+      "name": "Yahoo!ニュース",
       "count": 1
     },
     {
@@ -205,10 +209,6 @@
     {
       "name": "日本経済新聞",
       "count": 1
-    },
-    {
-      "name": "EAA FPS",
-      "count": 1
     }
   ],
   "topics": [
@@ -220,7 +220,7 @@
       "image": "https://www.gamebusiness.jp/imgs/ogp_f/208951.jpg",
       "leadSource": "GameBusiness.jp",
       "publishedAt": "2026-12-11T11:45:03.000Z",
-      "sourceCount": 8,
+      "sourceCount": 9,
       "articleCount": 12,
       "categories": [
         "new",
@@ -254,10 +254,10 @@
           "isPR": false
         },
         {
-          "title": "『モンハンワイルズ：アセンダンス』ベータテスト参加ページ公開！14時からの開始に備えよう",
-          "url": "https://www.inside-games.jp/article/2026/12/11/192498.html",
-          "source": "インサイド",
-          "publishedAt": "2026-12-11T03:50:02.000Z",
+          "title": "『モンハンワイルズ：アセンダンス』ベータテスト参加ページ公開！14時からの開始に備えよう（Game Spark）",
+          "url": "https://news.yahoo.co.jp/articles/d5845b0dacd0278d98a8d059f2efa954fd3245a5",
+          "source": "Yahoo!ニュース",
+          "publishedAt": "2026-12-11T03:27:37.000Z",
           "isPR": false
         },
         {
@@ -522,7 +522,7 @@
       "id": "378ea305fb81",
       "title": "「モンスターハンター」グッズコーナーの装飾を更新！",
       "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1xcHRKeXA2X2dWQXVOWjRtRzl4aVVMNG12TEN1TWczY29LUG81aTZhZEFrN1M0d2w2eDZ6YkxEZGc2TkZPX1VFMGMtcXRkU3RyTjBrbW45ZW96QXpkSFR2aTdsM0hIbTlkM0JBOFNOdGlhVnAtUWc?oc=5",
+      "url": "http://www.excite.co.jp/news/article/Prtimes_2026-12-11-13450-6214/",
       "image": "https://media.image.infoseek.co.jp/isnews/pc/img/noimage_203x120_busi-econ-1.0.png",
       "leadSource": "Excite エキサイト",
       "publishedAt": "2026-12-11T08:45:00.000Z",
@@ -576,12 +576,12 @@
     }
   ],
   "churn": {
-    "previousAt": "2026-12-11T15:00:20.647Z",
-    "previousCount": 49,
-    "newCount": 2
+    "previousAt": "2026-12-11T15:30:18.328Z",
+    "previousCount": 51,
+    "newCount": 0
   },
   "updateGapMin": 30,
-  "nextUpdateAt": "2026-12-11T16:00:18.328Z",
+  "nextUpdateAt": "2026-12-11T16:30:14.887Z",
   "items": [
     {
       "id": "5ffebb0ec647",
@@ -779,7 +779,7 @@
       "source": "ワイルズ公式（Steam）",
       "summary": "Following the release of new game footage for Monster Hunter Wilds: Ascendance, releasing 2027, we have also announced that the Open Beta Test will be live lat…",
       "publishedAt": "2026-12-11T09:20:54.000Z",
-      "image": "https://clan.fastly.steamstatic.com/images/44795648/ef8725c1cb233dce4f7c66af9e71ff406a84d270.png",
+      "image": "https://clan.akamai.steamstatic.com/images/44795648/ef8725c1cb233dce4f7c66af9e71ff406a84d270.png",
       "categories": [
         "other"
       ],
@@ -814,7 +814,7 @@
     {
       "id": "378ea305fb81",
       "title": "「モンスターハンター」グッズコーナーの装飾を更新！",
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1xcHRKeXA2X2dWQXVOWjRtRzl4aVVMNG12TEN1TWczY29LUG81aTZhZEFrN1M0d2w2eDZ6YkxEZGc2TkZPX1VFMGMtcXRkU3RyTjBrbW45ZW96QXpkSFR2aTdsM0hIbTlkM0JBOFNOdGlhVnAtUWc?oc=5",
+      "url": "http://www.excite.co.jp/news/article/Prtimes_2026-12-11-13450-6214/",
       "host": "excite.co.jp",
       "source": "Excite エキサイト",
       "summary": "",
@@ -826,7 +826,7 @@
       "series": [],
       "isOfficial": false,
       "isPR": false,
-      "viaGoogle": true,
+      "viaGoogle": false,
       "sourceKind": "news",
       "isNew": false
     },
@@ -1036,13 +1036,13 @@
     },
     {
       "id": "bf862000ac5c",
-      "title": "『モンハンワイルズ：アセンダンス』ベータテスト参加ページ公開！14時からの開始に備えよう",
-      "url": "https://www.inside-games.jp/article/2026/12/11/192498.html",
-      "host": "inside-games.jp",
-      "source": "インサイド",
+      "title": "『モンハンワイルズ：アセンダンス』ベータテスト参加ページ公開！14時からの開始に備えよう（Game Spark）",
+      "url": "https://news.yahoo.co.jp/articles/d5845b0dacd0278d98a8d059f2efa954fd3245a5",
+      "host": "news.yahoo.co.jp",
+      "source": "Yahoo!ニュース",
       "summary": "",
-      "publishedAt": "2026-12-11T03:50:02.000Z",
-      "image": "https://www.inside-games.jp/imgs/rss/1819300.jpg",
+      "publishedAt": "2026-12-11T03:27:37.000Z",
+      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261211-00000048-gamespav-000-1-view.jpg?exp=10800",
       "categories": [
         "new"
       ],
@@ -1208,7 +1208,7 @@
       "source": "게임메카",
       "summary": "",
       "publishedAt": "2026-12-11T00:54:58.000Z",
-      "image": "",
+      "image": "https://cdn.gamemeca.com/g17/images/common/meca_logo_sns.gif",
       "categories": [
         "new"
       ],
@@ -1526,7 +1526,7 @@
       "isPR": true,
       "viaGoogle": false,
       "sourceKind": "news",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "794e0645ddac",
@@ -1541,27 +1541,6 @@
         "other"
       ],
       "series": [],
-      "isOfficial": false,
-      "isPR": false,
-      "viaGoogle": false,
-      "sourceKind": "news",
-      "isNew": false
-    },
-    {
-      "id": "3398189d6b27",
-      "title": "新型PS Portal プレーヤー発売、PS Plus プレミアム1ヶ月付きで39,980円：モンハンワイルズ80%オフクーポンも",
-      "url": "https://fpsjp.net/archives/592751",
-      "host": "fpsjp.net",
-      "source": "EAA FPS",
-      "summary": "",
-      "publishedAt": "2026-12-10T01:00:02.000Z",
-      "image": "https://i0.wp.com/fpsjp.net/wp-content/uploads/2026/12/eye-592751-e.jpg",
-      "categories": [
-        "other"
-      ],
-      "series": [
-        "wilds"
-      ],
       "isOfficial": false,
       "isPR": false,
       "viaGoogle": false,
@@ -1605,29 +1584,6 @@
       "viaGoogle": false,
       "sourceKind": "news",
       "isNew": false
-    },
-    {
-      "id": "140270f3e2c8",
-      "title": "『モンハンワイルズ』『モンハンライズ』『モンハンワールド』をセット（3510円）で買うと『モンハンワイルズ』だけ（3742円）を買うより安くなるSteamセールが開催中。過去2作が無料より安く買える",
-      "url": "https://www.famitsu.com/article/images/202612/96337/954374",
-      "host": "famitsu.com",
-      "source": "ファミ通",
-      "summary": "",
-      "publishedAt": "2026-12-09T11:34:00.000Z",
-      "image": "https://cimg.kgl-systems.io/camion/files/famitsu/96337/a9b6f3d7ddc3ca938242dbafd6a5cb5b5.jpg?x=1280",
-      "categories": [
-        "sale"
-      ],
-      "series": [
-        "wilds",
-        "rise",
-        "world"
-      ],
-      "isOfficial": false,
-      "isPR": false,
-      "viaGoogle": false,
-      "sourceKind": "news",
-      "isNew": true
     }
   ]
 }
