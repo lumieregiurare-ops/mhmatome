@@ -1,18 +1,18 @@
 {
-  "updatedAt": "2026-12-11T17:30:24.995Z",
+  "updatedAt": "2026-12-11T18:00:17.115Z",
   "site": {
     "title": "モンハン速報",
     "tagline": "モンスターハンター関連のニュースを、あちこちから集めてまとめています。",
     "url": "https://mhmatome.gamelab.website/",
     "contactUrl": "https://docs.google.com/forms/d/e/1FAIpQLSesWyhmZ6sRS_ve-c3X2KqF_wC5PK2TgwgQbTKmnQltSlg5Jw/viewform"
   },
-  "total": 77,
+  "total": 51,
   "todayCount": 0,
   "categories": [
     {
       "id": "new",
       "label": "新作・発表",
-      "count": 26
+      "count": 24
     },
     {
       "id": "update",
@@ -42,7 +42,7 @@
     {
       "id": "guide",
       "label": "攻略・データ",
-      "count": 13
+      "count": 0
     },
     {
       "id": "sale",
@@ -57,19 +57,19 @@
     {
       "id": "sales",
       "label": "売上・記録",
-      "count": 2
+      "count": 1
     },
     {
       "id": "other",
       "label": "その他",
-      "count": 31
+      "count": 21
     }
   ],
   "series": [
     {
       "id": "wilds",
       "label": "ワイルズ",
-      "count": 51
+      "count": 36
     },
     {
       "id": "rise",
@@ -94,21 +94,17 @@
     {
       "id": "outlanders",
       "label": "アウトランダーズ",
-      "count": 12
+      "count": 0
     }
   ],
   "sources": [
     {
-      "name": "GameWith",
-      "count": 28
-    },
-    {
       "name": "ファミ通",
-      "count": 5
+      "count": 6
     },
     {
       "name": "Howl.Link",
-      "count": 5
+      "count": 6
     },
     {
       "name": "電ファミニコゲーマー",
@@ -128,10 +124,14 @@
     },
     {
       "name": "PR TIMES",
-      "count": 3
+      "count": 2
     },
     {
       "name": "AppBank",
+      "count": 2
+    },
+    {
+      "name": "インサイド",
       "count": 2
     },
     {
@@ -144,10 +144,6 @@
     },
     {
       "name": "Excite エキサイト",
-      "count": 1
-    },
-    {
-      "name": "4Gamer.net",
       "count": 1
     },
     {
@@ -187,6 +183,10 @@
       "count": 1
     },
     {
+      "name": "4Gamer.net",
+      "count": 1
+    },
+    {
       "name": "Game*Spark",
       "count": 1
     },
@@ -200,10 +200,6 @@
     },
     {
       "name": "GAME Watch",
-      "count": 1
-    },
-    {
-      "name": "インサイド",
       "count": 1
     },
     {
@@ -221,15 +217,15 @@
   ],
   "topics": [
     {
-      "id": "596b54605b9a",
-      "title": "『モンハンワイルズ：アセンダンス』ベータテスト参加ページ公開！ 4枚目の写真・画像",
+      "id": "c949c171b192",
+      "title": "『モンハンワイルズ：アセンダンス』ベータテスト参加ページ公開！ 1枚目の写真・画像",
       "summary": "",
-      "url": "https://www.gamebusiness.jp/article/img/2026/12/11/29113/208954.html",
-      "image": "https://www.gamebusiness.jp/imgs/ogp_f/208954.jpg",
+      "url": "https://www.gamebusiness.jp/article/img/2026/12/11/29113/208951.html",
+      "image": "https://www.gamebusiness.jp/imgs/ogp_f/208951.jpg",
       "leadSource": "GameBusiness.jp",
       "publishedAt": "2026-12-11T11:45:03.000Z",
-      "sourceCount": 9,
-      "articleCount": 12,
+      "sourceCount": 10,
+      "articleCount": 13,
       "categories": [
         "new",
         "other"
@@ -241,8 +237,8 @@
       ],
       "articles": [
         {
-          "title": "『モンハンワイルズ：アセンダンス』ベータテスト参加ページ公開！ 1枚目の写真・画像",
-          "url": "https://www.gamebusiness.jp/article/img/2026/12/11/29113/208951.html",
+          "title": "『モンハンワイルズ：アセンダンス』ベータテスト参加ページ公開！ 4枚目の写真・画像",
+          "url": "https://www.gamebusiness.jp/article/img/2026/12/11/29113/208954.html",
           "source": "GameBusiness.jp",
           "publishedAt": "2026-12-11T11:45:03.000Z",
           "isPR": false
@@ -255,6 +251,13 @@
           "isPR": false
         },
         {
+          "title": "モンハンワイルズ参加型配信！",
+          "url": "https://t.co/NxmtzZvbzt",
+          "source": "Howl.Link",
+          "publishedAt": "2026-12-11T11:27:15.000Z",
+          "isPR": false
+        },
+        {
           "title": "画像ページ[8/14] 『モンハンワイルズ アセンダンス』オープンベータテストが“本日14時”から開始へ！",
           "url": "https://news.denfaminicogamer.jp/news/261211h/attachment/sub5-3608",
           "source": "電ファミニコゲーマー",
@@ -263,7 +266,7 @@
         },
         {
           "title": "『モンハンワイルズ：アセンダンス』ベータテスト参加ページ公開！14時からの開始に備えよう（Game Spark）",
-          "url": "https://news.yahoo.co.jp/articles/d5845b0dacd0278d98a8d059f2efa954fd3245a5",
+          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5JckRSV0o2dHR0NkF5REgtdWtfM3Brb3d4OGtfN1lRUHpyckJ4Nk1NYlFSbUFTU0d2dTNrRnpEakxxME9nNGNwRngxb1Vock5hU3B3NU4zN1J6ajZOaTlJNXFVSHFwbjJjSjZqNFpxOEE3MzJPWmY2cWRPTUtSV3M?oc=5",
           "source": "Yahoo!ニュース",
           "publishedAt": "2026-12-11T03:27:37.000Z",
           "isPR": false
@@ -276,15 +279,8 @@
           "isPR": false
         },
         {
-          "title": "【アセンダンス】ベータテストの開催期間と内容【モンハンワイルズ】",
-          "url": "https://gamewith.jp/mhwilds/595251",
-          "source": "GameWith",
-          "publishedAt": "2026-12-11T01:10:53.000Z",
-          "isPR": false
-        },
-        {
           "title": "『モンハンワイルズ：アセンダンス』オープンベータテストいきなり12月11日から開始！【TGA2026】",
-          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9rSm8xb0txQy16UjE3dFRSWjVjYzlGdlQ4SEpiMDVhS1NlLUw5cjQwWEhuakRFSzNFZHYtX0IzajlnMGJVOG9QbUJOdUJpNGtqQ2JpbTlCdjlPc2M3VmRQZm9ZY1Uzdw?oc=5",
+          "url": "https://www.gamespark.jp/article/2026/12/11/175944.html",
           "source": "Game*Spark",
           "publishedAt": "2026-12-11T00:59:35.000Z",
           "isPR": false
@@ -306,8 +302,8 @@
       "image": "https://www.4gamer.net/games/013/G101399/20261211012/SS/001.jpg",
       "leadSource": "Howl.Link",
       "publishedAt": "2026-12-11T11:29:35.000Z",
-      "sourceCount": 6,
-      "articleCount": 8,
+      "sourceCount": 5,
+      "articleCount": 7,
       "categories": [
         "other",
         "new"
@@ -326,13 +322,6 @@
           "isPR": false
         },
         {
-          "title": "「モンスターハンターワイルズ：アセンダンス」のオープンβテストが本日開催決定",
-          "url": "https://www.4gamer.net/games/013/G101399/20261211012/screenshot.html?num",
-          "source": "4Gamer.net",
-          "publishedAt": "2026-12-11T07:27:47.000Z",
-          "isPR": false
-        },
-        {
           "title": "『モンハンワイルズ：アセンダンス』OBTが12月11日より開催 | スマートニュース",
           "url": "https://news.google.com/rss/articles/CBMilANBVV95cUxQY0JDRTZWN3RtWXFoSFpzajhoNEZTUEF4azZQYXl5SEh3VkdPQzZDaFZhR1VnaGNELTFhNXgwMm5XSUVWZ3dRNDNpUXFJY1hIZXB2VjJWcmZtOE5IZkJNUTE2YklwWkJZX1B6ajhkbl9lb0hLdFA0c2hEVFdLRmJqVTZKcjdlWV8temdNcENWU3F2ZHVJcTdzZ3hTWUtyYkN5c25UR0J5STc1ZlN6TjNyTVJVRzQzUHVtUV9nckJOdDNQdExKbGw3ZXpyLTRKWk52TnA1bWR0bHNGaldCa0EyQ2x4d1BXZ2ZCYjRURzE2UXdiRlpGbTZOeUlQWnI4Z0RtLXpHV2tiVGdiUkh6VnZfVmhzTmVvX3pOX1Zscnp5TVhSblQtbDNjOVJ0RmpPbWxRRlZia1FBODlnaExBZFl0c214RUtpTDFvRFNscFBNVkJETzJTNTBBa0llNEdMUFBBUWxrYzJ0M1FwU0lzQy1hcTNwdUVVWDN3RkVoaWlSeE40Y1c4SDlUU1A3b3k4ajVmb0FEag?oc=5",
           "source": "SmartNews",
@@ -340,8 +329,15 @@
           "isPR": false
         },
         {
+          "title": "「モンスターハンターワイルズ：アセンダンス」のオープンβテストが本日開催決定",
+          "url": "https://www.4gamer.net/games/013/G101399/20261211012/",
+          "source": "4Gamer.net",
+          "publishedAt": "2026-12-11T01:09:49.000Z",
+          "isPR": false
+        },
+        {
           "title": "モンスターハンターワイルズ アセンダンス、11日夜からオープンベータへ突入",
-          "url": "https://www.gamemeca.com/ja/view.php?gid",
+          "url": "https://www.gamemeca.com/ja/mv.php?gid",
           "source": "게임메카",
           "publishedAt": "2026-12-11T00:54:58.000Z",
           "isPR": false
@@ -357,13 +353,6 @@
           "title": "『モンハンワイルズ：アセンダンス』オープンβテスト開催決定！なんと本日12月11日14時から",
           "url": "https://www.inside-games.jp/article/2026/12/11/192464.html",
           "source": "インサイド",
-          "publishedAt": "2026-12-11T00:47:32.000Z",
-          "isPR": false
-        },
-        {
-          "title": "『モンハンワイルズ：アセンダンス』オープンβテスト開催決定！本日12月11日14時～12月15日13時59分まで",
-          "url": "https://news.infoseek.co.jp/article/inside_192464/",
-          "source": "Infoseek",
           "publishedAt": "2026-12-11T00:47:32.000Z",
           "isPR": false
         }
@@ -419,8 +408,8 @@
       "image": "https://leveluplogy.jp/wp-content/uploads/2026/12/main_R-50.jpg",
       "leadSource": "LevelUp Logy",
       "publishedAt": "2026-12-11T06:07:02.000Z",
-      "sourceCount": 4,
-      "articleCount": 4,
+      "sourceCount": 3,
+      "articleCount": 3,
       "categories": [
         "new"
       ],
@@ -443,13 +432,6 @@
           "source": "PR TIMES",
           "publishedAt": "2026-12-11T05:00:00.000Z",
           "isPR": true
-        },
-        {
-          "title": "『モンスターハンターワイルズ：アセンダンス』オープンベータテストが12月11日(金)開始！新モンスターも狩猟可能",
-          "url": "https://gamewith.jp/gamedb/10569/articles/67105",
-          "source": "GameWith",
-          "publishedAt": "2026-12-11T01:38:02.000Z",
-          "isPR": false
         }
       ]
     },
@@ -457,8 +439,8 @@
       "id": "acea7a00cca1",
       "title": "『モンスターハンター』の「ハンターの指輪」にシルバー925モデル登場！ 12月10日から予約開始",
       "summary": "",
-      "url": "https://www.appbank.net/2026/12/10/iphone-news/3197789.php",
-      "image": "https://www.appbank.net/wp-content/uploads/2026/12/20261210_132823_268_01.webp",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE83N1h3b3k3R0ZhbXE4MWpJQnVKYXhtN00tbEtnT0Q2Zk5lNXJyUWdRejZ0cWVfMzlIQmNYZlVReVdqR1g1ckZRTnZtQzRmZk1jbkhSRUFoN1NXVzZzQUs4SjBJSVZLUWc5ZlE?oc=5",
+      "image": "https://prcdn.freetls.fastly.net/release_image/37605/1048/37605-1048-e2243f731954f27fb5072762c39708ec-1200x628.jpg?format=jpeg&auto=webp&fit=bounds&width=2400&height=1260",
       "leadSource": "AppBank",
       "publishedAt": "2026-12-10T09:35:34.000Z",
       "sourceCount": 3,
@@ -545,7 +527,7 @@
       "title": "「モンスターハンター」グッズコーナーの装飾を更新！",
       "summary": "",
       "url": "http://www.excite.co.jp/news/article/Prtimes_2026-12-11-13450-6214/",
-      "image": "https://s.eximg.jp/exnews/feed/Prtimes/c4/Prtimes_2026-12-11-13450-6214/Prtimes_2026-12-11-13450-6214_1.png",
+      "image": "https://media.image.infoseek.co.jp/isnews/pc/img/noimage_203x120_busi-econ-1.0.png",
       "leadSource": "Excite エキサイト",
       "publishedAt": "2026-12-11T08:45:00.000Z",
       "sourceCount": 2,
@@ -588,22 +570,22 @@
       ],
       "articles": [
         {
-          "title": "韓国で大人気の「キャッチ！ティニピン」が『モンスターハンター』のアイルーと夢のコラボレーション",
-          "url": "https://prtimes.jp/main/html/rd/p/000000012.000148143.html",
-          "source": "PR TIMES",
-          "publishedAt": "2026-12-10T08:00:02.000Z",
-          "isPR": true
+          "title": "韓国で大人気の「キャッチ！ティニピン」が『モンスターハンター』のアイルーと夢のコラボレーション｜Infoseekニュース",
+          "url": "https://news.infoseek.co.jp/article/prtimes_000000012_000148143/",
+          "source": "Infoseek",
+          "publishedAt": "2026-12-10T08:00:00.000Z",
+          "isPR": false
         }
       ]
     }
   ],
   "churn": {
-    "previousAt": "2026-12-11T17:00:18.425Z",
-    "previousCount": 51,
-    "newCount": 28
+    "previousAt": "2026-12-11T17:30:24.995Z",
+    "previousCount": 77,
+    "newCount": 2
   },
   "updateGapMin": 30,
-  "nextUpdateAt": "2026-12-11T18:00:24.995Z",
+  "nextUpdateAt": "2026-12-11T18:30:17.115Z",
   "items": [
     {
       "id": "e2bf7860ebd7",
@@ -623,279 +605,6 @@
       "viaGoogle": false,
       "sourceKind": "news",
       "isNew": false
-    },
-    {
-      "id": "140b6b8decfd",
-      "title": "【アウトランダーズ】クレスの評価とおすすめ最強装備・編成【モンハンアウトランダーズ】",
-      "url": "https://gamewith.jp/mhoutlanders/577459",
-      "host": "gamewith.jp",
-      "source": "GameWith",
-      "summary": "",
-      "publishedAt": "2026-12-11T13:47:11.000Z",
-      "image": "https://img.gamewith.jp/article/thumbnail/rectangle/577459.png?date=1790214418",
-      "categories": [
-        "guide"
-      ],
-      "series": [
-        "outlanders"
-      ],
-      "isOfficial": false,
-      "isPR": false,
-      "viaGoogle": false,
-      "sourceKind": "news",
-      "isNew": true
-    },
-    {
-      "id": "d605748fb698",
-      "title": "【アセンダンス】ブーストブレイサーのアクション一覧【モンハンワイルズ】",
-      "url": "https://gamewith.jp/mhwilds/574841",
-      "host": "gamewith.jp",
-      "source": "GameWith",
-      "summary": "",
-      "publishedAt": "2026-12-11T13:14:48.000Z",
-      "image": "https://img.gamewith.jp/article/thumbnail/rectangle/574841.png?date=1789771579",
-      "categories": [
-        "other"
-      ],
-      "series": [
-        "wilds"
-      ],
-      "isOfficial": false,
-      "isPR": false,
-      "viaGoogle": false,
-      "sourceKind": "news",
-      "isNew": true
-    },
-    {
-      "id": "40bccce677c8",
-      "title": "【アセンダンス】大剣の操作と新要素・ブーストアクション【モンハンワイルズ】",
-      "url": "https://gamewith.jp/mhwilds/485475",
-      "host": "gamewith.jp",
-      "source": "GameWith",
-      "summary": "",
-      "publishedAt": "2026-12-11T12:57:09.000Z",
-      "image": "https://img.gamewith.jp/article/thumbnail/rectangle/485475.png?date=1789753003",
-      "categories": [
-        "other"
-      ],
-      "series": [
-        "wilds"
-      ],
-      "isOfficial": false,
-      "isPR": false,
-      "viaGoogle": false,
-      "sourceKind": "news",
-      "isNew": true
-    },
-    {
-      "id": "488c58093be3",
-      "title": "【アセンダンス】ガンランスの操作と新要素・ブーストアクション【モンハンワイルズ】",
-      "url": "https://gamewith.jp/mhwilds/577811",
-      "host": "gamewith.jp",
-      "source": "GameWith",
-      "summary": "",
-      "publishedAt": "2026-12-11T12:56:08.000Z",
-      "image": "https://img.gamewith.jp/article/thumbnail/rectangle/577811.png?date=1789764143",
-      "categories": [
-        "other"
-      ],
-      "series": [
-        "wilds"
-      ],
-      "isOfficial": false,
-      "isPR": false,
-      "viaGoogle": false,
-      "sourceKind": "news",
-      "isNew": true
-    },
-    {
-      "id": "0b68bd1287fd",
-      "title": "【アセンダンス】片手剣の操作と新要素・ブーストアクション【モンハンワイルズ】",
-      "url": "https://gamewith.jp/mhwilds/577790",
-      "host": "gamewith.jp",
-      "source": "GameWith",
-      "summary": "",
-      "publishedAt": "2026-12-11T12:55:15.000Z",
-      "image": "https://img.gamewith.jp/article/thumbnail/rectangle/577790.png?date=1789746410",
-      "categories": [
-        "other"
-      ],
-      "series": [
-        "wilds"
-      ],
-      "isOfficial": false,
-      "isPR": false,
-      "viaGoogle": false,
-      "sourceKind": "news",
-      "isNew": true
-    },
-    {
-      "id": "4cd467a24cc4",
-      "title": "【アセンダンス】双剣の操作と新要素・ブーストアクション【モンハンワイルズ】",
-      "url": "https://gamewith.jp/mhwilds/577734",
-      "host": "gamewith.jp",
-      "source": "GameWith",
-      "summary": "",
-      "publishedAt": "2026-12-11T12:54:08.000Z",
-      "image": "https://img.gamewith.jp/article/thumbnail/rectangle/577734.png?date=1789765976",
-      "categories": [
-        "other"
-      ],
-      "series": [
-        "wilds"
-      ],
-      "isOfficial": false,
-      "isPR": false,
-      "viaGoogle": false,
-      "sourceKind": "news",
-      "isNew": true
-    },
-    {
-      "id": "3c93af39972d",
-      "title": "【アウトランダーズ】ミドリの評価とおすすめ最強装備・編成【モンハンアウトランダーズ】",
-      "url": "https://gamewith.jp/mhoutlanders/577465",
-      "host": "gamewith.jp",
-      "source": "GameWith",
-      "summary": "",
-      "publishedAt": "2026-12-11T12:51:28.000Z",
-      "image": "https://img.gamewith.jp/article/thumbnail/rectangle/577465.png?date=1790214699",
-      "categories": [
-        "guide"
-      ],
-      "series": [
-        "outlanders"
-      ],
-      "isOfficial": false,
-      "isPR": false,
-      "viaGoogle": false,
-      "sourceKind": "news",
-      "isNew": true
-    },
-    {
-      "id": "faf564835115",
-      "title": "【アセンダンス】弓の操作と新要素・ブーストアクション【モンハンワイルズ】",
-      "url": "https://gamewith.jp/mhwilds/484164",
-      "host": "gamewith.jp",
-      "source": "GameWith",
-      "summary": "",
-      "publishedAt": "2026-12-11T12:50:34.000Z",
-      "image": "https://img.gamewith.jp/article/thumbnail/rectangle/484164.png?date=1789759793",
-      "categories": [
-        "other"
-      ],
-      "series": [
-        "wilds"
-      ],
-      "isOfficial": false,
-      "isPR": false,
-      "viaGoogle": false,
-      "sourceKind": "news",
-      "isNew": true
-    },
-    {
-      "id": "32957bedf320",
-      "title": "【アウトランダーズ】エンショウの評価とおすすめ最強装備・編成【モンハンアウトランダーズ】",
-      "url": "https://gamewith.jp/mhoutlanders/577460",
-      "host": "gamewith.jp",
-      "source": "GameWith",
-      "summary": "",
-      "publishedAt": "2026-12-11T12:50:28.000Z",
-      "image": "https://img.gamewith.jp/article/thumbnail/rectangle/577460.png?date=1790214483",
-      "categories": [
-        "guide"
-      ],
-      "series": [
-        "outlanders"
-      ],
-      "isOfficial": false,
-      "isPR": false,
-      "viaGoogle": false,
-      "sourceKind": "news",
-      "isNew": true
-    },
-    {
-      "id": "d9fbb3c40c67",
-      "title": "【アセンダンス】ライトボウガンの操作と新要素・ブーストアクション【モンハンワイルズ】",
-      "url": "https://gamewith.jp/mhwilds/485557",
-      "host": "gamewith.jp",
-      "source": "GameWith",
-      "summary": "",
-      "publishedAt": "2026-12-11T12:49:57.000Z",
-      "image": "https://img.gamewith.jp/article/thumbnail/rectangle/485557.png?date=1789745892",
-      "categories": [
-        "other"
-      ],
-      "series": [
-        "wilds"
-      ],
-      "isOfficial": false,
-      "isPR": false,
-      "viaGoogle": false,
-      "sourceKind": "news",
-      "isNew": true
-    },
-    {
-      "id": "8a832092d96a",
-      "title": "【アセンダンス】ヘビィボウガンの操作と新要素・ブーストアクション【モンハンワイルズ】",
-      "url": "https://gamewith.jp/mhwilds/483978",
-      "host": "gamewith.jp",
-      "source": "GameWith",
-      "summary": "",
-      "publishedAt": "2026-12-11T12:49:37.000Z",
-      "image": "https://img.gamewith.jp/article/thumbnail/rectangle/483978.png?date=1789766295",
-      "categories": [
-        "other"
-      ],
-      "series": [
-        "wilds"
-      ],
-      "isOfficial": false,
-      "isPR": false,
-      "viaGoogle": false,
-      "sourceKind": "news",
-      "isNew": true
-    },
-    {
-      "id": "188cd518008b",
-      "title": "【アウトランダーズ】ガチャおすすめと一覧│引くべきガチャ【モンハンアウトランダーズ】",
-      "url": "https://gamewith.jp/mhoutlanders/531924",
-      "host": "gamewith.jp",
-      "source": "GameWith",
-      "summary": "",
-      "publishedAt": "2026-12-11T12:27:14.000Z",
-      "image": "https://img.gamewith.jp/article/thumbnail/rectangle/531924.png?date=1793225649",
-      "categories": [
-        "guide"
-      ],
-      "series": [
-        "outlanders"
-      ],
-      "isOfficial": false,
-      "isPR": false,
-      "viaGoogle": false,
-      "sourceKind": "news",
-      "isNew": true
-    },
-    {
-      "id": "c2e889543125",
-      "title": "【アウトランダーズ】絵装の厳選方法とおすすめ効果【モンハンアウトランダーズ】",
-      "url": "https://gamewith.jp/mhoutlanders/575851",
-      "host": "gamewith.jp",
-      "source": "GameWith",
-      "summary": "",
-      "publishedAt": "2026-12-11T12:14:07.000Z",
-      "image": "https://img.gamewith.jp/article/thumbnail/rectangle/575851.png?date=1789454673",
-      "categories": [
-        "guide"
-      ],
-      "series": [
-        "outlanders"
-      ],
-      "isOfficial": false,
-      "isPR": false,
-      "viaGoogle": false,
-      "sourceKind": "news",
-      "isNew": true
     },
     {
       "id": "5ffebb0ec647",
@@ -919,14 +628,14 @@
       "isNew": false
     },
     {
-      "id": "596b54605b9a",
-      "title": "『モンハンワイルズ：アセンダンス』ベータテスト参加ページ公開！ 4枚目の写真・画像",
-      "url": "https://www.gamebusiness.jp/article/img/2026/12/11/29113/208954.html",
+      "id": "c949c171b192",
+      "title": "『モンハンワイルズ：アセンダンス』ベータテスト参加ページ公開！ 1枚目の写真・画像",
+      "url": "https://www.gamebusiness.jp/article/img/2026/12/11/29113/208951.html",
       "host": "gamebusiness.jp",
       "source": "GameBusiness.jp",
       "summary": "",
       "publishedAt": "2026-12-11T11:45:03.000Z",
-      "image": "https://www.gamebusiness.jp/imgs/ogp_f/208954.jpg",
+      "image": "https://www.gamebusiness.jp/imgs/ogp_f/208951.jpg",
       "categories": [
         "new"
       ],
@@ -940,14 +649,14 @@
       "isNew": false
     },
     {
-      "id": "c949c171b192",
-      "title": "『モンハンワイルズ：アセンダンス』ベータテスト参加ページ公開！ 1枚目の写真・画像",
-      "url": "https://www.gamebusiness.jp/article/img/2026/12/11/29113/208951.html",
+      "id": "596b54605b9a",
+      "title": "『モンハンワイルズ：アセンダンス』ベータテスト参加ページ公開！ 4枚目の写真・画像",
+      "url": "https://www.gamebusiness.jp/article/img/2026/12/11/29113/208954.html",
       "host": "gamebusiness.jp",
       "source": "GameBusiness.jp",
       "summary": "",
       "publishedAt": "2026-12-11T11:45:03.000Z",
-      "image": "https://www.gamebusiness.jp/imgs/ogp_f/208951.jpg",
+      "image": "https://www.gamebusiness.jp/imgs/ogp_f/208954.jpg",
       "categories": [
         "new"
       ],
@@ -982,48 +691,6 @@
       "isNew": false
     },
     {
-      "id": "6c4e5a753c9e",
-      "title": "【アセンダンス】アラケータの攻略と立ち回り【モンハンワイルズ】",
-      "url": "https://gamewith.jp/mhwilds/575038",
-      "host": "gamewith.jp",
-      "source": "GameWith",
-      "summary": "",
-      "publishedAt": "2026-12-11T11:44:37.000Z",
-      "image": "https://img.gamewith.jp/article/thumbnail/rectangle/575038.png?date=1789770323",
-      "categories": [
-        "guide"
-      ],
-      "series": [
-        "wilds"
-      ],
-      "isOfficial": false,
-      "isPR": false,
-      "viaGoogle": false,
-      "sourceKind": "news",
-      "isNew": true
-    },
-    {
-      "id": "b7e7b3e1b618",
-      "title": "【アウトランダーズ】ヘイズの評価とおすすめ最強装備・編成【モンハンアウトランダーズ】",
-      "url": "https://gamewith.jp/mhoutlanders/583505",
-      "host": "gamewith.jp",
-      "source": "GameWith",
-      "summary": "",
-      "publishedAt": "2026-12-11T11:43:08.000Z",
-      "image": "https://img.gamewith.jp/article/thumbnail/rectangle/583505.png?date=1792581250",
-      "categories": [
-        "guide"
-      ],
-      "series": [
-        "outlanders"
-      ],
-      "isOfficial": false,
-      "isPR": false,
-      "viaGoogle": false,
-      "sourceKind": "news",
-      "isNew": true
-    },
-    {
       "id": "0372d7316c46",
       "title": "【10秒ショート】テオテスカトルのスーパーノヴァに気を付けて【まさかの二連続】【アセンダンス】【モンハンワイルズ】【mhwilds】【新人Vtuber】【勝てなかった！】【古龍】【OBT】 - YouTube",
       "url": "https://t.co/6u7SzqtFwz",
@@ -1044,6 +711,27 @@
       "viaGoogle": false,
       "sourceKind": "news",
       "isNew": false
+    },
+    {
+      "id": "019e6774fa75",
+      "title": "モンハンワイルズ参加型配信！",
+      "url": "https://t.co/NxmtzZvbzt",
+      "host": "t.co",
+      "source": "Howl.Link",
+      "summary": "",
+      "publishedAt": "2026-12-11T11:27:15.000Z",
+      "image": "",
+      "categories": [
+        "other"
+      ],
+      "series": [
+        "wilds"
+      ],
+      "isOfficial": false,
+      "isPR": false,
+      "viaGoogle": false,
+      "sourceKind": "news",
+      "isNew": true
     },
     {
       "id": "de66c3cde430",
@@ -1067,132 +755,6 @@
       "isNew": false
     },
     {
-      "id": "c5a9ba790304",
-      "title": "【アウトランダーズ】ブリックスの評価とおすすめ最強装備・編成【モンハンアウトランダーズ】",
-      "url": "https://gamewith.jp/mhoutlanders/577456",
-      "host": "gamewith.jp",
-      "source": "GameWith",
-      "summary": "",
-      "publishedAt": "2026-12-11T11:08:05.000Z",
-      "image": "https://img.gamewith.jp/article/thumbnail/rectangle/577456.png?date=1790214292",
-      "categories": [
-        "guide"
-      ],
-      "series": [
-        "outlanders"
-      ],
-      "isOfficial": false,
-      "isPR": false,
-      "viaGoogle": false,
-      "sourceKind": "news",
-      "isNew": true
-    },
-    {
-      "id": "96ad33f4b221",
-      "title": "【アセンダンス】テオテスカトルの攻略と立ち回り【モンハンワイルズ】",
-      "url": "https://gamewith.jp/mhwilds/577281",
-      "host": "gamewith.jp",
-      "source": "GameWith",
-      "summary": "",
-      "publishedAt": "2026-12-11T10:53:18.000Z",
-      "image": "https://img.gamewith.jp/article/thumbnail/rectangle/577281.png?date=1789571405",
-      "categories": [
-        "guide"
-      ],
-      "series": [
-        "wilds"
-      ],
-      "isOfficial": false,
-      "isPR": false,
-      "viaGoogle": false,
-      "sourceKind": "news",
-      "isNew": true
-    },
-    {
-      "id": "4d8236f8bea1",
-      "title": "【アウトランダーズ】リセマラ当たりランキング【モンハンアウトランダーズ】",
-      "url": "https://gamewith.jp/mhoutlanders/531925",
-      "host": "gamewith.jp",
-      "source": "GameWith",
-      "summary": "",
-      "publishedAt": "2026-12-11T10:38:11.000Z",
-      "image": "https://img.gamewith.jp/article/thumbnail/rectangle/531925.png?date=1793082273",
-      "categories": [
-        "sales"
-      ],
-      "series": [
-        "outlanders"
-      ],
-      "isOfficial": false,
-      "isPR": false,
-      "viaGoogle": false,
-      "sourceKind": "news",
-      "isNew": true
-    },
-    {
-      "id": "2a17573b9861",
-      "title": "【アウトランダーズ】ペペの評価とおすすめ最強装備・編成【モンハンアウトランダーズ】",
-      "url": "https://gamewith.jp/mhoutlanders/561564",
-      "host": "gamewith.jp",
-      "source": "GameWith",
-      "summary": "",
-      "publishedAt": "2026-12-11T10:36:18.000Z",
-      "image": "https://img.gamewith.jp/article/thumbnail/rectangle/561564.png?date=1790214134",
-      "categories": [
-        "guide"
-      ],
-      "series": [
-        "outlanders"
-      ],
-      "isOfficial": false,
-      "isPR": false,
-      "viaGoogle": false,
-      "sourceKind": "news",
-      "isNew": true
-    },
-    {
-      "id": "dcc60bf853dc",
-      "title": "【アウトランダーズ】スティリアの評価とおすすめ最強装備・編成【モンハンアウトランダーズ】",
-      "url": "https://gamewith.jp/mhoutlanders/588284",
-      "host": "gamewith.jp",
-      "source": "GameWith",
-      "summary": "",
-      "publishedAt": "2026-12-11T10:36:15.000Z",
-      "image": "https://img.gamewith.jp/article/thumbnail/rectangle/588284.png?date=1795762525",
-      "categories": [
-        "guide"
-      ],
-      "series": [
-        "outlanders"
-      ],
-      "isOfficial": false,
-      "isPR": false,
-      "viaGoogle": false,
-      "sourceKind": "news",
-      "isNew": true
-    },
-    {
-      "id": "46ab930cbc6c",
-      "title": "【アセンダンス】登場モンスター一覧【モンハンワイルズ】",
-      "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE02Ul9YZEd1YXRJcmpydFNuZkN3SHRiZVJQV0M4aVc0QkVjTmx2QmRHYnVIVGpNb1lZLXFLdGxNX0M0eGNpY0RRTkJB?oc=5",
-      "host": "gamewith.jp",
-      "source": "GameWith",
-      "summary": "",
-      "publishedAt": "2026-12-11T10:31:40.000Z",
-      "image": "",
-      "categories": [
-        "other"
-      ],
-      "series": [
-        "wilds"
-      ],
-      "isOfficial": false,
-      "isPR": false,
-      "viaGoogle": true,
-      "sourceKind": "news",
-      "isNew": true
-    },
-    {
       "id": "e141956e25a8",
       "title": "【モンハンワイルズ】#2 アセンダンスOBT！みんなでひと狩り行こう！初心者ハンター【女性Vtuber:白苺にぎる】【モンスターハンターワイルズアセンダンス】 #モンハンワイルズ #mhwa",
       "url": "https://t.co/ZshIlmRK3a",
@@ -1213,27 +775,6 @@
       "viaGoogle": false,
       "sourceKind": "news",
       "isNew": false
-    },
-    {
-      "id": "648aa62e18c5",
-      "title": "【アウトランダーズ】ルガ・エアルダの弱点と攻略【モンハンアウトランダーズ】",
-      "url": "https://gamewith.jp/mhoutlanders/586566",
-      "host": "gamewith.jp",
-      "source": "GameWith",
-      "summary": "",
-      "publishedAt": "2026-12-11T10:07:51.000Z",
-      "image": "https://img.gamewith.jp/article/thumbnail/rectangle/586566.png?date=1793781037",
-      "categories": [
-        "guide"
-      ],
-      "series": [
-        "outlanders"
-      ],
-      "isOfficial": false,
-      "isPR": false,
-      "viaGoogle": false,
-      "sourceKind": "news",
-      "isNew": true
     },
     {
       "id": "4b24846888eb",
@@ -1277,27 +818,6 @@
       "isNew": false
     },
     {
-      "id": "27c9fc4d4dbe",
-      "title": "【アウトランダーズ】フィーヤの評価とおすすめ最強装備・編成【モンハンアウトランダーズ】",
-      "url": "https://gamewith.jp/mhoutlanders/586524",
-      "host": "gamewith.jp",
-      "source": "GameWith",
-      "summary": "",
-      "publishedAt": "2026-12-11T09:03:12.000Z",
-      "image": "https://img.gamewith.jp/article/thumbnail/rectangle/586524.png?date=1795762138",
-      "categories": [
-        "guide"
-      ],
-      "series": [
-        "outlanders"
-      ],
-      "isOfficial": false,
-      "isPR": false,
-      "viaGoogle": false,
-      "sourceKind": "news",
-      "isNew": true
-    },
-    {
       "id": "11c1f3e644fc",
       "title": "2026年11月のPS Storeダウンロードランキングを公開。PS5は「グランド・セフト・オートVI」，PS4は「MONSTER HUNTER: WORLD」が1位",
       "url": "https://www.4gamer.net/games/085/G008540/20261211078/",
@@ -1324,7 +844,7 @@
       "source": "Excite エキサイト",
       "summary": "",
       "publishedAt": "2026-12-11T08:45:00.000Z",
-      "image": "https://s.eximg.jp/exnews/feed/Prtimes/c4/Prtimes_2026-12-11-13450-6214/Prtimes_2026-12-11-13450-6214_1.png",
+      "image": "",
       "categories": [
         "goods"
       ],
@@ -1334,27 +854,6 @@
       "viaGoogle": false,
       "sourceKind": "news",
       "isNew": false
-    },
-    {
-      "id": "8511963a30d5",
-      "title": "【アセンダンス】チャアクの操作と新要素・ブーストアクション【モンハンワイルズ】",
-      "url": "https://gamewith.jp/mhwilds/485556",
-      "host": "gamewith.jp",
-      "source": "GameWith",
-      "summary": "",
-      "publishedAt": "2026-12-11T08:15:29.000Z",
-      "image": "https://img.gamewith.jp/article/thumbnail/rectangle/485556.png?date=1789754685",
-      "categories": [
-        "other"
-      ],
-      "series": [
-        "wilds"
-      ],
-      "isOfficial": false,
-      "isPR": false,
-      "viaGoogle": false,
-      "sourceKind": "news",
-      "isNew": true
     },
     {
       "id": "f9e3d5116916",
@@ -1369,27 +868,6 @@
         "goods"
       ],
       "series": [],
-      "isOfficial": false,
-      "isPR": false,
-      "viaGoogle": false,
-      "sourceKind": "news",
-      "isNew": false
-    },
-    {
-      "id": "cdbefea61a12",
-      "title": "「モンスターハンターワイルズ：アセンダンス」のオープンβテストが本日開催決定",
-      "url": "https://www.4gamer.net/games/013/G101399/20261211012/screenshot.html?num",
-      "host": "4gamer.net",
-      "source": "4Gamer.net",
-      "summary": "",
-      "publishedAt": "2026-12-11T07:27:47.000Z",
-      "image": "https://www.4gamer.net/games/013/G101399/20261211012/SS/001.jpg",
-      "categories": [
-        "other"
-      ],
-      "series": [
-        "wilds"
-      ],
       "isOfficial": false,
       "isPR": false,
       "viaGoogle": false,
@@ -1416,27 +894,6 @@
       "viaGoogle": false,
       "sourceKind": "news",
       "isNew": false
-    },
-    {
-      "id": "d8b95bbbc335",
-      "title": "【アセンダンス】ラオシャンロンの最新情報まとめ【モンハンワイルズ】",
-      "url": "https://gamewith.jp/mhwilds/563040",
-      "host": "gamewith.jp",
-      "source": "GameWith",
-      "summary": "",
-      "publishedAt": "2026-12-11T07:03:35.000Z",
-      "image": "https://img.gamewith.jp/article/thumbnail/rectangle/563040.png?date=1789770455",
-      "categories": [
-        "other"
-      ],
-      "series": [
-        "wilds"
-      ],
-      "isOfficial": false,
-      "isPR": false,
-      "viaGoogle": false,
-      "sourceKind": "news",
-      "isNew": true
     },
     {
       "id": "ca683f623f3d",
@@ -1521,27 +978,6 @@
       "isNew": false
     },
     {
-      "id": "7f387fb2f0a7",
-      "title": "【アセンダンス】スラアクの操作と新要素・ブーストアクション【モンハンワイルズ",
-      "url": "https://gamewith.jp/mhwilds/485476",
-      "host": "gamewith.jp",
-      "source": "GameWith",
-      "summary": "",
-      "publishedAt": "2026-12-11T05:59:32.000Z",
-      "image": "https://img.gamewith.jp/article/thumbnail/rectangle/485476.png?date=1789764163",
-      "categories": [
-        "other"
-      ],
-      "series": [
-        "wilds"
-      ],
-      "isOfficial": false,
-      "isPR": false,
-      "viaGoogle": false,
-      "sourceKind": "news",
-      "isNew": true
-    },
-    {
       "id": "ac907b05a6a7",
       "title": "「モンスターハンターワイルズ：アセンダンス」の無料オープンベータテストが開始！新モンスターや新アクションを先行体験",
       "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1WWmlhVVZPQklPSF9PeGVTelhpUXhCMWRyWGY3enpFSW5kd3pKUzRDUXlzWjUyaGpFeUhMem9mT1JKNThDeEFvVWFSSGdXaTdLSTlEOXNNQldFWnBFVmJoWVkxVkRSNVpXaUNiWFpNUGsyd9IBd0FVX3lxTE42TVo1anc1MWFSYUFYaThTX0sxVEU2YlVwbVZHZ0d4blhwZ0hCRlJmcU1wRF9lU2J3azVZWFVxcTZCN0p1T0F3eUF6SU1FWGVfNzlwRGg5Sm10MjhnZlEzWXNXc3A2S1RlMHZNVXZIUWx2VVdYU2NN?oc=5",
@@ -1605,14 +1041,33 @@
       "isNew": false
     },
     {
+      "id": "782e03dd452a",
+      "title": "画像ページ (7/7) 【モンハン】『MHP』／『MHP 3rd』が発売された日。“モンハン持ち”覚えてる？ 『ポータブル』シリーズの初代と大ヒット作が誕生した【今日は何の日？】",
+      "url": "https://www.famitsu.com/article/images/202612/95120/941938",
+      "host": "famitsu.com",
+      "source": "ファミ通",
+      "summary": "",
+      "publishedAt": "2026-12-11T04:35:29.000Z",
+      "image": "https://cimg.kgl-systems.io/camion/files/famitsu/95120/ae3a8c8add5a4e57c51caaa56a9f54f2c.jpg?x=1280",
+      "categories": [
+        "other"
+      ],
+      "series": [],
+      "isOfficial": false,
+      "isPR": false,
+      "viaGoogle": false,
+      "sourceKind": "news",
+      "isNew": true
+    },
+    {
       "id": "bf862000ac5c",
       "title": "『モンハンワイルズ：アセンダンス』ベータテスト参加ページ公開！14時からの開始に備えよう（Game Spark）",
-      "url": "https://news.yahoo.co.jp/articles/d5845b0dacd0278d98a8d059f2efa954fd3245a5",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5JckRSV0o2dHR0NkF5REgtdWtfM3Brb3d4OGtfN1lRUHpyckJ4Nk1NYlFSbUFTU0d2dTNrRnpEakxxME9nNGNwRngxb1Vock5hU3B3NU4zN1J6ajZOaTlJNXFVSHFwbjJjSjZqNFpxOEE3MzJPWmY2cWRPTUtSV3M?oc=5",
       "host": "news.yahoo.co.jp",
       "source": "Yahoo!ニュース",
       "summary": "",
       "publishedAt": "2026-12-11T03:27:37.000Z",
-      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261211-00000048-gamespav-000-1-view.jpg?exp=10800",
+      "image": "",
       "categories": [
         "new"
       ],
@@ -1621,7 +1076,7 @@
       ],
       "isOfficial": false,
       "isPR": false,
-      "viaGoogle": false,
+      "viaGoogle": true,
       "sourceKind": "news",
       "isNew": false
     },
@@ -1708,16 +1163,16 @@
       "isNew": false
     },
     {
-      "id": "3b9d4f05c488",
-      "title": "『モンスターハンターワイルズ：アセンダンス』オープンベータテストが12月11日(金)開始！新モンスターも狩猟可能",
-      "url": "https://gamewith.jp/gamedb/10569/articles/67105",
-      "host": "gamewith.jp",
-      "source": "GameWith",
+      "id": "cdbefea61a12",
+      "title": "「モンスターハンターワイルズ：アセンダンス」のオープンβテストが本日開催決定",
+      "url": "https://www.4gamer.net/games/013/G101399/20261211012/",
+      "host": "4gamer.net",
+      "source": "4Gamer.net",
       "summary": "",
-      "publishedAt": "2026-12-11T01:38:02.000Z",
-      "image": "https://img.gamewith.jp/article/thumbnail/gamearticle/10569/rectangle/67105.jpg?t=1796953141",
+      "publishedAt": "2026-12-11T01:09:49.000Z",
+      "image": "https://www.4gamer.net/games/013/G101399/20261211012/SS/001.jpg",
       "categories": [
-        "new"
+        "other"
       ],
       "series": [
         "wilds"
@@ -1726,38 +1181,17 @@
       "isPR": false,
       "viaGoogle": false,
       "sourceKind": "news",
-      "isNew": true
-    },
-    {
-      "id": "794889872f1e",
-      "title": "【アセンダンス】ベータテストの開催期間と内容【モンハンワイルズ】",
-      "url": "https://gamewith.jp/mhwilds/595251",
-      "host": "gamewith.jp",
-      "source": "GameWith",
-      "summary": "",
-      "publishedAt": "2026-12-11T01:10:53.000Z",
-      "image": "https://img.gamewith.jp/article/thumbnail/rectangle/595251.png?date=1796954014",
-      "categories": [
-        "new"
-      ],
-      "series": [
-        "wilds"
-      ],
-      "isOfficial": false,
-      "isPR": false,
-      "viaGoogle": false,
-      "sourceKind": "news",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "00262528ca7a",
       "title": "『モンハンワイルズ：アセンダンス』オープンベータテストいきなり12月11日から開始！【TGA2026】",
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9rSm8xb0txQy16UjE3dFRSWjVjYzlGdlQ4SEpiMDVhS1NlLUw5cjQwWEhuakRFSzNFZHYtX0IzajlnMGJVOG9QbUJOdUJpNGtqQ2JpbTlCdjlPc2M3VmRQZm9ZY1Uzdw?oc=5",
+      "url": "https://www.gamespark.jp/article/2026/12/11/175944.html",
       "host": "gamespark.jp",
       "source": "Game*Spark",
       "summary": "",
       "publishedAt": "2026-12-11T00:59:35.000Z",
-      "image": "",
+      "image": "https://www.gamespark.jp/imgs/ogp_f/1229709.png",
       "categories": [
         "new"
       ],
@@ -1766,7 +1200,7 @@
       ],
       "isOfficial": false,
       "isPR": false,
-      "viaGoogle": true,
+      "viaGoogle": false,
       "sourceKind": "news",
       "isNew": false
     },
@@ -1794,12 +1228,12 @@
     {
       "id": "841960a5fdbe",
       "title": "モンスターハンターワイルズ アセンダンス、11日夜からオープンベータへ突入",
-      "url": "https://www.gamemeca.com/ja/view.php?gid",
+      "url": "https://www.gamemeca.com/ja/mv.php?gid",
       "host": "gamemeca.com",
       "source": "게임메카",
       "summary": "",
       "publishedAt": "2026-12-11T00:54:58.000Z",
-      "image": "https://cdn.gamemeca.com/g17/images/common/meca_logo_sns.gif",
+      "image": "",
       "categories": [
         "new"
       ],
@@ -1898,13 +1332,13 @@
     },
     {
       "id": "33220b61f96d",
-      "title": "『モンハンワイルズ：アセンダンス』オープンβテスト開催決定！本日12月11日14時～12月15日13時59分まで",
-      "url": "https://news.infoseek.co.jp/article/inside_192464/",
-      "host": "news.infoseek.co.jp",
-      "source": "Infoseek",
+      "title": "『モンハンワイルズ：アセンダンス』オープンβテスト開催決定！本日12月11日14時～12月15日13時59分まで 2枚目の写真・画像",
+      "url": "https://s.inside-games.jp/article/img/2026/12/11/192464/1819021.html",
+      "host": "s.inside-games.jp",
+      "source": "インサイド",
       "summary": "",
       "publishedAt": "2026-12-11T00:47:32.000Z",
-      "image": "https://media.image.infoseek.co.jp/isnews/photos/inside/inside_192464_0-enlarge.jpg",
+      "image": "",
       "categories": [
         "other"
       ],
@@ -2046,37 +1480,37 @@
     {
       "id": "acea7a00cca1",
       "title": "『モンスターハンター』の「ハンターの指輪」にシルバー925モデル登場！ 12月10日から予約開始",
-      "url": "https://www.appbank.net/2026/12/10/iphone-news/3197789.php",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE83N1h3b3k3R0ZhbXE4MWpJQnVKYXhtN00tbEtnT0Q2Zk5lNXJyUWdRejZ0cWVfMzlIQmNYZlVReVdqR1g1ckZRTnZtQzRmZk1jbkhSRUFoN1NXVzZzQUs4SjBJSVZLUWc5ZlE?oc=5",
       "host": "appbank.net",
       "source": "AppBank",
       "summary": "",
       "publishedAt": "2026-12-10T09:35:34.000Z",
-      "image": "https://www.appbank.net/wp-content/uploads/2026/12/20261210_132823_268_01.webp",
+      "image": "",
       "categories": [
         "new"
       ],
       "series": [],
       "isOfficial": false,
       "isPR": false,
-      "viaGoogle": false,
+      "viaGoogle": true,
       "sourceKind": "news",
       "isNew": false
     },
     {
       "id": "52e9f04d239c",
-      "title": "韓国で大人気の「キャッチ！ティニピン」が『モンスターハンター』のアイルーと夢のコラボレーション",
-      "url": "https://prtimes.jp/main/html/rd/p/000000012.000148143.html",
-      "host": "prtimes.jp",
-      "source": "PR TIMES",
+      "title": "韓国で大人気の「キャッチ！ティニピン」が『モンスターハンター』のアイルーと夢のコラボレーション｜Infoseekニュース",
+      "url": "https://news.infoseek.co.jp/article/prtimes_000000012_000148143/",
+      "host": "news.infoseek.co.jp",
+      "source": "Infoseek",
       "summary": "",
-      "publishedAt": "2026-12-10T08:00:02.000Z",
-      "image": "https://prcdn.freetls.fastly.net/release_image/148143/12/148143-12-4d50bf0252faa15c3433c46054f09ffd-842x562.png?format=jpeg&auto=webp&fit=bounds&width=2400&height=1260",
+      "publishedAt": "2026-12-10T08:00:00.000Z",
+      "image": "https://media.image.infoseek.co.jp/isnews/pc/img/noimage_203x120_busi-econ-1.0.png",
       "categories": [
         "collab"
       ],
       "series": [],
       "isOfficial": false,
-      "isPR": true,
+      "isPR": false,
       "viaGoogle": false,
       "sourceKind": "news",
       "isNew": false
@@ -2162,19 +1596,19 @@
     {
       "id": "2447ba5006c3",
       "title": "画像ページ (8/8) 【MH3G】『モンスターハンター3（トライ）G』15周年。3DS初の『モンハン』は携帯機の機能をフル活用。ブラキディオスの爆破攻撃にも泣かされた思い出【今日は何の日？】",
-      "url": "https://www.famitsu.com/article/images/202612/96521/956201",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9hZ1FLdlFqSTdCcGpHOFlVX1J2LUpHMjY3VVE2M0FKalVuNEZLYUNmTHp0aHAtd24xSnJsbGp5VFdsbWw0VkdpLWJtMTc1ajNLQW9QdXlKVEVrTy1aQnJSaG9aUkZqUjJJamc?oc=5",
       "host": "famitsu.com",
       "source": "ファミ通",
       "summary": "",
       "publishedAt": "2026-12-09T17:30:34.000Z",
-      "image": "https://cimg.kgl-systems.io/camion/files/famitsu/96521/afac4ef5554f69012fe38d2f1d4e245a6.jpg?x=1280",
+      "image": "",
       "categories": [
         "other"
       ],
       "series": [],
       "isOfficial": false,
       "isPR": false,
-      "viaGoogle": false,
+      "viaGoogle": true,
       "sourceKind": "news",
       "isNew": false
     },
