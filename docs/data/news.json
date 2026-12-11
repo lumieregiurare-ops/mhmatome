@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-11T13:00:16.461Z",
+  "updatedAt": "2026-12-11T13:30:17.530Z",
   "site": {
     "title": "モンハン速報",
     "tagline": "モンスターハンター関連のニュースを、あちこちから集めてまとめています。",
@@ -7,12 +7,12 @@
     "contactUrl": "https://docs.google.com/forms/d/e/1FAIpQLSesWyhmZ6sRS_ve-c3X2KqF_wC5PK2TgwgQbTKmnQltSlg5Jw/viewform"
   },
   "total": 48,
-  "todayCount": 39,
+  "todayCount": 38,
   "categories": [
     {
       "id": "new",
       "label": "新作・発表",
-      "count": 23
+      "count": 22
     },
     {
       "id": "update",
@@ -47,7 +47,7 @@
     {
       "id": "sale",
       "label": "セール",
-      "count": 1
+      "count": 2
     },
     {
       "id": "community",
@@ -69,17 +69,17 @@
     {
       "id": "wilds",
       "label": "ワイルズ",
-      "count": 34
+      "count": 33
     },
     {
       "id": "rise",
       "label": "ライズ / サンブレイク",
-      "count": 0
+      "count": 1
     },
     {
       "id": "world",
       "label": "ワールド / アイスボーン",
-      "count": 2
+      "count": 3
     },
     {
       "id": "now",
@@ -100,7 +100,7 @@
   "sources": [
     {
       "name": "ファミ通",
-      "count": 6
+      "count": 7
     },
     {
       "name": "Howl.Link",
@@ -119,10 +119,6 @@
       "count": 3
     },
     {
-      "name": "GameBusiness.jp",
-      "count": 2
-    },
-    {
       "name": "PR TIMES",
       "count": 2
     },
@@ -135,8 +131,8 @@
       "count": 2
     },
     {
-      "name": "ニコニコニュース",
-      "count": 2
+      "name": "GameBusiness.jp",
+      "count": 1
     },
     {
       "name": "ワイルズ公式（Steam）",
@@ -207,25 +203,33 @@
       "count": 1
     },
     {
+      "name": "ニコニコニュース",
+      "count": 1
+    },
+    {
       "name": "日本経済新聞",
       "count": 1
     },
     {
       "name": "EAA FPS",
       "count": 1
+    },
+    {
+      "name": "FINEBOYS Online",
+      "count": 1
     }
   ],
   "topics": [
     {
-      "id": "596b54605b9a",
-      "title": "『モンハンワイルズ：アセンダンス』ベータテスト参加ページ公開！ 4枚目の写真・画像",
+      "id": "c949c171b192",
+      "title": "『モンハンワイルズ：アセンダンス』ベータテスト参加ページ公開！ 1枚目の写真・画像",
       "summary": "",
-      "url": "https://www.gamebusiness.jp/article/img/2026/12/11/29113/208954.html",
-      "image": "https://www.gamebusiness.jp/imgs/ogp_f/208954.jpg",
+      "url": "https://www.gamebusiness.jp/article/img/2026/12/11/29113/208951.html",
+      "image": "https://www.gamebusiness.jp/imgs/ogp_f/208951.jpg",
       "leadSource": "GameBusiness.jp",
       "publishedAt": "2026-12-11T11:45:03.000Z",
-      "sourceCount": 9,
-      "articleCount": 11,
+      "sourceCount": 8,
+      "articleCount": 9,
       "categories": [
         "new",
         "other"
@@ -236,13 +240,6 @@
         "テスト"
       ],
       "articles": [
-        {
-          "title": "『モンハンワイルズ：アセンダンス』ベータテスト参加ページ公開！ 2枚目の写真・画像",
-          "url": "https://www.gamebusiness.jp/article/img/2026/12/11/29113/208952.html",
-          "source": "GameBusiness.jp",
-          "publishedAt": "2026-12-11T11:45:03.000Z",
-          "isPR": false
-        },
         {
           "title": "画像ページ[8/14] 『モンハンワイルズ アセンダンス』オープンベータテストが“本日14時”から開始へ！",
           "url": "https://news.denfaminicogamer.jp/news/261211h/attachment/sub5-3608",
@@ -291,6 +288,13 @@
           "source": "ファミ通",
           "publishedAt": "2026-12-11T00:42:00.000Z",
           "isPR": false
+        },
+        {
+          "title": "『モンハンワイルズ アセンダンス』オープンベータテストが“本日14時”から開始へ！",
+          "url": "https://news.denfaminicogamer.jp/news/261211h",
+          "source": "電ファミニコゲーマー",
+          "publishedAt": "2026-12-11T00:42:00.000Z",
+          "isPR": false
         }
       ]
     },
@@ -337,7 +341,7 @@
         },
         {
           "title": "モンスターハンターワイルズ アセンダンス、11日夜からオープンベータへ突入",
-          "url": "https://www.gamemeca.com/ja/view.php?gid",
+          "url": "https://www.gamemeca.com/ja/mv.php?gid",
           "source": "게임메카",
           "publishedAt": "2026-12-11T00:54:58.000Z",
           "isPR": false
@@ -580,43 +584,22 @@
     }
   ],
   "churn": {
-    "previousAt": "2026-12-11T12:30:18.144Z",
+    "previousAt": "2026-12-11T13:00:16.461Z",
     "previousCount": 48,
     "newCount": 3
   },
   "updateGapMin": 30,
-  "nextUpdateAt": "2026-12-11T13:30:16.461Z",
+  "nextUpdateAt": "2026-12-11T14:00:17.530Z",
   "items": [
     {
-      "id": "596b54605b9a",
-      "title": "『モンハンワイルズ：アセンダンス』ベータテスト参加ページ公開！ 4枚目の写真・画像",
-      "url": "https://www.gamebusiness.jp/article/img/2026/12/11/29113/208954.html",
+      "id": "c949c171b192",
+      "title": "『モンハンワイルズ：アセンダンス』ベータテスト参加ページ公開！ 1枚目の写真・画像",
+      "url": "https://www.gamebusiness.jp/article/img/2026/12/11/29113/208951.html",
       "host": "gamebusiness.jp",
       "source": "GameBusiness.jp",
       "summary": "",
       "publishedAt": "2026-12-11T11:45:03.000Z",
-      "image": "https://www.gamebusiness.jp/imgs/ogp_f/208954.jpg",
-      "categories": [
-        "new"
-      ],
-      "series": [
-        "wilds"
-      ],
-      "isOfficial": false,
-      "isPR": false,
-      "viaGoogle": false,
-      "sourceKind": "news",
-      "isNew": true
-    },
-    {
-      "id": "f25295b0372c",
-      "title": "『モンハンワイルズ：アセンダンス』ベータテスト参加ページ公開！ 2枚目の写真・画像",
-      "url": "https://www.gamebusiness.jp/article/img/2026/12/11/29113/208952.html",
-      "host": "gamebusiness.jp",
-      "source": "GameBusiness.jp",
-      "summary": "",
-      "publishedAt": "2026-12-11T11:45:03.000Z",
-      "image": "https://www.gamebusiness.jp/imgs/ogp_f/208952.jpg",
+      "image": "https://www.gamebusiness.jp/imgs/ogp_f/208951.jpg",
       "categories": [
         "new"
       ],
@@ -649,7 +632,7 @@
       "isPR": false,
       "viaGoogle": false,
       "sourceKind": "news",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "de66c3cde430",
@@ -1165,12 +1148,12 @@
     {
       "id": "841960a5fdbe",
       "title": "モンスターハンターワイルズ アセンダンス、11日夜からオープンベータへ突入",
-      "url": "https://www.gamemeca.com/ja/view.php?gid",
+      "url": "https://www.gamemeca.com/ja/mv.php?gid",
       "host": "gamemeca.com",
       "source": "게임메카",
       "summary": "",
       "publishedAt": "2026-12-11T00:54:58.000Z",
-      "image": "https://cdn.gamemeca.com/g17/images/common/meca_logo_sns.gif",
+      "image": "",
       "categories": [
         "new"
       ],
@@ -1415,27 +1398,6 @@
       "isNew": false
     },
     {
-      "id": "e58f8eaef192",
-      "title": "モンハンワイルズの傷口攻撃は控えるべき？",
-      "url": "https://news.nicovideo.jp/watch/nw20111419",
-      "host": "news.nicovideo.jp",
-      "source": "ニコニコニュース",
-      "summary": "",
-      "publishedAt": "2026-12-10T10:03:12.000Z",
-      "image": "",
-      "categories": [
-        "other"
-      ],
-      "series": [
-        "wilds"
-      ],
-      "isOfficial": false,
-      "isPR": false,
-      "viaGoogle": false,
-      "sourceKind": "news",
-      "isNew": false
-    },
-    {
       "id": "acea7a00cca1",
       "title": "『モンスターハンター』の「ハンターの指輪」にシルバー925モデル登場！ 12月10日から予約開始",
       "url": "https://www.appbank.net/2026/12/10/iphone-news/3197789.php",
@@ -1476,7 +1438,7 @@
     {
       "id": "8751bd263031",
       "title": "『モンハン』のモンスターをイメージした指輪にシルバーモデルが登場。リオレウスやジンオウガ、アルシュベルドなど、17種類",
-      "url": "https://news.nicovideo.jp/watch/nw20110158?news_ref",
+      "url": "https://news.nicovideo.jp/watch/nw20110158",
       "host": "news.nicovideo.jp",
       "source": "ニコニコニュース",
       "summary": "",
@@ -1569,6 +1531,48 @@
       "viaGoogle": false,
       "sourceKind": "news",
       "isNew": false
+    },
+    {
+      "id": "140270f3e2c8",
+      "title": "『モンハンワイルズ』『モンハンライズ』『モンハンワールド』をセット（3510円）で買うと『モンハンワイルズ』だけ（3742円）を買うより安くなるSteamセールが開催中。過去2作が無料より安く買える",
+      "url": "https://www.famitsu.com/article/images/202612/96337/954374",
+      "host": "famitsu.com",
+      "source": "ファミ通",
+      "summary": "",
+      "publishedAt": "2026-12-09T11:34:00.000Z",
+      "image": "https://cimg.kgl-systems.io/camion/files/famitsu/96337/a9b6f3d7ddc3ca938242dbafd6a5cb5b5.jpg?x=1280",
+      "categories": [
+        "sale"
+      ],
+      "series": [
+        "wilds",
+        "rise",
+        "world"
+      ],
+      "isOfficial": false,
+      "isPR": false,
+      "viaGoogle": false,
+      "sourceKind": "news",
+      "isNew": true
+    },
+    {
+      "id": "6ccd376f1b01",
+      "title": "僕らのたまり場が増えた！ 今日も“モンハン”で集合な！",
+      "url": "https://fineboys-online.jp/lifestyle/detail.php?id",
+      "host": "fineboys-online.jp",
+      "source": "FINEBOYS Online",
+      "summary": "",
+      "publishedAt": "2026-12-09T10:38:13.000Z",
+      "image": "https://cdn.fineboys-online.jp/thegear/content/theme/fb.png",
+      "categories": [
+        "other"
+      ],
+      "series": [],
+      "isOfficial": false,
+      "isPR": false,
+      "viaGoogle": false,
+      "sourceKind": "news",
+      "isNew": true
     }
   ]
 }
