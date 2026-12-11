@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-11T00:00:20.178Z",
+  "updatedAt": "2026-12-11T00:30:16.997Z",
   "site": {
     "title": "モンハン速報",
     "tagline": "モンスターハンター関連のニュースを、あちこちから集めてまとめています。",
@@ -27,7 +27,7 @@
     {
       "id": "collab",
       "label": "コラボ",
-      "count": 3
+      "count": 4
     },
     {
       "id": "goods",
@@ -42,7 +42,7 @@
     {
       "id": "guide",
       "label": "攻略・データ",
-      "count": 5
+      "count": 3
     },
     {
       "id": "sale",
@@ -62,14 +62,14 @@
     {
       "id": "other",
       "label": "その他",
-      "count": 34
+      "count": 35
     }
   ],
   "series": [
     {
       "id": "wilds",
       "label": "ワイルズ",
-      "count": 22
+      "count": 23
     },
     {
       "id": "rise",
@@ -89,12 +89,12 @@
     {
       "id": "stories",
       "label": "ストーリーズ",
-      "count": 2
+      "count": 1
     },
     {
       "id": "outlanders",
       "label": "アウトランダーズ",
-      "count": 7
+      "count": 6
     }
   ],
   "sources": [
@@ -115,11 +115,11 @@
       "count": 3
     },
     {
-      "name": "AppMedia",
+      "name": "PR TIMES",
       "count": 2
     },
     {
-      "name": "PR TIMES",
+      "name": "Dellows News",
       "count": 2
     },
     {
@@ -127,11 +127,15 @@
       "count": 1
     },
     {
-      "name": "Excite エキサイト",
+      "name": "にじめん",
       "count": 1
     },
     {
       "name": "AppBank",
+      "count": 1
+    },
+    {
+      "name": "AppMedia",
       "count": 1
     },
     {
@@ -140,10 +144,6 @@
     },
     {
       "name": "電ファミニコゲーマー",
-      "count": 1
-    },
-    {
-      "name": "Dellows News",
       "count": 1
     },
     {
@@ -235,7 +235,7 @@
       "leadSource": "GameWith",
       "publishedAt": "2026-12-10T16:13:49.000Z",
       "sourceCount": 2,
-      "articleCount": 5,
+      "articleCount": 6,
       "categories": [
         "other"
       ],
@@ -246,6 +246,13 @@
       ],
       "articles": [
         {
+          "title": "【アセンダンス】アラケータの最新情報【モンハンワイルズ】",
+          "url": "https://gamewith.jp/mhwilds/575038",
+          "source": "GameWith",
+          "publishedAt": "2026-12-10T16:13:26.000Z",
+          "isPR": false
+        },
+        {
           "title": "【アセンダンス】ヘビィボウガンの操作と新要素・ブーストアクション【モンハンワイルズ】",
           "url": "https://gamewith.jp/mhwilds/483978",
           "source": "GameWith",
@@ -254,7 +261,7 @@
         },
         {
           "title": "モンハンワイルズの傷口攻撃は控えるべき？",
-          "url": "https://news.nicovideo.jp/watch/nw20111419?news_ref",
+          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFA2T3FadGJDcFdnQ28yWGNSOWswZTFya2pVeGdGOXhUWUplc3JtR1dSZVZDU2JEYXVOanlrdlJCTzR1eGNyTjBzaE5ILV9weGlGV3RYalIwbWRIQjhWb0pydk1lOFN4OC1wQkNYN09rUFNLS0E?oc=5",
           "source": "ニコニコニュース",
           "publishedAt": "2026-12-10T10:03:12.000Z",
           "isPR": false
@@ -272,6 +279,34 @@
           "source": "GameWith",
           "publishedAt": "2026-12-10T04:34:10.000Z",
           "isPR": false
+        }
+      ]
+    },
+    {
+      "id": "161a3dd28fb2",
+      "title": "キャッチ！ティニピンとアイルーのコラボ商品を2027年に発売予定",
+      "summary": "",
+      "url": "https://news.dellows.jp/1622835/",
+      "image": "https://news.dellows.jp/wp-content/uploads/2026/12/1622835_1.jpg",
+      "leadSource": "Dellows News",
+      "publishedAt": "2026-12-10T08:00:02.000Z",
+      "sourceCount": 2,
+      "articleCount": 2,
+      "categories": [
+        "collab"
+      ],
+      "keywords": [
+        "キャッチ",
+        "ティニピン",
+        "アイルー"
+      ],
+      "articles": [
+        {
+          "title": "韓国で大人気の「キャッチ！ティニピン」が『モンスターハンター』のアイルーと夢のコラボレーション",
+          "url": "https://prtimes.jp/main/html/rd/p/000000012.000148143.html",
+          "source": "PR TIMES",
+          "publishedAt": "2026-12-10T08:00:02.000Z",
+          "isPR": true
         }
       ]
     },
@@ -305,34 +340,13 @@
     }
   ],
   "churn": {
-    "previousAt": "2026-12-10T23:30:17.904Z",
-    "previousCount": 48,
+    "previousAt": "2026-12-11T00:00:20.178Z",
+    "previousCount": 50,
     "newCount": 3
   },
   "updateGapMin": 30,
-  "nextUpdateAt": "2026-12-11T00:30:20.178Z",
+  "nextUpdateAt": "2026-12-11T01:00:16.997Z",
   "items": [
-    {
-      "id": "5c5a340119cb",
-      "title": "【モンハンストーリーズ3】タルアイルーの倒し方と出現場所【MHST3】",
-      "url": "https://appmedia.jp/mhst3/79819751",
-      "host": "appmedia.jp",
-      "source": "AppMedia",
-      "summary": "",
-      "publishedAt": "2026-12-10T19:53:29.000Z",
-      "image": "https://appmedia.jp/wp-content/uploads/2026/03/124144_ylvib.webp",
-      "categories": [
-        "other"
-      ],
-      "series": [
-        "stories"
-      ],
-      "isOfficial": false,
-      "isPR": false,
-      "viaGoogle": false,
-      "sourceKind": "news",
-      "isNew": false
-    },
     {
       "id": "031bbf22f5e1",
       "title": "【アセンダンス】フルフルの最新情報まとめ【モンハンワイルズ】",
@@ -355,6 +369,27 @@
       "isNew": false
     },
     {
+      "id": "411bb4076b94",
+      "title": "【アセンダンス】アラケータの最新情報【モンハンワイルズ】",
+      "url": "https://gamewith.jp/mhwilds/575038",
+      "host": "gamewith.jp",
+      "source": "GameWith",
+      "summary": "",
+      "publishedAt": "2026-12-10T16:13:26.000Z",
+      "image": "",
+      "categories": [
+        "other"
+      ],
+      "series": [
+        "wilds"
+      ],
+      "isOfficial": false,
+      "isPR": false,
+      "viaGoogle": false,
+      "sourceKind": "news",
+      "isNew": true
+    },
+    {
       "id": "8a832092d96a",
       "title": "【アセンダンス】ヘビィボウガンの操作と新要素・ブーストアクション【モンハンワイルズ】",
       "url": "https://gamewith.jp/mhwilds/483978",
@@ -362,7 +397,7 @@
       "source": "GameWith",
       "summary": "",
       "publishedAt": "2026-12-10T15:08:12.000Z",
-      "image": "https://img.gamewith.jp/article/thumbnail/rectangle/483978.png?date=1789766295",
+      "image": "",
       "categories": [
         "other"
       ],
@@ -448,7 +483,7 @@
       "source": "GameWith",
       "summary": "",
       "publishedAt": "2026-12-10T11:51:55.000Z",
-      "image": "",
+      "image": "https://img.gamewith.jp/article/thumbnail/rectangle/576028.png?date=1790662033",
       "categories": [
         "other"
       ],
@@ -507,7 +542,7 @@
     {
       "id": "e58f8eaef192",
       "title": "モンハンワイルズの傷口攻撃は控えるべき？",
-      "url": "https://news.nicovideo.jp/watch/nw20111419?news_ref",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFA2T3FadGJDcFdnQ28yWGNSOWswZTFya2pVeGdGOXhUWUplc3JtR1dSZVZDU2JEYXVOanlrdlJCTzR1eGNyTjBzaE5ILV9weGlGV3RYalIwbWRIQjhWb0pydk1lOFN4OC1wQkNYN09rUFNLS0E?oc=5",
       "host": "news.nicovideo.jp",
       "source": "ニコニコニュース",
       "summary": "",
@@ -521,19 +556,19 @@
       ],
       "isOfficial": false,
       "isPR": false,
-      "viaGoogle": false,
+      "viaGoogle": true,
       "sourceKind": "news",
       "isNew": false
     },
     {
       "id": "b1d98a16b0f9",
       "title": "モンハンワイルズの傷口攻撃は控えるべき？ 始めたばかりのプレイヤーの疑問に、武器ごとの事情の説明と、まずは楽しんでという助言が集まる",
-      "url": "http://www.excite.co.jp/news/article/Nijimen_0000000000682161/",
-      "host": "excite.co.jp",
-      "source": "Excite エキサイト",
+      "url": "https://nijimen.kusuguru.co.jp/topics/682161",
+      "host": "nijimen.kusuguru.co.jp",
+      "source": "にじめん",
       "summary": "",
       "publishedAt": "2026-12-10T10:02:00.000Z",
-      "image": "",
+      "image": "https://nijimen.kusuguru.co.jp/wp-content/uploads/2026/12/636a9672bf814fdd8064817dffc2f072.png",
       "categories": [
         "other"
       ],
@@ -544,7 +579,7 @@
       "isPR": false,
       "viaGoogle": false,
       "sourceKind": "news",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "acea7a00cca1",
@@ -625,6 +660,25 @@
       "viaGoogle": false,
       "sourceKind": "news",
       "isNew": false
+    },
+    {
+      "id": "161a3dd28fb2",
+      "title": "キャッチ！ティニピンとアイルーのコラボ商品を2027年に発売予定",
+      "url": "https://news.dellows.jp/1622835/",
+      "host": "news.dellows.jp",
+      "source": "Dellows News",
+      "summary": "",
+      "publishedAt": "2026-12-10T08:00:02.000Z",
+      "image": "https://news.dellows.jp/wp-content/uploads/2026/12/1622835_1.jpg",
+      "categories": [
+        "collab"
+      ],
+      "series": [],
+      "isOfficial": false,
+      "isPR": false,
+      "viaGoogle": false,
+      "sourceKind": "news",
+      "isNew": true
     },
     {
       "id": "0749ce659062",
@@ -809,27 +863,6 @@
       "isNew": false
     },
     {
-      "id": "770c1fc993ca",
-      "title": "【アウトランダーズ】マスター闘技場の攻略｜おすすめ編成【モンハンアウトランダーズ】",
-      "url": "https://gamewith.jp/mhoutlanders/587010",
-      "host": "gamewith.jp",
-      "source": "GameWith",
-      "summary": "",
-      "publishedAt": "2026-12-10T02:05:27.000Z",
-      "image": "https://img.gamewith.jp/article/thumbnail/rectangle/587010.png?date=1794213273",
-      "categories": [
-        "guide"
-      ],
-      "series": [
-        "outlanders"
-      ],
-      "isOfficial": false,
-      "isPR": false,
-      "viaGoogle": false,
-      "sourceKind": "news",
-      "isNew": false
-    },
-    {
       "id": "3398189d6b27",
       "title": "新型PS Portal プレーヤー発売、PS Plus プレミアム1ヶ月付きで39,980円：モンハンワイルズ80%オフクーポンも",
       "url": "https://fpsjp.net/archives/592751",
@@ -948,6 +981,48 @@
       "isNew": false
     },
     {
+      "id": "8538da1deffa",
+      "title": "【アウトランダーズ】匿名依頼クエストの報酬と進め方【モンハンアウトランダーズ】",
+      "url": "https://gamewith.jp/mhoutlanders/587111",
+      "host": "gamewith.jp",
+      "source": "GameWith",
+      "summary": "",
+      "publishedAt": "2026-12-09T13:14:29.000Z",
+      "image": "",
+      "categories": [
+        "other"
+      ],
+      "series": [
+        "outlanders"
+      ],
+      "isOfficial": false,
+      "isPR": false,
+      "viaGoogle": false,
+      "sourceKind": "news",
+      "isNew": true
+    },
+    {
+      "id": "d408105e2d4e",
+      "title": "画像ページ (8/16) 【12月発売Switch/Switch2新作ゲーム】『ドラクエモンスターズ4』『モンハンワイルズ』『レイトン教授と蒸気の新世界』など最新作を紹介！",
+      "url": "https://www.famitsu.com/article/images/202612/95794/950072",
+      "host": "famitsu.com",
+      "source": "ファミ通",
+      "summary": "",
+      "publishedAt": "2026-12-09T11:34:00.000Z",
+      "image": "https://cimg.kgl-systems.io/camion/files/famitsu/95794/aa269962fe1424e1ca3e68c328b9fed61.jpg?x=1280",
+      "categories": [
+        "new"
+      ],
+      "series": [
+        "wilds"
+      ],
+      "isOfficial": false,
+      "isPR": false,
+      "viaGoogle": false,
+      "sourceKind": "news",
+      "isNew": false
+    },
+    {
       "id": "4759e8cdaa84",
       "title": "画像ページ (1/16) 【12月発売Switch/Switch2新作ゲーム】『ドラクエモンスターズ4』『モンハンワイルズ』『レイトン教授と蒸気の新世界』など最新作を紹介！",
       "url": "https://www.famitsu.com/article/images/202612/95794/950064",
@@ -1026,7 +1101,7 @@
       "isPR": false,
       "viaGoogle": false,
       "sourceKind": "news",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "55b0bd5ff9cd",
@@ -1069,7 +1144,7 @@
     {
       "id": "effd54217c7e",
       "title": "【アウトランダーズ】主人公(双剣)の評価とおすすめ最強装備・編成【モンハンアウトランダーズ】",
-      "url": "https://gamewith.jp/mhoutlanders/577469",
+      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFA4cUVvUUFKNFNCQ2w0MC1KbmtLbE92cUVKTDhpMXM3MGhCRXBFcm5LTWM0SjN2dVJDeE9OREkxdTFFOFNteTNVcURaaWhaci1X?oc=5",
       "host": "gamewith.jp",
       "source": "GameWith",
       "summary": "",
@@ -1083,30 +1158,9 @@
       ],
       "isOfficial": false,
       "isPR": false,
-      "viaGoogle": false,
+      "viaGoogle": true,
       "sourceKind": "news",
       "isNew": false
-    },
-    {
-      "id": "620baae43e82",
-      "title": "【アウトランダーズ】課金要素まとめとおすすめパック【モンハンアウトランダーズ】",
-      "url": "https://gamewith.jp/mhoutlanders/560244",
-      "host": "gamewith.jp",
-      "source": "GameWith",
-      "summary": "",
-      "publishedAt": "2026-12-08T23:56:10.000Z",
-      "image": "https://img.gamewith.jp/article/thumbnail/rectangle/560244.png?date=1793262813",
-      "categories": [
-        "guide"
-      ],
-      "series": [
-        "outlanders"
-      ],
-      "isOfficial": false,
-      "isPR": false,
-      "viaGoogle": false,
-      "sourceKind": "news",
-      "isNew": true
     },
     {
       "id": "536bbe835dfe",
@@ -1174,12 +1228,12 @@
     {
       "id": "e7fc5e1168e2",
       "title": "『モンハンワイルズ』Switch2版はジャイロ操作のエイムが想像以上に快適。弓、ボウガン、操虫棍は唯一無二の操作性を実現【先行プレイ】",
-      "url": "https://www.famitsu.com/article/images/202612/95433/947935",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5SWTBwVlBFLVJLblR6VllQTi1NTkxnSElIckFFOE9KX0V3QTRuRk5vZ1prRGxJdF8yRk1sRkJOLWlrTGYwbWItNDAzRjRKN0M4Q3JxMUdHSW14LTg5bjA2MXhlU1gyODlZLUE?oc=5",
       "host": "famitsu.com",
       "source": "ファミ通",
       "summary": "",
       "publishedAt": "2026-12-08T08:10:00.000Z",
-      "image": "https://cimg.kgl-systems.io/camion/files/famitsu/95433/ae89666feb714ab9c3946f28f00c5d8c4.jpg?x=1280",
+      "image": "",
       "categories": [
         "other"
       ],
@@ -1188,7 +1242,7 @@
       ],
       "isOfficial": false,
       "isPR": false,
-      "viaGoogle": false,
+      "viaGoogle": true,
       "sourceKind": "news",
       "isNew": false
     },
@@ -1222,27 +1276,6 @@
       "summary": "",
       "publishedAt": "2026-12-08T08:10:00.000Z",
       "image": "https://cimg.kgl-systems.io/camion/files/famitsu/95794/a030d7e8e966169ab4c7f67c291c333f4.jpg?x=1280",
-      "categories": [
-        "new"
-      ],
-      "series": [
-        "wilds"
-      ],
-      "isOfficial": false,
-      "isPR": false,
-      "viaGoogle": false,
-      "sourceKind": "news",
-      "isNew": false
-    },
-    {
-      "id": "d408105e2d4e",
-      "title": "画像ページ (8/16) 【12月発売Switch/Switch2新作ゲーム】『ドラクエモンスターズ4』『モンハンワイルズ』『レイトン教授と蒸気の新世界』など最新作を紹介！",
-      "url": "https://www.famitsu.com/article/images/202612/95794/950072",
-      "host": "famitsu.com",
-      "source": "ファミ通",
-      "summary": "",
-      "publishedAt": "2026-12-08T08:10:00.000Z",
-      "image": "https://cimg.kgl-systems.io/camion/files/famitsu/95794/aa269962fe1424e1ca3e68c328b9fed61.jpg?x=1280",
       "categories": [
         "new"
       ],
