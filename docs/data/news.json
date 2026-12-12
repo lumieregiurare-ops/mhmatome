@@ -1,18 +1,18 @@
 {
-  "updatedAt": "2026-12-12T08:00:16.384Z",
+  "updatedAt": "2026-12-12T08:30:17.272Z",
   "site": {
     "title": "モンハン速報",
     "tagline": "モンスターハンター関連のニュースを、あちこちから集めてまとめています。",
     "url": "https://mhmatome.gamelab.website/",
     "contactUrl": "https://docs.google.com/forms/d/e/1FAIpQLSesWyhmZ6sRS_ve-c3X2KqF_wC5PK2TgwgQbTKmnQltSlg5Jw/viewform"
   },
-  "total": 51,
-  "todayCount": 5,
+  "total": 56,
+  "todayCount": 6,
   "categories": [
     {
       "id": "new",
       "label": "新作・発表",
-      "count": 23
+      "count": 24
     },
     {
       "id": "update",
@@ -42,7 +42,7 @@
     {
       "id": "guide",
       "label": "攻略・データ",
-      "count": 0
+      "count": 1
     },
     {
       "id": "sale",
@@ -62,14 +62,14 @@
     {
       "id": "other",
       "label": "その他",
-      "count": 21
+      "count": 24
     }
   ],
   "series": [
     {
       "id": "wilds",
       "label": "ワイルズ",
-      "count": 36
+      "count": 40
     },
     {
       "id": "rise",
@@ -100,10 +100,22 @@
   "sources": [
     {
       "name": "ファミ通",
-      "count": 6
+      "count": 7
+    },
+    {
+      "name": "Howl.Link",
+      "count": 4
+    },
+    {
+      "name": "PR TIMES",
+      "count": 4
     },
     {
       "name": "AppBank",
+      "count": 3
+    },
+    {
+      "name": "GameWith",
       "count": 3
     },
     {
@@ -119,14 +131,6 @@
       "count": 3
     },
     {
-      "name": "PR TIMES",
-      "count": 3
-    },
-    {
-      "name": "Howl.Link",
-      "count": 2
-    },
-    {
       "name": "電撃オンライン",
       "count": 2
     },
@@ -140,10 +144,6 @@
     },
     {
       "name": "Infoseek",
-      "count": 2
-    },
-    {
-      "name": "GameWith",
       "count": 2
     },
     {
@@ -228,16 +228,16 @@
       "image": "https://www.appbank.net/wp-content/uploads/2026/12/20261211_142205_665_01.webp",
       "leadSource": "AppBank",
       "publishedAt": "2026-12-12T04:09:20.000Z",
-      "sourceCount": 9,
-      "articleCount": 10,
+      "sourceCount": 10,
+      "articleCount": 11,
       "categories": [
         "other",
         "new"
       ],
       "keywords": [
         "アセンダンス",
-        "モンスターハンターワイルズ",
-        "モンハンワイルズ"
+        "モンハンワイルズ",
+        "モンスターハンターワイルズ"
       ],
       "articles": [
         {
@@ -299,50 +299,30 @@
       ]
     },
     {
-      "id": "c949c171b192",
-      "title": "『モンハンワイルズ：アセンダンス』ベータテスト参加ページ公開！ 1枚目の写真・画像",
-      "summary": "",
-      "url": "https://www.gamebusiness.jp/article/img/2026/12/11/29113/208951.html",
-      "image": "https://www.gamebusiness.jp/imgs/ogp_f/208951.jpg",
-      "leadSource": "GameBusiness.jp",
-      "publishedAt": "2026-12-11T11:45:03.000Z",
+      "id": "de66c3cde430",
+      "title": "『モンハンワイルズ：アセンダンス』では集中弱点攻撃がぐっと強化。操虫棍は“回避ループ”で滞空可能に、弓は初弾ロックオンが超高速化",
+      "summary": "『モンスターハンターワイルズ：アセンダンス』のオープンベータテストにて、「集中弱点攻撃」の各武器種での使用感の変化が話題となっている。",
+      "url": "https://automaton-media.com/articles/newsjp/20261211-484551/",
+      "image": "https://automaton-media.com/wp-content/uploads/2026/12/20261211-484551-header.jpg",
+      "leadSource": "AUTOMATON",
+      "publishedAt": "2026-12-12T00:06:30.000Z",
       "sourceCount": 5,
-      "articleCount": 9,
+      "articleCount": 5,
       "categories": [
+        "guide",
         "new"
       ],
       "keywords": [
         "モンハンワイルズ",
         "アセンダンス",
-        "ベータテスト"
+        "オープンベータテスト"
       ],
       "articles": [
         {
-          "title": "『モンハンワイルズ：アセンダンス』ベータテスト参加ページ公開！ 4枚目の写真・画像",
-          "url": "https://www.gamebusiness.jp/article/img/2026/12/11/29113/208954.html",
-          "source": "GameBusiness.jp",
-          "publishedAt": "2026-12-11T11:45:03.000Z",
-          "isPR": false
-        },
-        {
-          "title": "『モンハンワイルズ：アセンダンス』ベータテスト参加ページ公開！",
-          "url": "https://www.gamebusiness.jp/article/2026/12/11/29113.html",
-          "source": "GameBusiness.jp",
-          "publishedAt": "2026-12-11T11:45:03.000Z",
-          "isPR": false
-        },
-        {
-          "title": "画像ページ[8/14] 『モンハンワイルズ アセンダンス』オープンベータテストが“本日14時”から開始へ！",
-          "url": "https://news.denfaminicogamer.jp/news/261211h/attachment/sub5-3608",
-          "source": "電ファミニコゲーマー",
-          "publishedAt": "2026-12-11T07:04:02.000Z",
-          "isPR": false
-        },
-        {
-          "title": "『モンハンワイルズ：アセンダンス』ベータテスト参加ページ公開！14時からの開始に備えよう（Game Spark）",
-          "url": "https://news.yahoo.co.jp/articles/d5845b0dacd0278d98a8d059f2efa954fd3245a5",
-          "source": "Yahoo!ニュース",
-          "publishedAt": "2026-12-11T03:27:37.000Z",
+          "title": "【モンハンワイルズ】Switch2版の攻略｜クロスプレイはできる？【モンスターハンターワイルズ】",
+          "url": "https://gamewith.jp/mhwilds/563066",
+          "source": "GameWith",
+          "publishedAt": "2026-12-12T00:06:30.000Z",
           "isPR": false
         },
         {
@@ -353,24 +333,17 @@
           "isPR": false
         },
         {
-          "title": "『モンハンワイルズ：アセンダンス』オープンベータテストいきなり12月11日から開始！【TGA2026】（Game Spark）",
-          "url": "https://news.yahoo.co.jp/articles/9b2ac507187e68028a28032657b2b1cb27cabba6",
-          "source": "Yahoo!ニュース",
-          "publishedAt": "2026-12-11T00:59:35.000Z",
-          "isPR": false
-        },
-        {
-          "title": "「モンハンワイルズ：アセンダンス」、オープンベータテスト（OBT）が本日から12月15日まで開催決定！【TGA2026】",
-          "url": "https://game.watch.impress.co.jp/docs/news/2163876.html",
-          "source": "GAME Watch",
-          "publishedAt": "2026-12-11T00:49:04.000Z",
-          "isPR": false
-        },
-        {
           "title": "『モンハンワイルズ アセンダンス』オープンベータテストが“本日14時”から開始へ！",
           "url": "https://news.denfaminicogamer.jp/news/261211h",
           "source": "電ファミニコゲーマー",
           "publishedAt": "2026-12-11T00:42:00.000Z",
+          "isPR": false
+        },
+        {
+          "title": "『モンスターハンターワイルズ：アセンダンス』オープンベータテスト告知映像",
+          "url": "https://t.co/3UjRUIPATH",
+          "source": "Howl.Link",
+          "publishedAt": "2026-12-11T00:40:58.000Z",
           "isPR": false
         }
       ]
@@ -425,6 +398,69 @@
       ]
     },
     {
+      "id": "c949c171b192",
+      "title": "『モンハンワイルズ：アセンダンス』ベータテスト参加ページ公開！ 1枚目の写真・画像",
+      "summary": "",
+      "url": "https://www.gamebusiness.jp/article/img/2026/12/11/29113/208951.html",
+      "image": "https://www.gamebusiness.jp/imgs/ogp_f/208951.jpg",
+      "leadSource": "GameBusiness.jp",
+      "publishedAt": "2026-12-11T11:45:03.000Z",
+      "sourceCount": 4,
+      "articleCount": 7,
+      "categories": [
+        "new"
+      ],
+      "keywords": [
+        "モンハンワイルズ",
+        "アセンダンス",
+        "ベータテスト"
+      ],
+      "articles": [
+        {
+          "title": "『モンハンワイルズ：アセンダンス』ベータテスト参加ページ公開！ 4枚目の写真・画像",
+          "url": "https://www.gamebusiness.jp/article/img/2026/12/11/29113/208954.html",
+          "source": "GameBusiness.jp",
+          "publishedAt": "2026-12-11T11:45:03.000Z",
+          "isPR": false
+        },
+        {
+          "title": "『モンハンワイルズ：アセンダンス』ベータテスト参加ページ公開！",
+          "url": "https://www.gamebusiness.jp/article/2026/12/11/29113.html",
+          "source": "GameBusiness.jp",
+          "publishedAt": "2026-12-11T11:45:03.000Z",
+          "isPR": false
+        },
+        {
+          "title": "画像ページ[8/14] 『モンハンワイルズ アセンダンス』オープンベータテストが“本日14時”から開始へ！",
+          "url": "https://news.denfaminicogamer.jp/news/261211h/attachment/sub5-3608",
+          "source": "電ファミニコゲーマー",
+          "publishedAt": "2026-12-11T07:04:02.000Z",
+          "isPR": false
+        },
+        {
+          "title": "『モンハンワイルズ：アセンダンス』ベータテスト参加ページ公開！14時からの開始に備えよう（Game Spark）",
+          "url": "https://news.yahoo.co.jp/articles/d5845b0dacd0278d98a8d059f2efa954fd3245a5",
+          "source": "Yahoo!ニュース",
+          "publishedAt": "2026-12-11T03:27:37.000Z",
+          "isPR": false
+        },
+        {
+          "title": "『モンハンワイルズ：アセンダンス』オープンベータテストいきなり12月11日から開始！【TGA2026】（Game Spark）",
+          "url": "https://news.yahoo.co.jp/articles/9b2ac507187e68028a28032657b2b1cb27cabba6",
+          "source": "Yahoo!ニュース",
+          "publishedAt": "2026-12-11T00:59:35.000Z",
+          "isPR": false
+        },
+        {
+          "title": "「モンハンワイルズ：アセンダンス」、オープンベータテスト（OBT）が本日から12月15日まで開催決定！【TGA2026】",
+          "url": "https://game.watch.impress.co.jp/docs/news/2163876.html",
+          "source": "GAME Watch",
+          "publishedAt": "2026-12-11T00:49:04.000Z",
+          "isPR": false
+        }
+      ]
+    },
+    {
       "id": "fa82d22e3e9d",
       "title": "『モンスターハンターワイルズ：アセンダンス』無料オープンベータテストが本日開始！ 新モンスターや全武器種の新アクションを体験可能",
       "summary": "",
@@ -456,6 +492,42 @@
           "source": "PR TIMES",
           "publishedAt": "2026-12-11T05:00:00.000Z",
           "isPR": true
+        }
+      ]
+    },
+    {
+      "id": "acea7a00cca1",
+      "title": "『モンスターハンター』の「ハンターの指輪」にシルバー925モデル登場！ 12月10日から予約開始",
+      "summary": "",
+      "url": "https://www.appbank.net/2026/12/10/iphone-news/3197789.php",
+      "image": "https://www.appbank.net/wp-content/uploads/2026/12/20261210_132823_268_01.webp",
+      "leadSource": "AppBank",
+      "publishedAt": "2026-12-10T09:35:34.000Z",
+      "sourceCount": 3,
+      "articleCount": 3,
+      "categories": [
+        "new",
+        "other"
+      ],
+      "keywords": [
+        "ハンター",
+        "シルバー",
+        "モデル"
+      ],
+      "articles": [
+        {
+          "title": "「モンスターハンター」シリーズ。ブライダルリングとして展開してきた『ハンターの指輪』が、もっと身近に。シルバー925モデルが期間限定で登場！",
+          "url": "https://prtimes.jp/main/html/rd/p/000001048.000037605.html",
+          "source": "PR TIMES",
+          "publishedAt": "2026-12-10T03:00:02.000Z",
+          "isPR": true
+        },
+        {
+          "title": "ケイ・ウノ[259A]：「モンスターハンター」シリーズ。ブライダルリングとして展開してきた『ハンターの指輪』が、もっと身近に。シルバー925モデルが期間限定で登場！ 2026年12月10日(適時開示) ：日経会社情報DIGITAL",
+          "url": "https://www.nikkei.com/markets/company/sys/redirect_dis.aspr?ano",
+          "source": "日本経済新聞",
+          "publishedAt": "2026-12-10T03:00:00.000Z",
+          "isPR": false
         }
       ]
     },
@@ -539,44 +611,15 @@
           "isPR": true
         }
       ]
-    },
-    {
-      "id": "acea7a00cca1",
-      "title": "『モンスターハンター』の「ハンターの指輪」にシルバー925モデル登場！ 12月10日から予約開始",
-      "summary": "",
-      "url": "https://www.appbank.net/2026/12/10/iphone-news/3197789.php",
-      "image": "https://www.appbank.net/wp-content/uploads/2026/12/20261210_132823_268_01.webp",
-      "leadSource": "AppBank",
-      "publishedAt": "2026-12-10T09:35:34.000Z",
-      "sourceCount": 2,
-      "articleCount": 2,
-      "categories": [
-        "new",
-        "other"
-      ],
-      "keywords": [
-        "ハンター",
-        "シルバー",
-        "モデル"
-      ],
-      "articles": [
-        {
-          "title": "ケイ・ウノ[259A]：「モンスターハンター」シリーズ。ブライダルリングとして展開してきた『ハンターの指輪』が、もっと身近に。シルバー925モデルが期間限定で登場！ 2026年12月10日(適時開示) ：日経会社情報DIGITAL",
-          "url": "https://www.nikkei.com/markets/company/sys/redirect_dis.aspr?ano",
-          "source": "日本経済新聞",
-          "publishedAt": "2026-12-10T03:00:00.000Z",
-          "isPR": false
-        }
-      ]
     }
   ],
   "churn": {
-    "previousAt": "2026-12-12T07:30:24.351Z",
-    "previousCount": 53,
-    "newCount": 1
+    "previousAt": "2026-12-12T08:00:16.384Z",
+    "previousCount": 51,
+    "newCount": 6
   },
   "updateGapMin": 30,
-  "nextUpdateAt": "2026-12-12T08:30:16.384Z",
+  "nextUpdateAt": "2026-12-12T09:00:17.272Z",
   "items": [
     {
       "id": "05f0784c6325",
@@ -642,6 +685,27 @@
       "isNew": false
     },
     {
+      "id": "f49151c38d80",
+      "title": "【モンハンワイルズ】Switch2版の攻略｜クロスプレイはできる？【モンスターハンターワイルズ】",
+      "url": "https://gamewith.jp/mhwilds/563066",
+      "host": "gamewith.jp",
+      "source": "GameWith",
+      "summary": "",
+      "publishedAt": "2026-12-12T00:06:30.000Z",
+      "image": "https://img.gamewith.jp/article/thumbnail/rectangle/563066.png?date=1796992193",
+      "categories": [
+        "guide"
+      ],
+      "series": [
+        "wilds"
+      ],
+      "isOfficial": false,
+      "isPR": false,
+      "viaGoogle": false,
+      "sourceKind": "news",
+      "isNew": true
+    },
+    {
       "id": "366e26ecc302",
       "title": "画像ページ (1/8) 【MH3G】『モンスターハンター3（トライ）G』15周年。3DS初の『モンハン』は携帯機の機能をフル活用。ブラキディオスの爆破攻撃にも泣かされた思い出【今日は何の日？】",
       "url": "https://www.famitsu.com/article/images/202612/96521/956195",
@@ -678,6 +742,27 @@
       "viaGoogle": false,
       "sourceKind": "news",
       "isNew": false
+    },
+    {
+      "id": "5ffebb0ec647",
+      "title": "【鼓膜破壊型モンハン】モンスターハンターワイルズ第143回 楽しくたくさん狩ろう！【参加型】初見大歓迎🔰",
+      "url": "https://t.co/BZ4lwpAoh5",
+      "host": "t.co",
+      "source": "Howl.Link",
+      "summary": "",
+      "publishedAt": "2026-12-11T12:07:51.000Z",
+      "image": "",
+      "categories": [
+        "other"
+      ],
+      "series": [
+        "wilds"
+      ],
+      "isOfficial": false,
+      "isPR": false,
+      "viaGoogle": false,
+      "sourceKind": "news",
+      "isNew": true
     },
     {
       "id": "c949c171b192",
@@ -782,6 +867,25 @@
       "viaGoogle": false,
       "sourceKind": "news",
       "isNew": false
+    },
+    {
+      "id": "ece8fe955ff4",
+      "title": "画像ページ (3/11) 【モンハン】『MHX（クロス）』が発売された日。4種のメインモンスターにワクワクが止まらなかった。ハンターの行動を特化させる狩猟スタイルと狩技も魅力【今日は何の日？】",
+      "url": "https://www.famitsu.com/article/images/202611/94971/940532",
+      "host": "famitsu.com",
+      "source": "ファミ通",
+      "summary": "",
+      "publishedAt": "2026-12-11T09:56:17.000Z",
+      "image": "https://cimg.kgl-systems.io/camion/files/famitsu/94971/5f99687dd719c4e8bc6a39e946c3d9ef7.jpg?x=1280",
+      "categories": [
+        "other"
+      ],
+      "series": [],
+      "isOfficial": false,
+      "isPR": false,
+      "viaGoogle": false,
+      "sourceKind": "news",
+      "isNew": true
     },
     {
       "id": "9e9463e3e8e1",
@@ -1268,7 +1372,7 @@
       "source": "GAME Watch",
       "summary": "",
       "publishedAt": "2026-12-11T00:49:04.000Z",
-      "image": "",
+      "image": "https://game.watch.impress.co.jp/img/gmw/list/2163/876/0.jpg",
       "categories": [
         "new"
       ],
@@ -1408,6 +1512,27 @@
       "isNew": false
     },
     {
+      "id": "3f229d1b713f",
+      "title": "『モンスターハンターワイルズ：アセンダンス』オープンベータテスト告知映像",
+      "url": "https://t.co/3UjRUIPATH",
+      "host": "t.co",
+      "source": "Howl.Link",
+      "summary": "",
+      "publishedAt": "2026-12-11T00:40:58.000Z",
+      "image": "",
+      "categories": [
+        "new"
+      ],
+      "series": [
+        "wilds"
+      ],
+      "isOfficial": false,
+      "isPR": false,
+      "viaGoogle": false,
+      "sourceKind": "news",
+      "isNew": true
+    },
+    {
       "id": "a06cca1694df",
       "title": "【モンハンワイルズ】セクレトの色と装飾一覧｜カスタマイズ【モンスターハンターワイルズ】",
       "url": "https://gamewith.jp/mhwilds/484069",
@@ -1468,6 +1593,27 @@
       "isPR": false,
       "viaGoogle": false,
       "sourceKind": "news",
+      "isNew": false
+    },
+    {
+      "id": "e58f8eaef192",
+      "title": "モンハンワイルズの傷口攻撃は控えるべき？",
+      "url": "https://news.nicovideo.jp/watch/nw20111419",
+      "host": "news.nicovideo.jp",
+      "source": "ニコニコニュース",
+      "summary": "",
+      "publishedAt": "2026-12-10T10:03:12.000Z",
+      "image": "",
+      "categories": [
+        "other"
+      ],
+      "series": [
+        "wilds"
+      ],
+      "isOfficial": false,
+      "isPR": false,
+      "viaGoogle": false,
+      "sourceKind": "news",
       "isNew": true
     },
     {
@@ -1509,23 +1655,23 @@
       "isNew": false
     },
     {
-      "id": "8751bd263031",
-      "title": "『モンハン』のモンスターをイメージした指輪にシルバーモデルが登場。リオレウスやジンオウガ、アルシュベルドなど、17種類",
-      "url": "https://news.nicovideo.jp/watch/nw20110158",
-      "host": "news.nicovideo.jp",
-      "source": "ニコニコニュース",
+      "id": "b5adaa55da1b",
+      "title": "「モンスターハンター」シリーズ。ブライダルリングとして展開してきた『ハンターの指輪』が、もっと身近に。シルバー925モデルが期間限定で登場！",
+      "url": "https://prtimes.jp/main/html/rd/p/000001048.000037605.html",
+      "host": "prtimes.jp",
+      "source": "PR TIMES",
       "summary": "",
-      "publishedAt": "2026-12-10T05:36:09.000Z",
-      "image": "",
+      "publishedAt": "2026-12-10T03:00:02.000Z",
+      "image": "https://prcdn.freetls.fastly.net/release_image/37605/1048/37605-1048-e2243f731954f27fb5072762c39708ec-1200x628.jpg?format=jpeg&auto=webp&fit=bounds&width=2400&height=1260",
       "categories": [
         "other"
       ],
       "series": [],
       "isOfficial": false,
-      "isPR": false,
+      "isPR": true,
       "viaGoogle": false,
       "sourceKind": "news",
-      "isNew": false
+      "isNew": true
     },
     {
       "id": "794e0645ddac",
