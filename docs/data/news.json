@@ -1,12 +1,12 @@
 {
-  "updatedAt": "2026-12-12T13:30:21.038Z",
+  "updatedAt": "2026-12-12T14:00:23.108Z",
   "site": {
     "title": "モンハン速報",
     "tagline": "モンスターハンター関連のニュースを、あちこちから集めてまとめています。",
     "url": "https://mhmatome.gamelab.website/",
     "contactUrl": "https://docs.google.com/forms/d/e/1FAIpQLSesWyhmZ6sRS_ve-c3X2KqF_wC5PK2TgwgQbTKmnQltSlg5Jw/viewform"
   },
-  "total": 55,
+  "total": 57,
   "todayCount": 10,
   "categories": [
     {
@@ -42,7 +42,7 @@
     {
       "id": "guide",
       "label": "攻略・データ",
-      "count": 2
+      "count": 3
     },
     {
       "id": "sale",
@@ -62,14 +62,14 @@
     {
       "id": "other",
       "label": "その他",
-      "count": 22
+      "count": 23
     }
   ],
   "series": [
     {
       "id": "wilds",
       "label": "ワイルズ",
-      "count": 40
+      "count": 41
     },
     {
       "id": "rise",
@@ -94,7 +94,7 @@
     {
       "id": "outlanders",
       "label": "アウトランダーズ",
-      "count": 0
+      "count": 1
     }
   ],
   "sources": [
@@ -104,7 +104,7 @@
     },
     {
       "name": "GameWith",
-      "count": 4
+      "count": 5
     },
     {
       "name": "Howl.Link",
@@ -204,6 +204,10 @@
     },
     {
       "name": "インサイド",
+      "count": 1
+    },
+    {
+      "name": "にじめん",
       "count": 1
     },
     {
@@ -460,7 +464,7 @@
       "title": "新型『PlayStation Portal プレーヤー ミッドナイトブラック 日本語専用』発売中。PS Plusプレミアム1カ月無料、モンハンワイルズ80％OFFコード付き",
       "summary": "",
       "url": "https://dengekionline.com/article/202612/96920",
-      "image": "https://cimg.kgl-systems.io/camion/files/96920/ogp_HKxj.jpg?x=1280",
+      "image": "https://cimg.kgl-systems.io/camion/files/96920/ogp_wZsc.jpg?x=1280",
       "leadSource": "電撃オンライン",
       "publishedAt": "2026-12-12T00:40:00.000Z",
       "sourceCount": 2,
@@ -593,12 +597,12 @@
     }
   ],
   "churn": {
-    "previousAt": "2026-12-12T13:00:14.747Z",
-    "previousCount": 67,
-    "newCount": 9
+    "previousAt": "2026-12-12T13:30:21.038Z",
+    "previousCount": 55,
+    "newCount": 2
   },
   "updateGapMin": 30,
-  "nextUpdateAt": "2026-12-12T14:00:21.038Z",
+  "nextUpdateAt": "2026-12-12T14:30:23.108Z",
   "items": [
     {
       "id": "8dc03c67686a",
@@ -710,7 +714,7 @@
       "source": "電撃オンライン",
       "summary": "",
       "publishedAt": "2026-12-12T00:40:00.000Z",
-      "image": "https://cimg.kgl-systems.io/camion/files/96920/ogp_HKxj.jpg?x=1280",
+      "image": "https://cimg.kgl-systems.io/camion/files/96920/ogp_wZsc.jpg?x=1280",
       "categories": [
         "other"
       ],
@@ -802,6 +806,27 @@
       "isNew": false
     },
     {
+      "id": "620baae43e82",
+      "title": "【アウトランダーズ】課金要素まとめとおすすめパック【モンハンアウトランダーズ】",
+      "url": "https://gamewith.jp/mhoutlanders/560244",
+      "host": "gamewith.jp",
+      "source": "GameWith",
+      "summary": "",
+      "publishedAt": "2026-12-11T12:56:05.000Z",
+      "image": "https://img.gamewith.jp/article/thumbnail/rectangle/560244.png?date=1793262813",
+      "categories": [
+        "guide"
+      ],
+      "series": [
+        "outlanders"
+      ],
+      "isOfficial": false,
+      "isPR": false,
+      "viaGoogle": false,
+      "sourceKind": "news",
+      "isNew": true
+    },
+    {
       "id": "5ffebb0ec647",
       "title": "【鼓膜破壊型モンハン】モンスターハンターワイルズ第143回 楽しくたくさん狩ろう！【参加型】初見大歓迎🔰",
       "url": "https://t.co/BZ4lwpAoh5",
@@ -820,7 +845,7 @@
       "isPR": false,
       "viaGoogle": false,
       "sourceKind": "news",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "596b54605b9a",
@@ -841,7 +866,7 @@
       "isPR": false,
       "viaGoogle": false,
       "sourceKind": "news",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "c949c171b192",
@@ -862,7 +887,7 @@
       "isPR": false,
       "viaGoogle": false,
       "sourceKind": "news",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "5f9e7833b561",
@@ -985,7 +1010,7 @@
       "isPR": false,
       "viaGoogle": false,
       "sourceKind": "news",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "ca683f623f3d",
@@ -1237,7 +1262,7 @@
       "isPR": false,
       "viaGoogle": false,
       "sourceKind": "news",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "0491c46b2034",
@@ -1319,7 +1344,7 @@
       "isPR": false,
       "viaGoogle": false,
       "sourceKind": "news",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "841960a5fdbe",
@@ -1361,7 +1386,7 @@
       "isPR": false,
       "viaGoogle": false,
       "sourceKind": "news",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "28f65507cdd5",
@@ -1550,7 +1575,7 @@
       "isPR": false,
       "viaGoogle": false,
       "sourceKind": "news",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "ff8f188f7e40",
@@ -1603,6 +1628,27 @@
       "summary": "",
       "publishedAt": "2026-12-10T10:03:12.000Z",
       "image": "",
+      "categories": [
+        "other"
+      ],
+      "series": [
+        "wilds"
+      ],
+      "isOfficial": false,
+      "isPR": false,
+      "viaGoogle": false,
+      "sourceKind": "news",
+      "isNew": false
+    },
+    {
+      "id": "b1d98a16b0f9",
+      "title": "モンハンワイルズの傷口攻撃は控えるべき？ 始めたばかりのプレイヤーの疑問に、武器ごとの事情の説明と、まずは楽しんでという助言が集まる",
+      "url": "https://nijimen.kusuguru.co.jp/topics/682161",
+      "host": "nijimen.kusuguru.co.jp",
+      "source": "にじめん",
+      "summary": "",
+      "publishedAt": "2026-12-10T10:02:00.000Z",
+      "image": "https://nijimen.kusuguru.co.jp/wp-content/uploads/2026/12/636a9672bf814fdd8064817dffc2f072.png",
       "categories": [
         "other"
       ],
