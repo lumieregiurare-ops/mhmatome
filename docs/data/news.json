@@ -1,18 +1,18 @@
 {
-  "updatedAt": "2026-12-13T10:30:18.488Z",
+  "updatedAt": "2026-12-13T11:00:18.138Z",
   "site": {
     "title": "モンハン速報",
     "tagline": "モンスターハンター関連のニュースを、あちこちから集めてまとめています。",
     "url": "https://mhmatome.gamelab.website/",
     "contactUrl": "https://docs.google.com/forms/d/e/1FAIpQLSesWyhmZ6sRS_ve-c3X2KqF_wC5PK2TgwgQbTKmnQltSlg5Jw/viewform"
   },
-  "total": 60,
+  "total": 59,
   "todayCount": 13,
   "categories": [
     {
       "id": "new",
       "label": "新作・発表",
-      "count": 27
+      "count": 26
     },
     {
       "id": "update",
@@ -42,7 +42,7 @@
     {
       "id": "guide",
       "label": "攻略・データ",
-      "count": 3
+      "count": 4
     },
     {
       "id": "sale",
@@ -62,7 +62,7 @@
     {
       "id": "other",
       "label": "その他",
-      "count": 26
+      "count": 25
     }
   ],
   "series": [
@@ -103,27 +103,23 @@
       "count": 6
     },
     {
-      "name": "ファミ通",
+      "name": "GameWith",
       "count": 6
     },
     {
-      "name": "GameWith",
-      "count": 5
+      "name": "ファミ通",
+      "count": 6
     },
     {
       "name": "GameBusiness.jp",
       "count": 4
     },
     {
-      "name": "電撃オンライン",
-      "count": 3
-    },
-    {
-      "name": "キャラグー",
-      "count": 3
-    },
-    {
       "name": "Game*Spark",
+      "count": 2
+    },
+    {
+      "name": "電撃オンライン",
       "count": 2
     },
     {
@@ -132,6 +128,10 @@
     },
     {
       "name": "ウォーカープラス",
+      "count": 2
+    },
+    {
+      "name": "キャラグー",
       "count": 2
     },
     {
@@ -603,12 +603,12 @@
     }
   ],
   "churn": {
-    "previousAt": "2026-12-13T10:00:15.116Z",
-    "previousCount": 73,
-    "newCount": 6
+    "previousAt": "2026-12-13T10:30:18.488Z",
+    "previousCount": 60,
+    "newCount": 1
   },
   "updateGapMin": 30,
-  "nextUpdateAt": "2026-12-13T11:00:18.488Z",
+  "nextUpdateAt": "2026-12-13T11:30:18.138Z",
   "items": [
     {
       "id": "f915dab83ef7",
@@ -629,7 +629,7 @@
       "isPR": false,
       "viaGoogle": false,
       "sourceKind": "news",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "15f7de307255",
@@ -879,6 +879,27 @@
       "isNew": false
     },
     {
+      "id": "a1ca66a11936",
+      "title": "【モンハンワイルズ】重ね着装備一覧と解放条件【モンスターハンターワイルズ】",
+      "url": "https://gamewith.jp/mhwilds/464676",
+      "host": "gamewith.jp",
+      "source": "GameWith",
+      "summary": "",
+      "publishedAt": "2026-12-12T14:13:08.000Z",
+      "image": "https://img.gamewith.jp/article/thumbnail/rectangle/464676.png?date=1727245603",
+      "categories": [
+        "guide"
+      ],
+      "series": [
+        "wilds"
+      ],
+      "isOfficial": false,
+      "isPR": false,
+      "viaGoogle": false,
+      "sourceKind": "news",
+      "isNew": true
+    },
+    {
       "id": "8690542717f6",
       "title": "【バンダイナムコオフィシャルショップ限定再販】モンスターハンター 捕獲し隊２の設置場所・発売日・ラインナップ｜ガチャガチャ",
       "url": "https://charagoo.jp/gacha/item/73b3b6d5cbe9/",
@@ -906,25 +927,6 @@
       "summary": "",
       "publishedAt": "2026-12-12T13:06:49.000Z",
       "image": "https://charagoo.jp/wp-content/uploads/2026/10/1000258592_1.jpg",
-      "categories": [
-        "new"
-      ],
-      "series": [],
-      "isOfficial": false,
-      "isPR": false,
-      "viaGoogle": false,
-      "sourceKind": "news",
-      "isNew": false
-    },
-    {
-      "id": "7d288ff90910",
-      "title": "モンスターハンター 捕獲し隊4の設置場所・発売日・ラインナップ｜ガチャガチャ",
-      "url": "https://charagoo.jp/gacha/item/819871da58d2/",
-      "host": "charagoo.jp",
-      "source": "キャラグー",
-      "summary": "",
-      "publishedAt": "2026-12-12T13:06:49.000Z",
-      "image": "https://charagoo.jp/wp-content/uploads/2025/08/1000234147_1.jpg",
       "categories": [
         "new"
       ],
@@ -1078,27 +1080,6 @@
       "isNew": false
     },
     {
-      "id": "bf27bfc55de5",
-      "title": "新型『PlayStation Portal プレーヤー ミッドナイトブラック 日本語専用』発売中。PS Plusプレミアム1カ月無料、モンハンワイルズ80％OFFコード付き",
-      "url": "https://dengekionline.com/article/202612/96920",
-      "host": "dengekionline.com",
-      "source": "電撃オンライン",
-      "summary": "",
-      "publishedAt": "2026-12-12T00:40:00.000Z",
-      "image": "https://cimg.kgl-systems.io/camion/files/96920/ogp_wZsc.jpg?x=1280",
-      "categories": [
-        "other"
-      ],
-      "series": [
-        "wilds"
-      ],
-      "isOfficial": false,
-      "isPR": false,
-      "viaGoogle": false,
-      "sourceKind": "news",
-      "isNew": true
-    },
-    {
       "id": "366e26ecc302",
       "title": "画像ページ (1/8) 【MH3G】『モンスターハンター3（トライ）G』15周年。3DS初の『モンハン』は携帯機の機能をフル活用。ブラキディオスの爆破攻撃にも泣かされた思い出【今日は何の日？】",
       "url": "https://www.famitsu.com/article/images/202612/96521/956195",
@@ -1176,7 +1157,7 @@
       "isPR": false,
       "viaGoogle": false,
       "sourceKind": "news",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "596b54605b9a",
@@ -1197,7 +1178,7 @@
       "isPR": false,
       "viaGoogle": false,
       "sourceKind": "news",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "f25295b0372c",
@@ -1218,7 +1199,7 @@
       "isPR": false,
       "viaGoogle": false,
       "sourceKind": "news",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "5f9e7833b561",
@@ -1629,7 +1610,7 @@
       "isPR": false,
       "viaGoogle": false,
       "sourceKind": "news",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "28f65507cdd5",
