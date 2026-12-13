@@ -1,18 +1,18 @@
 {
-  "updatedAt": "2026-12-13T09:00:18.463Z",
+  "updatedAt": "2026-12-13T09:30:16.912Z",
   "site": {
     "title": "モンハン速報",
     "tagline": "モンスターハンター関連のニュースを、あちこちから集めてまとめています。",
     "url": "https://mhmatome.gamelab.website/",
     "contactUrl": "https://docs.google.com/forms/d/e/1FAIpQLSesWyhmZ6sRS_ve-c3X2KqF_wC5PK2TgwgQbTKmnQltSlg5Jw/viewform"
   },
-  "total": 59,
+  "total": 60,
   "todayCount": 12,
   "categories": [
     {
       "id": "new",
       "label": "新作・発表",
-      "count": 26
+      "count": 27
     },
     {
       "id": "update",
@@ -115,6 +115,10 @@
       "count": 3
     },
     {
+      "name": "キャラグー",
+      "count": 3
+    },
+    {
       "name": "AppBank",
       "count": 3
     },
@@ -128,10 +132,6 @@
     },
     {
       "name": "ニコニコニュース",
-      "count": 2
-    },
-    {
-      "name": "キャラグー",
       "count": 2
     },
     {
@@ -607,12 +607,12 @@
     }
   ],
   "churn": {
-    "previousAt": "2026-12-13T08:30:15.762Z",
-    "previousCount": 85,
-    "newCount": 3
+    "previousAt": "2026-12-13T09:00:18.463Z",
+    "previousCount": 59,
+    "newCount": 1
   },
   "updateGapMin": 30,
-  "nextUpdateAt": "2026-12-13T09:30:18.463Z",
+  "nextUpdateAt": "2026-12-13T10:00:16.912Z",
   "items": [
     {
       "id": "15f7de307255",
@@ -902,6 +902,25 @@
       "isNew": false
     },
     {
+      "id": "7d288ff90910",
+      "title": "モンスターハンター 捕獲し隊4の設置場所・発売日・ラインナップ｜ガチャガチャ",
+      "url": "https://charagoo.jp/gacha/item/819871da58d2/",
+      "host": "charagoo.jp",
+      "source": "キャラグー",
+      "summary": "",
+      "publishedAt": "2026-12-12T13:06:49.000Z",
+      "image": "https://charagoo.jp/wp-content/uploads/2025/08/1000234147_1.jpg",
+      "categories": [
+        "new"
+      ],
+      "series": [],
+      "isOfficial": false,
+      "isPR": false,
+      "viaGoogle": false,
+      "sourceKind": "news",
+      "isNew": true
+    },
+    {
       "id": "782e03dd452a",
       "title": "画像ページ (7/7) 【モンハン】『MHP』／『MHP 3rd』が発売された日。“モンハン持ち”覚えてる？ 『ポータブル』シリーズの初代と大ヒット作が誕生した【今日は何の日？】",
       "url": "https://www.famitsu.com/article/images/202612/95120/941938",
@@ -918,7 +937,7 @@
       "isPR": false,
       "viaGoogle": false,
       "sourceKind": "news",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "8dc03c67686a",
@@ -1081,7 +1100,7 @@
       "isPR": false,
       "viaGoogle": false,
       "sourceKind": "news",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "92358aabb074",
@@ -1511,7 +1530,7 @@
       "isPR": false,
       "viaGoogle": false,
       "sourceKind": "news",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "cdbefea61a12",
