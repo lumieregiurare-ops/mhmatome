@@ -1,13 +1,13 @@
 {
-  "updatedAt": "2026-12-14T04:00:19.430Z",
+  "updatedAt": "2026-12-14T04:30:17.000Z",
   "site": {
     "title": "モンハン速報",
     "tagline": "モンスターハンター関連のニュースを、あちこちから集めてまとめています。",
     "url": "https://mhmatome.gamelab.website/",
     "contactUrl": "https://docs.google.com/forms/d/e/1FAIpQLSesWyhmZ6sRS_ve-c3X2KqF_wC5PK2TgwgQbTKmnQltSlg5Jw/viewform"
   },
-  "total": 69,
-  "todayCount": 7,
+  "total": 70,
+  "todayCount": 8,
   "categories": [
     {
       "id": "new",
@@ -62,7 +62,7 @@
     {
       "id": "other",
       "label": "その他",
-      "count": 32
+      "count": 33
     }
   ],
   "series": [
@@ -79,12 +79,12 @@
     {
       "id": "world",
       "label": "ワールド / アイスボーン",
-      "count": 4
+      "count": 3
     },
     {
       "id": "now",
       "label": "Now",
-      "count": 1
+      "count": 2
     },
     {
       "id": "stories",
@@ -100,11 +100,11 @@
   "sources": [
     {
       "name": "GameWith",
-      "count": 13
+      "count": 14
     },
     {
       "name": "Howl.Link",
-      "count": 8
+      "count": 7
     },
     {
       "name": "AUTOMATON",
@@ -157,6 +157,10 @@
     {
       "name": "https://iyusuke.jp/",
       "count": 2
+    },
+    {
+      "name": "ガジェット通信",
+      "count": 1
     },
     {
       "name": "shiritomo",
@@ -377,21 +381,22 @@
       ]
     },
     {
-      "id": "77c214be53ac",
-      "title": "【先行レポート】『モンスターハンター Now』シーズン12でタマミツネ希少種ら新モンスター3種が登場 武器図鑑を埋める「装備マスタリー」実装や冬祭りも開催",
+      "id": "298eb350a386",
+      "title": "『モンハンNow』最新モンスター3頭に挑戦!! タマミツネ希少種・ディノバルド亜種・ダイミョウザザミ先行体験リポート【動画付き】",
       "summary": "",
-      "url": "https://gamebiz.jp/news/436713",
-      "image": "https://i3.gamebiz.jp/media/8b73f103-002a-41be-86f7-707bd35ec57d.jpg",
-      "leadSource": "gamebiz【ゲームビズ】",
-      "publishedAt": "2026-12-13T14:30:00.000Z",
+      "url": "https://getnews.jp/archives/3761408",
+      "image": "https://rensai.jp/wp-content/uploads/2026/12/ddde27c54617759319d111b54d162756.jpg",
+      "leadSource": "ガジェット通信",
+      "publishedAt": "2026-12-14T01:30:21.000Z",
       "sourceCount": 2,
       "articleCount": 2,
       "categories": [
+        "other",
         "guide"
       ],
       "keywords": [
-        "now",
-        "装備"
+        "モンハンNow",
+        "now"
       ],
       "articles": [
         {
@@ -485,12 +490,12 @@
     }
   ],
   "churn": {
-    "previousAt": "2026-12-14T03:30:16.155Z",
-    "previousCount": 78,
-    "newCount": 7
+    "previousAt": "2026-12-14T04:00:19.430Z",
+    "previousCount": 69,
+    "newCount": 2
   },
   "updateGapMin": 30,
-  "nextUpdateAt": "2026-12-14T04:30:19.430Z",
+  "nextUpdateAt": "2026-12-14T05:00:17.000Z",
   "items": [
     {
       "id": "794889872f1e",
@@ -512,6 +517,27 @@
       "viaGoogle": false,
       "sourceKind": "news",
       "isNew": false
+    },
+    {
+      "id": "298eb350a386",
+      "title": "『モンハンNow』最新モンスター3頭に挑戦!! タマミツネ希少種・ディノバルド亜種・ダイミョウザザミ先行体験リポート【動画付き】",
+      "url": "https://getnews.jp/archives/3761408",
+      "host": "getnews.jp",
+      "source": "ガジェット通信",
+      "summary": "",
+      "publishedAt": "2026-12-14T01:30:21.000Z",
+      "image": "https://rensai.jp/wp-content/uploads/2026/12/ddde27c54617759319d111b54d162756.jpg",
+      "categories": [
+        "other"
+      ],
+      "series": [
+        "now"
+      ],
+      "isOfficial": false,
+      "isPR": false,
+      "viaGoogle": false,
+      "sourceKind": "news",
+      "isNew": true
     },
     {
       "id": "031bbf22f5e1",
@@ -675,7 +701,7 @@
       "isPR": false,
       "viaGoogle": false,
       "sourceKind": "news",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "f49151c38d80",
@@ -697,6 +723,27 @@
       "viaGoogle": false,
       "sourceKind": "news",
       "isNew": false
+    },
+    {
+      "id": "4cd467a24cc4",
+      "title": "【アセンダンス】双剣の操作と新要素・ブーストアクション【モンハンワイルズ】",
+      "url": "https://gamewith.jp/mhwilds/577734",
+      "host": "gamewith.jp",
+      "source": "GameWith",
+      "summary": "",
+      "publishedAt": "2026-12-13T13:49:14.000Z",
+      "image": "https://img.gamewith.jp/article/thumbnail/rectangle/577734.png?date=1789765976",
+      "categories": [
+        "other"
+      ],
+      "series": [
+        "wilds"
+      ],
+      "isOfficial": false,
+      "isPR": false,
+      "viaGoogle": false,
+      "sourceKind": "news",
+      "isNew": true
     },
     {
       "id": "46ab930cbc6c",
@@ -760,7 +807,7 @@
       "isPR": false,
       "viaGoogle": false,
       "sourceKind": "news",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "e08e6c8ea2a8",
@@ -968,7 +1015,7 @@
       "isPR": false,
       "viaGoogle": false,
       "sourceKind": "news",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "55b0bd5ff9cd",
@@ -1126,7 +1173,7 @@
       "isPR": false,
       "viaGoogle": false,
       "sourceKind": "news",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "8dc03c67686a",
@@ -1247,7 +1294,7 @@
       "isPR": false,
       "viaGoogle": false,
       "sourceKind": "news",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "537945f65f2f",
@@ -1391,28 +1438,6 @@
       "isNew": false
     },
     {
-      "id": "2ae85b15ece2",
-      "title": "【MHWilds】今日のラギアクルス 2026.12.12 - 14.51",
-      "url": "https://t.co/T4OSXvgHE2",
-      "host": "t.co",
-      "source": "Howl.Link",
-      "summary": "",
-      "publishedAt": "2026-12-11T15:23:59.000Z",
-      "image": "",
-      "categories": [
-        "other"
-      ],
-      "series": [
-        "wilds",
-        "world"
-      ],
-      "isOfficial": false,
-      "isPR": false,
-      "viaGoogle": false,
-      "sourceKind": "news",
-      "isNew": false
-    },
-    {
       "id": "5ffebb0ec647",
       "title": "【鼓膜破壊型モンハン】モンスターハンターワイルズ第143回 楽しくたくさん狩ろう！【参加型】初見大歓迎🔰",
       "url": "https://t.co/BZ4lwpAoh5",
@@ -1473,7 +1498,7 @@
       "isPR": false,
       "viaGoogle": false,
       "sourceKind": "news",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "c53ed2988302",
@@ -1567,7 +1592,7 @@
       "source": "ワイルズ公式（Steam）",
       "summary": "Following the release of new game footage for Monster Hunter Wilds: Ascendance, releasing 2027, we have also announced that the Open Beta Test will be live lat…",
       "publishedAt": "2026-12-11T09:20:54.000Z",
-      "image": "https://clan.fastly.steamstatic.com/images/44795648/ef8725c1cb233dce4f7c66af9e71ff406a84d270.png",
+      "image": "https://clan.akamai.steamstatic.com/images/44795648/ef8725c1cb233dce4f7c66af9e71ff406a84d270.png",
       "categories": [
         "other"
       ],
@@ -1639,7 +1664,7 @@
       "isPR": true,
       "viaGoogle": false,
       "sourceKind": "news",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "30f0ec8ca0ea",
