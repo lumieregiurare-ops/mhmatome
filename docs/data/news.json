@@ -1,18 +1,18 @@
 {
-  "updatedAt": "2026-12-14T06:00:16.582Z",
+  "updatedAt": "2026-12-14T06:30:17.075Z",
   "site": {
     "title": "モンハン速報",
     "tagline": "モンスターハンター関連のニュースを、あちこちから集めてまとめています。",
     "url": "https://mhmatome.gamelab.website/",
     "contactUrl": "https://docs.google.com/forms/d/e/1FAIpQLSesWyhmZ6sRS_ve-c3X2KqF_wC5PK2TgwgQbTKmnQltSlg5Jw/viewform"
   },
-  "total": 70,
+  "total": 67,
   "todayCount": 11,
   "categories": [
     {
       "id": "new",
       "label": "新作・発表",
-      "count": 24
+      "count": 23
     },
     {
       "id": "update",
@@ -42,7 +42,7 @@
     {
       "id": "guide",
       "label": "攻略・データ",
-      "count": 7
+      "count": 6
     },
     {
       "id": "sale",
@@ -57,7 +57,7 @@
     {
       "id": "sales",
       "label": "売上・記録",
-      "count": 4
+      "count": 2
     },
     {
       "id": "other",
@@ -69,7 +69,7 @@
     {
       "id": "wilds",
       "label": "ワイルズ",
-      "count": 47
+      "count": 45
     },
     {
       "id": "rise",
@@ -94,25 +94,25 @@
     {
       "id": "outlanders",
       "label": "アウトランダーズ",
-      "count": 1
+      "count": 0
     }
   ],
   "sources": [
     {
       "name": "GameWith",
-      "count": 15
+      "count": 14
     },
     {
       "name": "Howl.Link",
       "count": 7
     },
     {
-      "name": "AUTOMATON",
+      "name": "ファミ通",
       "count": 5
     },
     {
-      "name": "ファミ通",
-      "count": 4
+      "name": "AUTOMATON",
+      "count": 5
     },
     {
       "name": "ウォーカープラス",
@@ -147,7 +147,7 @@
       "count": 2
     },
     {
-      "name": "https://iyusuke.jp/",
+      "name": "PR TIMES",
       "count": 2
     },
     {
@@ -183,10 +183,6 @@
       "count": 1
     },
     {
-      "name": "ニコニコニュース",
-      "count": 1
-    },
-    {
       "name": "ワイルズ公式（Steam）",
       "count": 1
     },
@@ -195,7 +191,7 @@
       "count": 1
     },
     {
-      "name": "PR TIMES",
+      "name": "https://iyusuke.jp/",
       "count": 1
     },
     {
@@ -208,14 +204,6 @@
     },
     {
       "name": "Gamer",
-      "count": 1
-    },
-    {
-      "name": "コラボカフェ",
-      "count": 1
-    },
-    {
-      "name": "LevelUp Logy",
       "count": 1
     },
     {
@@ -232,8 +220,8 @@
       "image": "https://hashout.jp/wp-content/uploads/2026/12/2131766900975620528-img-1200x675.png",
       "leadSource": "shiritomo",
       "publishedAt": "2026-12-13T04:10:04.000Z",
-      "sourceCount": 6,
-      "articleCount": 8,
+      "sourceCount": 5,
+      "articleCount": 7,
       "categories": [
         "other",
         "new"
@@ -241,7 +229,7 @@
       "keywords": [
         "モンハンワイルズ",
         "アセンダンス",
-        "ベータテスト"
+        "参加"
       ],
       "articles": [
         {
@@ -284,13 +272,6 @@
           "url": "https://news.denfaminicogamer.jp/news/261211h/attachment/sub5-3608",
           "source": "電ファミニコゲーマー",
           "publishedAt": "2026-12-11T07:04:02.000Z",
-          "isPR": false
-        },
-        {
-          "title": "『モンスターハンターワイルズ：アセンダンス』無料オープンベータテストが本日開始！ 新モンスターや全武器種の新アクションを体験可能",
-          "url": "https://leveluplogy.jp/archives/45269",
-          "source": "LevelUp Logy",
-          "publishedAt": "2026-12-11T06:07:02.000Z",
           "isPR": false
         }
       ]
@@ -505,12 +486,12 @@
     }
   ],
   "churn": {
-    "previousAt": "2026-12-14T05:30:19.708Z",
-    "previousCount": 68,
-    "newCount": 4
+    "previousAt": "2026-12-14T06:00:16.582Z",
+    "previousCount": 70,
+    "newCount": 1
   },
   "updateGapMin": 30,
-  "nextUpdateAt": "2026-12-14T06:30:16.582Z",
+  "nextUpdateAt": "2026-12-14T07:00:17.075Z",
   "items": [
     {
       "id": "e28bcf6773e8",
@@ -817,7 +798,7 @@
       "isPR": false,
       "viaGoogle": false,
       "sourceKind": "news",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "0b25ccab1014",
@@ -924,27 +905,6 @@
       "viaGoogle": false,
       "sourceKind": "news",
       "isNew": false
-    },
-    {
-      "id": "4d8236f8bea1",
-      "title": "【アウトランダーズ】リセマラ当たりランキング【モンハンアウトランダーズ】",
-      "url": "https://gamewith.jp/mhoutlanders/531925",
-      "host": "gamewith.jp",
-      "source": "GameWith",
-      "summary": "",
-      "publishedAt": "2026-12-13T06:01:12.000Z",
-      "image": "https://img.gamewith.jp/article/thumbnail/rectangle/531925.png?date=1793082273",
-      "categories": [
-        "sales"
-      ],
-      "series": [
-        "outlanders"
-      ],
-      "isOfficial": false,
-      "isPR": false,
-      "viaGoogle": false,
-      "sourceKind": "news",
-      "isNew": true
     },
     {
       "id": "15f7de307255",
@@ -1267,7 +1227,7 @@
       "isPR": false,
       "viaGoogle": false,
       "sourceKind": "news",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "d9e4ebe24626",
@@ -1368,7 +1328,7 @@
       "isPR": false,
       "viaGoogle": false,
       "sourceKind": "news",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "537945f65f2f",
@@ -1476,6 +1436,25 @@
       "isNew": false
     },
     {
+      "id": "366e26ecc302",
+      "title": "画像ページ (1/8) 【MH3G】『モンスターハンター3（トライ）G』15周年。3DS初の『モンハン』は携帯機の機能をフル活用。ブラキディオスの爆破攻撃にも泣かされた思い出【今日は何の日？】",
+      "url": "https://www.famitsu.com/article/images/202612/96521/956195",
+      "host": "famitsu.com",
+      "source": "ファミ通",
+      "summary": "",
+      "publishedAt": "2026-12-11T23:40:40.000Z",
+      "image": "https://cimg.kgl-systems.io/camion/files/famitsu/96521/a6bd8407bf6d5ceee8602e3fad4c3511f.jpg?x=1280",
+      "categories": [
+        "other"
+      ],
+      "series": [],
+      "isOfficial": false,
+      "isPR": false,
+      "viaGoogle": false,
+      "sourceKind": "news",
+      "isNew": true
+    },
+    {
       "id": "92358aabb074",
       "title": "画像ページ (7/8) 【MH3G】『モンスターハンター3（トライ）G』15周年。3DS初の『モンハン』は携帯機の機能をフル活用。ブラキディオスの爆破攻撃にも泣かされた思い出【今日は何の日？】",
       "url": "https://www.famitsu.com/article/images/202612/96521/956200",
@@ -1486,25 +1465,6 @@
       "image": "https://cimg.kgl-systems.io/camion/files/famitsu/96521/a135007e7085979a7d5b41ce54c0e54d7.jpg?x=1280",
       "categories": [
         "other"
-      ],
-      "series": [],
-      "isOfficial": false,
-      "isPR": false,
-      "viaGoogle": false,
-      "sourceKind": "news",
-      "isNew": false
-    },
-    {
-      "id": "378ea305fb81",
-      "title": "「モンスターハンター」グッズコーナーの装飾を更新！",
-      "url": "https://news.nicovideo.jp/watch/nw20117520",
-      "host": "news.nicovideo.jp",
-      "source": "ニコニコニュース",
-      "summary": "",
-      "publishedAt": "2026-12-11T18:00:24.000Z",
-      "image": "",
-      "categories": [
-        "goods"
       ],
       "series": [],
       "isOfficial": false,
@@ -1722,6 +1682,25 @@
       "isNew": false
     },
     {
+      "id": "378ea305fb81",
+      "title": "「モンスターハンター」グッズコーナーの装飾を更新！",
+      "url": "https://prtimes.jp/main/html/rd/p/000006214.000013450.html",
+      "host": "prtimes.jp",
+      "source": "PR TIMES",
+      "summary": "",
+      "publishedAt": "2026-12-11T08:00:02.000Z",
+      "image": "https://prcdn.freetls.fastly.net/release_image/13450/6214/13450-6214-a04fc323966e3db8e3b90d56c8b8c711-1012x282.png?format=jpeg&auto=webp&fit=bounds&width=2400&height=1260",
+      "categories": [
+        "goods"
+      ],
+      "series": [],
+      "isOfficial": false,
+      "isPR": true,
+      "viaGoogle": false,
+      "sourceKind": "news",
+      "isNew": false
+    },
+    {
       "id": "cd7a39fcf675",
       "title": "『モンハンライズ』×『ロックマンX DiVE』コラボ第2弾開催！赫耀ノゼロ＆ジンオウアイリスが登場！",
       "url": "https://prtimes.jp/main/html/rd/p/000002930.000013450.html",
@@ -1738,28 +1717,6 @@
       ],
       "isOfficial": false,
       "isPR": true,
-      "viaGoogle": false,
-      "sourceKind": "news",
-      "isNew": false
-    },
-    {
-      "id": "30f0ec8ca0ea",
-      "title": "モンハンワイルズ攻略まとめ｜最新の最強武器ランキング（全14武器種）・ストーリー攻略",
-      "url": "https://iyusuke.jp/mhws-update/",
-      "host": "iyusuke.jp",
-      "source": "https://iyusuke.jp/",
-      "summary": "",
-      "publishedAt": "2026-12-11T08:00:00.000Z",
-      "image": "https://iyusuke.jp/wp-content/uploads/2026/06/mhws-matome-2.webp",
-      "categories": [
-        "guide",
-        "sales"
-      ],
-      "series": [
-        "wilds"
-      ],
-      "isOfficial": false,
-      "isPR": false,
       "viaGoogle": false,
       "sourceKind": "news",
       "isNew": false
@@ -1878,46 +1835,6 @@
       "summary": "",
       "publishedAt": "2026-12-11T06:40:00.000Z",
       "image": "",
-      "categories": [
-        "new"
-      ],
-      "series": [
-        "wilds"
-      ],
-      "isOfficial": false,
-      "isPR": false,
-      "viaGoogle": false,
-      "sourceKind": "news",
-      "isNew": false
-    },
-    {
-      "id": "620c52c15220",
-      "title": "モンスターハンター 捕獲し隊5 カプセルトイ 12月第4週より発売!",
-      "url": "https://collabo-cafe.com/events/collabo/monsterhunter-hokakushitai5-capsuletoy-2026/",
-      "host": "collabo-cafe.com",
-      "source": "コラボカフェ",
-      "summary": "",
-      "publishedAt": "2026-12-11T06:12:42.000Z",
-      "image": "https://collabo-cafe.com/wp-content/uploads/monsterhunter-hokakushitai5-2026-visual.jpg",
-      "categories": [
-        "other"
-      ],
-      "series": [],
-      "isOfficial": false,
-      "isPR": false,
-      "viaGoogle": false,
-      "sourceKind": "news",
-      "isNew": false
-    },
-    {
-      "id": "fa82d22e3e9d",
-      "title": "『モンスターハンターワイルズ：アセンダンス』無料オープンベータテストが本日開始！ 新モンスターや全武器種の新アクションを体験可能",
-      "url": "https://leveluplogy.jp/archives/45269",
-      "host": "leveluplogy.jp",
-      "source": "LevelUp Logy",
-      "summary": "",
-      "publishedAt": "2026-12-11T06:07:02.000Z",
-      "image": "https://leveluplogy.jp/wp-content/uploads/2026/12/main_R-50.jpg",
       "categories": [
         "new"
       ],
