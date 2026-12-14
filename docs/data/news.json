@@ -1,13 +1,13 @@
 {
-  "updatedAt": "2026-12-14T06:30:17.075Z",
+  "updatedAt": "2026-12-14T07:00:15.091Z",
   "site": {
     "title": "モンハン速報",
     "tagline": "モンスターハンター関連のニュースを、あちこちから集めてまとめています。",
     "url": "https://mhmatome.gamelab.website/",
     "contactUrl": "https://docs.google.com/forms/d/e/1FAIpQLSesWyhmZ6sRS_ve-c3X2KqF_wC5PK2TgwgQbTKmnQltSlg5Jw/viewform"
   },
-  "total": 67,
-  "todayCount": 11,
+  "total": 69,
+  "todayCount": 12,
   "categories": [
     {
       "id": "new",
@@ -42,7 +42,7 @@
     {
       "id": "guide",
       "label": "攻略・データ",
-      "count": 6
+      "count": 7
     },
     {
       "id": "sale",
@@ -57,19 +57,19 @@
     {
       "id": "sales",
       "label": "売上・記録",
-      "count": 2
+      "count": 3
     },
     {
       "id": "other",
       "label": "その他",
-      "count": 33
+      "count": 34
     }
   ],
   "series": [
     {
       "id": "wilds",
       "label": "ワイルズ",
-      "count": 45
+      "count": 47
     },
     {
       "id": "rise",
@@ -100,7 +100,7 @@
   "sources": [
     {
       "name": "GameWith",
-      "count": 14
+      "count": 15
     },
     {
       "name": "Howl.Link",
@@ -151,6 +151,10 @@
       "count": 2
     },
     {
+      "name": "https://iyusuke.jp/",
+      "count": 2
+    },
+    {
       "name": "リアルサウンド",
       "count": 1
     },
@@ -183,6 +187,10 @@
       "count": 1
     },
     {
+      "name": "Gamer",
+      "count": 1
+    },
+    {
       "name": "ワイルズ公式（Steam）",
       "count": 1
     },
@@ -191,19 +199,11 @@
       "count": 1
     },
     {
-      "name": "https://iyusuke.jp/",
-      "count": 1
-    },
-    {
       "name": "Infoseek",
       "count": 1
     },
     {
       "name": "4Gamer.net",
-      "count": 1
-    },
-    {
-      "name": "Gamer",
       "count": 1
     },
     {
@@ -486,12 +486,12 @@
     }
   ],
   "churn": {
-    "previousAt": "2026-12-14T06:00:16.582Z",
-    "previousCount": 70,
-    "newCount": 1
+    "previousAt": "2026-12-14T06:30:17.075Z",
+    "previousCount": 67,
+    "newCount": 2
   },
   "updateGapMin": 30,
-  "nextUpdateAt": "2026-12-14T07:00:17.075Z",
+  "nextUpdateAt": "2026-12-14T07:30:15.091Z",
   "items": [
     {
       "id": "e28bcf6773e8",
@@ -511,6 +511,27 @@
       "viaGoogle": false,
       "sourceKind": "news",
       "isNew": false
+    },
+    {
+      "id": "0b68bd1287fd",
+      "title": "【アセンダンス】片手剣の操作と新要素・ブーストアクション【モンハンワイルズ】",
+      "url": "https://gamewith.jp/mhwilds/577790",
+      "host": "gamewith.jp",
+      "source": "GameWith",
+      "summary": "",
+      "publishedAt": "2026-12-14T04:45:23.000Z",
+      "image": "https://img.gamewith.jp/article/thumbnail/rectangle/577790.png?date=1789746410",
+      "categories": [
+        "other"
+      ],
+      "series": [
+        "wilds"
+      ],
+      "isOfficial": false,
+      "isPR": false,
+      "viaGoogle": false,
+      "sourceKind": "news",
+      "isNew": true
     },
     {
       "id": "b5f330c6eac7",
@@ -1452,7 +1473,7 @@
       "isPR": false,
       "viaGoogle": false,
       "sourceKind": "news",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "92358aabb074",
@@ -1621,6 +1642,27 @@
       "isNew": false
     },
     {
+      "id": "1f9ed83b437c",
+      "title": "「モンスターハンターワイルズ：アセンダンス」オープンベータテストが開催！アラケータの狩猟、テオ・テスカトルの討伐を目指すクエストが登場",
+      "url": "https://www.gamer.ne.jp/news/202612110054/image/7/",
+      "host": "gamer.ne.jp",
+      "source": "Gamer",
+      "summary": "",
+      "publishedAt": "2026-12-11T09:56:19.000Z",
+      "image": "",
+      "categories": [
+        "new"
+      ],
+      "series": [
+        "wilds"
+      ],
+      "isOfficial": false,
+      "isPR": false,
+      "viaGoogle": false,
+      "sourceKind": "news",
+      "isNew": false
+    },
+    {
       "id": "9e9463e3e8e1",
       "title": "Monster Hunter Wilds: Ascendance Beta Test",
       "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851729137118523",
@@ -1628,7 +1670,7 @@
       "source": "ワイルズ公式（Steam）",
       "summary": "Following the release of new game footage for Monster Hunter Wilds: Ascendance, releasing 2027, we have also announced that the Open Beta Test will be live lat…",
       "publishedAt": "2026-12-11T09:20:54.000Z",
-      "image": "https://clan.fastly.steamstatic.com/images/44795648/ef8725c1cb233dce4f7c66af9e71ff406a84d270.png",
+      "image": "https://clan.akamai.steamstatic.com/images/44795648/ef8725c1cb233dce4f7c66af9e71ff406a84d270.png",
       "categories": [
         "other"
       ],
@@ -1720,6 +1762,28 @@
       "viaGoogle": false,
       "sourceKind": "news",
       "isNew": false
+    },
+    {
+      "id": "30f0ec8ca0ea",
+      "title": "モンハンワイルズ攻略まとめ｜最新の最強武器ランキング（全14武器種）・ストーリー攻略",
+      "url": "https://iyusuke.jp/mhws-update/",
+      "host": "iyusuke.jp",
+      "source": "https://iyusuke.jp/",
+      "summary": "",
+      "publishedAt": "2026-12-11T08:00:00.000Z",
+      "image": "https://iyusuke.jp/wp-content/uploads/2026/06/mhws-matome-2.webp",
+      "categories": [
+        "guide",
+        "sales"
+      ],
+      "series": [
+        "wilds"
+      ],
+      "isOfficial": false,
+      "isPR": false,
+      "viaGoogle": false,
+      "sourceKind": "news",
+      "isNew": true
     },
     {
       "id": "5636b69caf22",
@@ -1816,27 +1880,6 @@
       "image": "https://automaton-media.com/wp-content/uploads/2026/12/20261211-484443-header.jpg",
       "categories": [
         "other"
-      ],
-      "series": [
-        "wilds"
-      ],
-      "isOfficial": false,
-      "isPR": false,
-      "viaGoogle": false,
-      "sourceKind": "news",
-      "isNew": false
-    },
-    {
-      "id": "1f9ed83b437c",
-      "title": "「モンスターハンターワイルズ：アセンダンス」オープンベータテストが開催！アラケータの狩猟、テオ・テスカトルの討伐を目指すクエストが登場",
-      "url": "https://www.gamer.ne.jp/news/202612110054/",
-      "host": "gamer.ne.jp",
-      "source": "Gamer",
-      "summary": "",
-      "publishedAt": "2026-12-11T06:40:00.000Z",
-      "image": "",
-      "categories": [
-        "new"
       ],
       "series": [
         "wilds"
