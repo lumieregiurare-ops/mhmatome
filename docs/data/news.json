@@ -1,18 +1,18 @@
 {
-  "updatedAt": "2026-12-14T10:00:20.149Z",
+  "updatedAt": "2026-12-14T10:30:17.723Z",
   "site": {
     "title": "モンハン速報",
     "tagline": "モンスターハンター関連のニュースを、あちこちから集めてまとめています。",
     "url": "https://mhmatome.gamelab.website/",
     "contactUrl": "https://docs.google.com/forms/d/e/1FAIpQLSesWyhmZ6sRS_ve-c3X2KqF_wC5PK2TgwgQbTKmnQltSlg5Jw/viewform"
   },
-  "total": 70,
+  "total": 71,
   "todayCount": 21,
   "categories": [
     {
       "id": "new",
       "label": "新作・発表",
-      "count": 21
+      "count": 22
     },
     {
       "id": "update",
@@ -116,6 +116,10 @@
     },
     {
       "name": "キャラグー",
+      "count": 4
+    },
+    {
+      "name": "Game*Spark",
       "count": 3
     },
     {
@@ -124,10 +128,6 @@
     },
     {
       "name": "Otakugame.fr",
-      "count": 2
-    },
-    {
-      "name": "Game*Spark",
       "count": 2
     },
     {
@@ -141,10 +141,6 @@
     {
       "name": "ニコニコニュース",
       "count": 2
-    },
-    {
-      "name": "インサイド",
-      "count": 1
     },
     {
       "name": "Yahoo!ニュース",
@@ -225,7 +221,7 @@
       "leadSource": "Howl.Link",
       "publishedAt": "2026-12-14T09:00:06.000Z",
       "sourceCount": 3,
-      "articleCount": 13,
+      "articleCount": 14,
       "categories": [
         "new",
         "other"
@@ -380,7 +376,7 @@
         },
         {
           "title": "『モンハンワイルズ：アセンダンス』ベータテスト参加ページ公開！",
-          "url": "https://www.gamebusiness.jp/article/2026/12/11/29113.html",
+          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1QckVKU2hsbEFydnNYUGt2dER1QnNaNnpoYWFTcmNiMnoyR2cyc3hrYzdIV0xXc2JiV2VmLTFhdDZyYnF2UFMxa0tnVUFiVVh3OHdxVERSd1NVdl9jNUpCQ0tMcUxfeFp0?oc=5",
           "source": "GameBusiness.jp",
           "publishedAt": "2026-12-11T11:45:03.000Z",
           "isPR": false
@@ -540,13 +536,34 @@
     }
   ],
   "churn": {
-    "previousAt": "2026-12-14T09:30:17.186Z",
+    "previousAt": "2026-12-14T10:00:20.149Z",
     "previousCount": 70,
-    "newCount": 3
+    "newCount": 2
   },
   "updateGapMin": 30,
-  "nextUpdateAt": "2026-12-14T10:30:20.149Z",
+  "nextUpdateAt": "2026-12-14T11:00:17.723Z",
   "items": [
+    {
+      "id": "614641465330",
+      "title": "ハリウッドザコシショウが『モンハンワイルズ』『スト6』の世界で大暴れ！『バイオハザード』歴30年のゲーム愛を“誇張抜き”で語る映像も",
+      "url": "http://www.gamespark.jp/article/2026/12/14/176116.html",
+      "host": "gamespark.jp",
+      "source": "Game*Spark",
+      "summary": "ハリウッドザコシショウさんが「CAPCOM WINTER SALE」のCMに出演。インタビュー映像や撮影の裏側を収めたメイキング映像も公開されています。",
+      "publishedAt": "2026-12-14T10:15:03.000Z",
+      "image": "http://www.gamespark.jp/imgs/rss/1230676.jpg",
+      "categories": [
+        "other"
+      ],
+      "series": [
+        "wilds"
+      ],
+      "isOfficial": false,
+      "isPR": false,
+      "viaGoogle": false,
+      "sourceKind": "news",
+      "isNew": false
+    },
     {
       "id": "e34c113a891c",
       "title": "【初見】モンハンワイルズ アセンダンス体験版 #2 新モンスター「アラケータ」にはじめて挑んでみた【時磐タケ】",
@@ -558,27 +575,6 @@
       "image": "",
       "categories": [
         "new"
-      ],
-      "series": [
-        "wilds"
-      ],
-      "isOfficial": false,
-      "isPR": false,
-      "viaGoogle": false,
-      "sourceKind": "news",
-      "isNew": true
-    },
-    {
-      "id": "614641465330",
-      "title": "ハリウッドザコシショウが『モンハンワイルズ』『スト6』の世界で大暴れ！『バイオハザード』歴30年のゲーム愛を“誇張抜き”で語る映像も",
-      "url": "https://www.inside-games.jp/article/2026/12/14/192670.html",
-      "host": "inside-games.jp",
-      "source": "インサイド",
-      "summary": "ハリウッドザコシショウさんが「CAPCOM WINTER SALE」のCMに出演。インタビュー映像や撮影の裏側を収めたメイキング映像も公開されています。",
-      "publishedAt": "2026-12-14T09:00:03.000Z",
-      "image": "https://www.inside-games.jp/imgs/rss/1820308.jpg",
-      "categories": [
-        "other"
       ],
       "series": [
         "wilds"
@@ -650,7 +646,7 @@
       "isPR": false,
       "viaGoogle": false,
       "sourceKind": "news",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "5cb07b2b0347",
@@ -1045,27 +1041,6 @@
       "isNew": false
     },
     {
-      "id": "52788ae2dac3",
-      "title": "【アセンダンス】太刀の新要素とブーストアクション【モンハンワイルズ】",
-      "url": "https://gamewith.jp/mhwilds/452299",
-      "host": "gamewith.jp",
-      "source": "GameWith",
-      "summary": "",
-      "publishedAt": "2026-12-13T12:55:29.000Z",
-      "image": "https://img.gamewith.jp/article/thumbnail/rectangle/452299.png?date=1789747738",
-      "categories": [
-        "other"
-      ],
-      "series": [
-        "wilds"
-      ],
-      "isOfficial": false,
-      "isPR": false,
-      "viaGoogle": false,
-      "sourceKind": "news",
-      "isNew": true
-    },
-    {
       "id": "db934e5b0374",
       "title": "【モンハンワイルズ】チャプター5攻略チャート【モンスターハンターワイルズ】",
       "url": "https://gamewith.jp/mhwilds/485458",
@@ -1128,6 +1103,27 @@
       "viaGoogle": false,
       "sourceKind": "news",
       "isNew": false
+    },
+    {
+      "id": "cb703a4be3d4",
+      "title": "【モンハンワイルズ】モンスター一覧と弱点早見表（全34体）【モンスターハンターワイルズ】",
+      "url": "https://gamewith.jp/mhwilds/452222",
+      "host": "gamewith.jp",
+      "source": "GameWith",
+      "summary": "",
+      "publishedAt": "2026-12-13T11:06:14.000Z",
+      "image": "https://img.gamewith.jp/article/thumbnail/rectangle/452222.png?date=1717659746",
+      "categories": [
+        "other"
+      ],
+      "series": [
+        "wilds"
+      ],
+      "isOfficial": false,
+      "isPR": false,
+      "viaGoogle": false,
+      "sourceKind": "news",
+      "isNew": true
     },
     {
       "id": "f915dab83ef7",
@@ -1414,6 +1410,25 @@
       "viaGoogle": false,
       "sourceKind": "news",
       "isNew": false
+    },
+    {
+      "id": "25b1288a7cc1",
+      "title": "モンスターハンター 捕獲し隊の設置場所・発売日・ラインナップ｜ガチャガチャ",
+      "url": "https://charagoo.jp/gacha/item/8b2426f39891/",
+      "host": "charagoo.jp",
+      "source": "キャラグー",
+      "summary": "",
+      "publishedAt": "2026-12-12T13:06:49.000Z",
+      "image": "https://charagoo.jp/wp-content/uploads/2025/08/1000203700_1.jpg",
+      "categories": [
+        "new"
+      ],
+      "series": [],
+      "isOfficial": false,
+      "isPR": false,
+      "viaGoogle": false,
+      "sourceKind": "news",
+      "isNew": true
     },
     {
       "id": "8690542717f6",
@@ -1783,12 +1798,12 @@
     {
       "id": "5f9e7833b561",
       "title": "『モンハンワイルズ：アセンダンス』ベータテスト参加ページ公開！",
-      "url": "https://www.gamebusiness.jp/article/2026/12/11/29113.html",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1QckVKU2hsbEFydnNYUGt2dER1QnNaNnpoYWFTcmNiMnoyR2cyc3hrYzdIV0xXc2JiV2VmLTFhdDZyYnF2UFMxa0tnVUFiVVh3OHdxVERSd1NVdl9jNUpCQ0tMcUxfeFp0?oc=5",
       "host": "gamebusiness.jp",
       "source": "GameBusiness.jp",
       "summary": "",
       "publishedAt": "2026-12-11T11:45:03.000Z",
-      "image": "https://www.gamebusiness.jp/imgs/ogp_f/208955.jpg",
+      "image": "",
       "categories": [
         "new"
       ],
@@ -1797,7 +1812,7 @@
       ],
       "isOfficial": false,
       "isPR": false,
-      "viaGoogle": false,
+      "viaGoogle": true,
       "sourceKind": "news",
       "isNew": false
     },
