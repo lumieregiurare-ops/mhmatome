@@ -1,18 +1,18 @@
 {
-  "updatedAt": "2026-12-15T00:00:19.852Z",
+  "updatedAt": "2026-12-15T00:30:17.784Z",
   "site": {
     "title": "モンハン速報",
     "tagline": "モンスターハンター関連のニュースを、あちこちから集めてまとめています。",
     "url": "https://mhmatome.gamelab.website/",
     "contactUrl": "https://docs.google.com/forms/d/e/1FAIpQLSesWyhmZ6sRS_ve-c3X2KqF_wC5PK2TgwgQbTKmnQltSlg5Jw/viewform"
   },
-  "total": 64,
-  "todayCount": 4,
+  "total": 65,
+  "todayCount": 5,
   "categories": [
     {
       "id": "new",
       "label": "新作・発表",
-      "count": 19
+      "count": 20
     },
     {
       "id": "update",
@@ -69,7 +69,7 @@
     {
       "id": "wilds",
       "label": "ワイルズ",
-      "count": 43
+      "count": 45
     },
     {
       "id": "rise",
@@ -104,11 +104,7 @@
     },
     {
       "name": "GameWith",
-      "count": 8
-    },
-    {
-      "name": "ファミ通",
-      "count": 5
+      "count": 10
     },
     {
       "name": "AUTOMATON",
@@ -117,6 +113,10 @@
     {
       "name": "キャラグー",
       "count": 5
+    },
+    {
+      "name": "ファミ通",
+      "count": 4
     },
     {
       "name": "Game*Spark",
@@ -462,12 +462,12 @@
     }
   ],
   "churn": {
-    "previousAt": "2026-12-14T23:30:15.944Z",
-    "previousCount": 89,
+    "previousAt": "2026-12-15T00:00:19.852Z",
+    "previousCount": 64,
     "newCount": 2
   },
   "updateGapMin": 30,
-  "nextUpdateAt": "2026-12-15T00:30:19.852Z",
+  "nextUpdateAt": "2026-12-15T01:00:17.784Z",
   "items": [
     {
       "id": "e8e60c345b8d",
@@ -486,7 +486,7 @@
       "isPR": false,
       "viaGoogle": false,
       "sourceKind": "news",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "36acd7619d19",
@@ -550,6 +550,27 @@
       "isNew": false
     },
     {
+      "id": "857240c5a41a",
+      "title": "【アセンダンス】武器種一覧と新要素【モンハンワイルズ】",
+      "url": "https://gamewith.jp/mhwilds/485345",
+      "host": "gamewith.jp",
+      "source": "GameWith",
+      "summary": "",
+      "publishedAt": "2026-12-14T16:13:52.000Z",
+      "image": "https://img.gamewith.jp/article/thumbnail/rectangle/485345.png?date=1789803823",
+      "categories": [
+        "other"
+      ],
+      "series": [
+        "wilds"
+      ],
+      "isOfficial": false,
+      "isPR": false,
+      "viaGoogle": false,
+      "sourceKind": "news",
+      "isNew": true
+    },
+    {
       "id": "533cca561d5f",
       "title": "『モンハンワイルズ：アセンダンス』PC版OBT同接数が初日で6万を突破―本編プレイヤー数も若干増加",
       "url": "http://www.gamespark.jp/article/2026/12/14/176128.html",
@@ -569,25 +590,6 @@
       "viaGoogle": false,
       "sourceKind": "news",
       "isNew": false
-    },
-    {
-      "id": "ebded88d152b",
-      "title": "画像ページ (1/11) 【モンハン】『MHX（クロス）』が発売された日。4種のメインモンスターにワクワクが止まらなかった。ハンターの行動を特化させる狩猟スタイルと狩技も魅力【今日は何の日？】",
-      "url": "https://www.famitsu.com/article/images/202611/94971/940530",
-      "host": "famitsu.com",
-      "source": "ファミ通",
-      "summary": "",
-      "publishedAt": "2026-12-14T13:27:04.000Z",
-      "image": "https://cimg.kgl-systems.io/camion/files/famitsu/94971/a3cf2a1a15b383fb49388a201a84a0cb3.jpg?x=1280",
-      "categories": [
-        "other"
-      ],
-      "series": [],
-      "isOfficial": false,
-      "isPR": false,
-      "viaGoogle": false,
-      "sourceKind": "news",
-      "isNew": true
     },
     {
       "id": "e2d62961f9c2",
@@ -778,6 +780,27 @@
       "viaGoogle": false,
       "sourceKind": "news",
       "isNew": false
+    },
+    {
+      "id": "794889872f1e",
+      "title": "【アセンダンス】ベータテストの開催期間と内容【モンハンワイルズ】",
+      "url": "https://gamewith.jp/mhwilds/595251",
+      "host": "gamewith.jp",
+      "source": "GameWith",
+      "summary": "",
+      "publishedAt": "2026-12-14T06:28:17.000Z",
+      "image": "https://img.gamewith.jp/article/thumbnail/rectangle/595251.png?date=1796954014",
+      "categories": [
+        "new"
+      ],
+      "series": [
+        "wilds"
+      ],
+      "isOfficial": false,
+      "isPR": false,
+      "viaGoogle": false,
+      "sourceKind": "news",
+      "isNew": true
     },
     {
       "id": "e28bcf6773e8",
@@ -1182,7 +1205,7 @@
       "source": "Game*Spark",
       "summary": "",
       "publishedAt": "2026-12-13T03:00:03.000Z",
-      "image": "",
+      "image": "https://www.gamespark.jp/imgs/ogp_f/1230291.jpg",
       "categories": [
         "other"
       ],
@@ -1339,33 +1362,14 @@
       "isNew": false
     },
     {
-      "id": "7d288ff90910",
-      "title": "モンスターハンター 捕獲し隊4の設置場所・発売日・ラインナップ｜ガチャガチャ",
-      "url": "https://charagoo.jp/gacha/item/819871da58d2/",
+      "id": "8690542717f6",
+      "title": "【バンダイナムコオフィシャルショップ限定再販】モンスターハンター 捕獲し隊２の設置場所・発売日・ラインナップ｜ガチャガチャ",
+      "url": "https://charagoo.jp/gacha/item/73b3b6d5cbe9/",
       "host": "charagoo.jp",
       "source": "キャラグー",
       "summary": "",
       "publishedAt": "2026-12-12T13:06:49.000Z",
-      "image": "https://charagoo.jp/wp-content/uploads/2025/08/1000234147_1.jpg",
-      "categories": [
-        "new"
-      ],
-      "series": [],
-      "isOfficial": false,
-      "isPR": false,
-      "viaGoogle": false,
-      "sourceKind": "news",
-      "isNew": false
-    },
-    {
-      "id": "628aeb8d4406",
-      "title": "モンスターハンター めじるしアクセサリーの設置場所・発売日・ラインナップ｜ガチャガチャ",
-      "url": "https://charagoo.jp/gacha/item/c6521f7523c1/",
-      "host": "charagoo.jp",
-      "source": "キャラグー",
-      "summary": "",
-      "publishedAt": "2026-12-12T13:06:49.000Z",
-      "image": "https://charagoo.jp/wp-content/uploads/2026/10/1000258592_1.jpg",
+      "image": "https://charagoo.jp/wp-content/uploads/2025/10/1000215044_1.jpg",
       "categories": [
         "new"
       ],
@@ -1396,14 +1400,33 @@
       "isNew": false
     },
     {
-      "id": "8690542717f6",
-      "title": "【バンダイナムコオフィシャルショップ限定再販】モンスターハンター 捕獲し隊２の設置場所・発売日・ラインナップ｜ガチャガチャ",
-      "url": "https://charagoo.jp/gacha/item/73b3b6d5cbe9/",
+      "id": "628aeb8d4406",
+      "title": "モンスターハンター めじるしアクセサリーの設置場所・発売日・ラインナップ｜ガチャガチャ",
+      "url": "https://charagoo.jp/gacha/item/c6521f7523c1/",
       "host": "charagoo.jp",
       "source": "キャラグー",
       "summary": "",
       "publishedAt": "2026-12-12T13:06:49.000Z",
-      "image": "https://charagoo.jp/wp-content/uploads/2025/10/1000215044_1.jpg",
+      "image": "https://charagoo.jp/wp-content/uploads/2026/10/1000258592_1.jpg",
+      "categories": [
+        "new"
+      ],
+      "series": [],
+      "isOfficial": false,
+      "isPR": false,
+      "viaGoogle": false,
+      "sourceKind": "news",
+      "isNew": false
+    },
+    {
+      "id": "7d288ff90910",
+      "title": "モンスターハンター 捕獲し隊4の設置場所・発売日・ラインナップ｜ガチャガチャ",
+      "url": "https://charagoo.jp/gacha/item/819871da58d2/",
+      "host": "charagoo.jp",
+      "source": "キャラグー",
+      "summary": "",
+      "publishedAt": "2026-12-12T13:06:49.000Z",
+      "image": "https://charagoo.jp/wp-content/uploads/2025/08/1000234147_1.jpg",
       "categories": [
         "new"
       ],
@@ -1711,7 +1734,7 @@
       "source": "ワイルズ公式（Steam）",
       "summary": "Following the release of new game footage for Monster Hunter Wilds: Ascendance, releasing 2027, we have also announced that the Open Beta Test will be live lat…",
       "publishedAt": "2026-12-11T09:20:54.000Z",
-      "image": "https://clan.fastly.steamstatic.com/images/44795648/ef8725c1cb233dce4f7c66af9e71ff406a84d270.png",
+      "image": "https://clan.akamai.steamstatic.com/images/44795648/ef8725c1cb233dce4f7c66af9e71ff406a84d270.png",
       "categories": [
         "other"
       ],
