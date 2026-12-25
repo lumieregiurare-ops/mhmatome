@@ -1,18 +1,18 @@
 {
-  "updatedAt": "2026-12-25T20:11:20.766Z",
+  "updatedAt": "2026-12-25T23:59:27.304Z",
   "site": {
     "title": "モンハン速報",
     "tagline": "モンスターハンター関連のニュースを、あちこちから集めてまとめています。",
     "url": "https://mhmatome.gamelab.website/",
     "contactUrl": "https://docs.google.com/forms/d/e/1FAIpQLSesWyhmZ6sRS_ve-c3X2KqF_wC5PK2TgwgQbTKmnQltSlg5Jw/viewform"
   },
-  "total": 48,
-  "todayCount": 2,
+  "total": 45,
+  "todayCount": 4,
   "categories": [
     {
       "id": "new",
       "label": "新作・発表",
-      "count": 2
+      "count": 1
     },
     {
       "id": "update",
@@ -42,7 +42,7 @@
     {
       "id": "guide",
       "label": "攻略・データ",
-      "count": 16
+      "count": 15
     },
     {
       "id": "sale",
@@ -62,7 +62,7 @@
     {
       "id": "other",
       "label": "その他",
-      "count": 28
+      "count": 27
     }
   ],
   "series": [
@@ -79,7 +79,7 @@
     {
       "id": "world",
       "label": "ワールド / アイスボーン",
-      "count": 3
+      "count": 2
     },
     {
       "id": "now",
@@ -94,7 +94,7 @@
     {
       "id": "outlanders",
       "label": "アウトランダーズ",
-      "count": 18
+      "count": 17
     }
   ],
   "sources": [
@@ -104,15 +104,19 @@
     },
     {
       "name": "Howl.link",
-      "count": 7
+      "count": 5
     },
     {
       "name": "ファミ通",
-      "count": 4
+      "count": 3
     },
     {
       "name": "インサイド",
       "count": 2
+    },
+    {
+      "name": "ウォーカープラス",
+      "count": 1
     },
     {
       "name": "AppMedia",
@@ -140,10 +144,6 @@
     },
     {
       "name": "Game*Spark",
-      "count": 1
-    },
-    {
-      "name": "ニコニコニュース",
       "count": 1
     }
   ],
@@ -205,13 +205,54 @@
     }
   ],
   "churn": {
-    "previousAt": "2026-12-25T14:39:52.954Z",
-    "previousCount": 43,
-    "newCount": 10
+    "previousAt": "2026-12-25T20:11:20.766Z",
+    "previousCount": 48,
+    "newCount": 2
   },
-  "updateGapMin": 336,
-  "nextUpdateAt": "2026-12-26T01:47:20.766Z",
+  "updateGapMin": 331,
+  "nextUpdateAt": "2026-12-26T05:30:27.304Z",
   "items": [
+    {
+      "id": "2e13886299dc",
+      "title": "【アウトランダーズ】主人公のおすすめ武器種と心得｜最強武器種ランキング【モンハンアウトランダーズ】",
+      "url": "https://gamewith.jp/mhoutlanders/531944",
+      "host": "gamewith.jp",
+      "source": "GameWith",
+      "summary": "",
+      "publishedAt": "2026-12-25T19:35:26.000Z",
+      "image": "https://img.gamewith.jp/article/thumbnail/rectangle/531944.png?date=1793082656",
+      "categories": [
+        "guide",
+        "sales"
+      ],
+      "series": [
+        "outlanders"
+      ],
+      "isOfficial": false,
+      "isPR": false,
+      "viaGoogle": false,
+      "sourceKind": "news",
+      "isNew": false
+    },
+    {
+      "id": "55b0bd5ff9cd",
+      "title": "秋葉原に期間限定「モンハン」ショップが登場！",
+      "url": "https://www.walkerplus.com/article/63257/",
+      "host": "walkerplus.com",
+      "source": "ウォーカープラス",
+      "summary": "",
+      "publishedAt": "2026-12-25T16:58:12.000Z",
+      "image": "https://news.walkerplus.com/article/63257/352473_615.jpg",
+      "categories": [
+        "other"
+      ],
+      "series": [],
+      "isOfficial": false,
+      "isPR": false,
+      "viaGoogle": false,
+      "sourceKind": "news",
+      "isNew": true
+    },
     {
       "id": "ef2ff0eed2eb",
       "title": "【アウトランダーズ】雷狼現る時の進め方と報酬｜ジンオウガ討伐イベント【モンハンアウトランダーズ】",
@@ -220,7 +261,7 @@
       "source": "GameWith",
       "summary": "",
       "publishedAt": "2026-12-25T16:48:25.000Z",
-      "image": "",
+      "image": "https://img.gamewith.jp/article/thumbnail/rectangle/576634.png?date=1798170522",
       "categories": [
         "other"
       ],
@@ -250,7 +291,7 @@
       "isPR": false,
       "viaGoogle": false,
       "sourceKind": "news",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "291ca51a5844",
@@ -292,7 +333,7 @@
       "isPR": false,
       "viaGoogle": false,
       "sourceKind": "news",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "c2e889543125",
@@ -379,28 +420,6 @@
       "isNew": false
     },
     {
-      "id": "2e13886299dc",
-      "title": "【アウトランダーズ】主人公のおすすめ武器種と心得｜最強武器種ランキング【モンハンアウトランダーズ】",
-      "url": "https://gamewith.jp/mhoutlanders/531944",
-      "host": "gamewith.jp",
-      "source": "GameWith",
-      "summary": "",
-      "publishedAt": "2026-12-25T12:58:11.000Z",
-      "image": "",
-      "categories": [
-        "guide",
-        "sales"
-      ],
-      "series": [
-        "outlanders"
-      ],
-      "isOfficial": false,
-      "isPR": false,
-      "viaGoogle": false,
-      "sourceKind": "news",
-      "isNew": false
-    },
-    {
       "id": "019e6774fa75",
       "title": "モンハンワイルズ参加型配信！",
       "url": "https://t.co/2XH7cwyik6",
@@ -419,7 +438,7 @@
       "isPR": false,
       "viaGoogle": false,
       "sourceKind": "news",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "2f4f56f75746",
@@ -504,25 +523,6 @@
       "viaGoogle": false,
       "sourceKind": "news",
       "isNew": false
-    },
-    {
-      "id": "89b9ffec7825",
-      "title": "メリークリスマス🎄新作ゲーム発売開始 モンスターハンターとか",
-      "url": "https://t.co/cpWrnP0soH",
-      "host": "t.co",
-      "source": "Howl.link",
-      "summary": "",
-      "publishedAt": "2026-12-25T06:03:59.000Z",
-      "image": "",
-      "categories": [
-        "new"
-      ],
-      "series": [],
-      "isOfficial": false,
-      "isPR": false,
-      "viaGoogle": false,
-      "sourceKind": "news",
-      "isNew": true
     },
     {
       "id": "4294fe796b0d",
@@ -649,7 +649,7 @@
       "isPR": false,
       "viaGoogle": false,
       "sourceKind": "news",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "553ef13792a9",
@@ -670,7 +670,7 @@
       "isPR": false,
       "viaGoogle": false,
       "sourceKind": "news",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "6f52532b4380",
@@ -750,27 +750,6 @@
       ],
       "series": [
         "now"
-      ],
-      "isOfficial": false,
-      "isPR": false,
-      "viaGoogle": false,
-      "sourceKind": "news",
-      "isNew": false
-    },
-    {
-      "id": "620baae43e82",
-      "title": "【アウトランダーズ】課金要素まとめとおすすめパック【モンハンアウトランダーズ】",
-      "url": "https://gamewith.jp/mhoutlanders/560244",
-      "host": "gamewith.jp",
-      "source": "GameWith",
-      "summary": "",
-      "publishedAt": "2026-12-24T10:15:20.000Z",
-      "image": "https://img.gamewith.jp/article/thumbnail/rectangle/560244.png?date=1793262813",
-      "categories": [
-        "guide"
-      ],
-      "series": [
-        "outlanders"
       ],
       "isOfficial": false,
       "isPR": false,
@@ -871,7 +850,7 @@
       "source": "GameWith",
       "summary": "",
       "publishedAt": "2026-12-24T06:58:46.000Z",
-      "image": "",
+      "image": "https://img.gamewith.jp/article/thumbnail/rectangle/485345.png?date=1789803823",
       "categories": [
         "other"
       ],
@@ -1002,7 +981,7 @@
       "isPR": false,
       "viaGoogle": false,
       "sourceKind": "news",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "7d7d2d16123b",
@@ -1087,6 +1066,27 @@
       "isNew": false
     },
     {
+      "id": "78a8da48bac8",
+      "title": "【モンハンワイルズ】竜鱗の飾りツボの入手方法と使い道【モンスターハンターワイルズ】",
+      "url": "https://gamewith.jp/mhwilds/488796",
+      "host": "gamewith.jp",
+      "source": "GameWith",
+      "summary": "",
+      "publishedAt": "2026-12-23T01:15:12.000Z",
+      "image": "",
+      "categories": [
+        "other"
+      ],
+      "series": [
+        "wilds"
+      ],
+      "isOfficial": false,
+      "isPR": false,
+      "viaGoogle": false,
+      "sourceKind": "news",
+      "isNew": true
+    },
+    {
       "id": "9b8b08aaf4ee",
       "title": "【モンハンワイルズ】潰された古筒の効率的な集め方と使い道【モンスターハンターワイルズ】",
       "url": "https://gamewith.jp/mhwilds/489610",
@@ -1105,7 +1105,7 @@
       "isPR": false,
       "viaGoogle": false,
       "sourceKind": "news",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "7c7eee11933a",
@@ -1126,7 +1126,7 @@
       "isPR": false,
       "viaGoogle": false,
       "sourceKind": "news",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "90d6b22d1743",
@@ -1143,66 +1143,6 @@
       "series": [
         "wilds"
       ],
-      "isOfficial": false,
-      "isPR": false,
-      "viaGoogle": false,
-      "sourceKind": "news",
-      "isNew": true
-    },
-    {
-      "id": "e2bf7860ebd7",
-      "title": "画像ページ (5/8) 【MH3G】『モンスターハンター3（トライ）G』15周年。3DS初の『モンハン』は携帯機の機能をフル活用。ブラキディオスの爆破攻撃にも泣かされた思い出【今日は何の日？】",
-      "url": "https://www.famitsu.com/article/images/202612/96521/956199",
-      "host": "famitsu.com",
-      "source": "ファミ通",
-      "summary": "",
-      "publishedAt": "2026-12-23T01:01:23.000Z",
-      "image": "https://cimg.kgl-systems.io/camion/files/famitsu/96521/a2de40e0d504f583cda7465979f958a98.jpg?x=1280",
-      "categories": [
-        "other"
-      ],
-      "series": [],
-      "isOfficial": false,
-      "isPR": false,
-      "viaGoogle": false,
-      "sourceKind": "news",
-      "isNew": false
-    },
-    {
-      "id": "8a58d3706562",
-      "title": "【モンハンワイルズ/参加型】英雄の証200回クリア！するまで周回！！16時頃まで、楽しく狩りに行きましょう！【MHWilds】",
-      "url": "https://t.co/aiVPWOqm1z",
-      "host": "t.co",
-      "source": "Howl.link",
-      "summary": "",
-      "publishedAt": "2026-12-22T23:58:20.000Z",
-      "image": "",
-      "categories": [
-        "other"
-      ],
-      "series": [
-        "wilds",
-        "world"
-      ],
-      "isOfficial": false,
-      "isPR": false,
-      "viaGoogle": false,
-      "sourceKind": "news",
-      "isNew": false
-    },
-    {
-      "id": "4f9ad2181867",
-      "title": "【ラジオ番組】「モンハン部のラジオ -ゆるふわ集会所-」が12月23日(水)のよる7時から年末スペシャルとして配信！",
-      "url": "https://news.nicovideo.jp/watch/nw20164426?news_ref",
-      "host": "news.nicovideo.jp",
-      "source": "ニコニコニュース",
-      "summary": "",
-      "publishedAt": "2026-12-22T20:18:19.000Z",
-      "image": "",
-      "categories": [
-        "other"
-      ],
-      "series": [],
       "isOfficial": false,
       "isPR": false,
       "viaGoogle": false,
