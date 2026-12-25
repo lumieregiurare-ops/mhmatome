@@ -1,13 +1,13 @@
 {
-  "updatedAt": "2026-12-25T07:00:13.471Z",
+  "updatedAt": "2026-12-25T14:39:52.954Z",
   "site": {
     "title": "モンハン速報",
     "tagline": "モンスターハンター関連のニュースを、あちこちから集めてまとめています。",
     "url": "https://mhmatome.gamelab.website/",
     "contactUrl": "https://docs.google.com/forms/d/e/1FAIpQLSesWyhmZ6sRS_ve-c3X2KqF_wC5PK2TgwgQbTKmnQltSlg5Jw/viewform"
   },
-  "total": 48,
-  "todayCount": 12,
+  "total": 43,
+  "todayCount": 20,
   "categories": [
     {
       "id": "new",
@@ -42,7 +42,7 @@
     {
       "id": "guide",
       "label": "攻略・データ",
-      "count": 15
+      "count": 13
     },
     {
       "id": "sale",
@@ -62,14 +62,14 @@
     {
       "id": "other",
       "label": "その他",
-      "count": 30
+      "count": 27
     }
   ],
   "series": [
     {
       "id": "wilds",
       "label": "ワイルズ",
-      "count": 15
+      "count": 14
     },
     {
       "id": "rise",
@@ -79,7 +79,7 @@
     {
       "id": "world",
       "label": "ワールド / アイスボーン",
-      "count": 5
+      "count": 4
     },
     {
       "id": "now",
@@ -89,12 +89,12 @@
     {
       "id": "stories",
       "label": "ストーリーズ",
-      "count": 0
+      "count": 1
     },
     {
       "id": "outlanders",
       "label": "アウトランダーズ",
-      "count": 23
+      "count": 21
     }
   ],
   "sources": [
@@ -104,19 +104,23 @@
     },
     {
       "name": "Howl.link",
-      "count": 7
+      "count": 5
     },
     {
       "name": "ファミ通",
-      "count": 4
-    },
-    {
-      "name": "電撃オンライン",
-      "count": 2
+      "count": 3
     },
     {
       "name": "インサイド",
       "count": 2
+    },
+    {
+      "name": "AppMedia",
+      "count": 1
+    },
+    {
+      "name": "電撃オンライン",
+      "count": 1
     },
     {
       "name": "MMO Culture",
@@ -139,15 +143,7 @@
       "count": 1
     },
     {
-      "name": "コラボカフェ",
-      "count": 1
-    },
-    {
-      "name": "Infoseek",
-      "count": 1
-    },
-    {
-      "name": "Dellows News",
+      "name": "ニコニコニュース",
       "count": 1
     }
   ],
@@ -161,15 +157,14 @@
       "leadSource": "GameWith",
       "publishedAt": "2026-12-24T15:09:10.000Z",
       "sourceCount": 2,
-      "articleCount": 3,
+      "articleCount": 2,
       "categories": [
-        "other",
-        "guide"
+        "other"
       ],
       "keywords": [
         "アウトランダーズ",
-        "モンハンアウトランダーズ",
-        "ヴィトラーナ"
+        "ヴィトラーナ",
+        "モンハンアウトランダーズ"
       ],
       "articles": [
         {
@@ -178,23 +173,16 @@
           "source": "インサイド",
           "publishedAt": "2026-12-23T04:20:03.000Z",
           "isPR": false
-        },
-        {
-          "title": "【アウトランダーズ】サニャンの性能とおすすめキャラ【モンハンアウトランダーズ】",
-          "url": "https://gamewith.jp/mhoutlanders/577665",
-          "source": "GameWith",
-          "publishedAt": "2026-12-23T03:16:39.000Z",
-          "isPR": false
         }
       ]
     },
     {
-      "id": "7468bb1ea56f",
-      "title": "『モンハン ライズ』11月配信のモバイル版が12月30日でサービス終了か？Netflix内ページに記載、App Storeにも「まもなく終了」表記",
-      "summary": "Netflix会員向けモバイル版『モンハン ライズ』、約1か月の短命サ終か？",
-      "url": "http://www.gamespark.jp/article/2026/12/24/176475.html",
-      "image": "http://www.gamespark.jp/imgs/rss/1234373.jpg",
-      "leadSource": "Game*Spark",
+      "id": "bbf07bdf3d9d",
+      "title": "モバイル版『モンハン ライズ』が12月30日で終了？Netflix内ページに記載、App Storeにも「まもなく終了」表記",
+      "summary": "",
+      "url": "https://www.inside-games.jp/article/2026/12/24/193264.html",
+      "image": "https://www.inside-games.jp/imgs/ogp_f/1825332.jpg",
+      "leadSource": "インサイド",
       "publishedAt": "2026-12-24T02:20:04.000Z",
       "sourceCount": 2,
       "articleCount": 2,
@@ -208,113 +196,23 @@
       ],
       "articles": [
         {
-          "title": "モバイル版『モンハン ライズ』が12月30日で終了？Netflix内ページに記載、App Storeにも「まもなく終了」表記",
-          "url": "https://www.inside-games.jp/article/2026/12/24/193264.html",
-          "source": "インサイド",
-          "publishedAt": "2026-12-24T02:20:04.000Z",
-          "isPR": false
-        }
-      ]
-    },
-    {
-      "id": "87f7605fb7fb",
-      "title": "モンハン部のラジオ 年末SP 12月23日よる7時配信!",
-      "summary": "",
-      "url": "https://collabo-cafe.com/events/collabo/monhanbu-radio-yurufuwa-shukaijo-nenmatsu-sp-2026/",
-      "image": "https://collabo-cafe.com/wp-content/uploads/monhanbu-radio-nenmatsu-sp-2026-01.jpg",
-      "leadSource": "コラボカフェ",
-      "publishedAt": "2026-12-22T10:37:12.000Z",
-      "sourceCount": 2,
-      "articleCount": 2,
-      "categories": [
-        "other"
-      ],
-      "keywords": [
-        "ラジオ",
-        "年末"
-      ],
-      "articles": [
-        {
-          "title": "【ラジオ番組】「モンハン部のラジオ -ゆるふわ集会所-」が12月23日(水)のよる7時から年末スペシャルとして配信！",
-          "url": "https://news.infoseek.co.jp/article/prtimes_000006256_000013450/",
-          "source": "Infoseek",
-          "publishedAt": "2026-12-22T08:36:45.000Z",
+          "title": "『モンハン ライズ』11月配信のモバイル版が12月30日でサービス終了か？Netflix内ページに記載、App Storeにも「まもなく終了」表記",
+          "url": "https://www.gamespark.jp/article/2026/12/24/176475.html",
+          "source": "Game*Spark",
+          "publishedAt": "2026-12-24T01:00:03.000Z",
           "isPR": false
         }
       ]
     }
   ],
   "churn": {
-    "previousAt": "2026-12-25T00:39:47.792Z",
-    "previousCount": 45,
-    "newCount": 7
+    "previousAt": "2026-12-25T07:00:13.471Z",
+    "previousCount": 48,
+    "newCount": 9
   },
-  "updateGapMin": 336,
-  "nextUpdateAt": "2026-12-25T12:36:13.471Z",
+  "updateGapMin": 380,
+  "nextUpdateAt": "2026-12-25T20:59:52.954Z",
   "items": [
-    {
-      "id": "2b8b66bac562",
-      "title": "【アウトランダーズ】ユーミアの評価とおすすめ最強装備・編成【モンハンアウトランダーズ】",
-      "url": "https://gamewith.jp/mhoutlanders/596228",
-      "host": "gamewith.jp",
-      "source": "GameWith",
-      "summary": "",
-      "publishedAt": "2026-12-25T05:55:16.000Z",
-      "image": "https://img.gamewith.jp/article/thumbnail/rectangle/596228.png?date=1798144639",
-      "categories": [
-        "guide"
-      ],
-      "series": [
-        "outlanders"
-      ],
-      "isOfficial": false,
-      "isPR": false,
-      "viaGoogle": false,
-      "sourceKind": "news",
-      "isNew": false
-    },
-    {
-      "id": "27c9fc4d4dbe",
-      "title": "【アウトランダーズ】フィーヤの評価とおすすめ最強装備・編成【モンハンアウトランダーズ】",
-      "url": "https://gamewith.jp/mhoutlanders/586524",
-      "host": "gamewith.jp",
-      "source": "GameWith",
-      "summary": "",
-      "publishedAt": "2026-12-25T05:54:06.000Z",
-      "image": "https://img.gamewith.jp/article/thumbnail/rectangle/586524.png?date=1795762138",
-      "categories": [
-        "guide"
-      ],
-      "series": [
-        "outlanders"
-      ],
-      "isOfficial": false,
-      "isPR": false,
-      "viaGoogle": false,
-      "sourceKind": "news",
-      "isNew": false
-    },
-    {
-      "id": "dcc60bf853dc",
-      "title": "【アウトランダーズ】スティリアの評価とおすすめ最強装備・編成【モンハンアウトランダーズ】",
-      "url": "https://gamewith.jp/mhoutlanders/588284",
-      "host": "gamewith.jp",
-      "source": "GameWith",
-      "summary": "",
-      "publishedAt": "2026-12-25T05:36:27.000Z",
-      "image": "https://img.gamewith.jp/article/thumbnail/rectangle/588284.png?date=1795762525",
-      "categories": [
-        "guide"
-      ],
-      "series": [
-        "outlanders"
-      ],
-      "isOfficial": false,
-      "isPR": false,
-      "viaGoogle": false,
-      "sourceKind": "news",
-      "isNew": true
-    },
     {
       "id": "ef2ff0eed2eb",
       "title": "【アウトランダーズ】雷狼現る時の進め方と報酬｜ジンオウガ討伐イベント【モンハンアウトランダーズ】",
@@ -322,8 +220,8 @@
       "host": "gamewith.jp",
       "source": "GameWith",
       "summary": "",
-      "publishedAt": "2026-12-25T03:48:41.000Z",
-      "image": "https://img.gamewith.jp/article/thumbnail/rectangle/576634.png?date=1798170522",
+      "publishedAt": "2026-12-25T13:04:19.000Z",
+      "image": "",
       "categories": [
         "other"
       ],
@@ -334,7 +232,7 @@
       "isPR": false,
       "viaGoogle": false,
       "sourceKind": "news",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "2e13886299dc",
@@ -343,8 +241,8 @@
       "host": "gamewith.jp",
       "source": "GameWith",
       "summary": "",
-      "publishedAt": "2026-12-25T03:47:21.000Z",
-      "image": "https://img.gamewith.jp/article/thumbnail/rectangle/531944.png?date=1793082656",
+      "publishedAt": "2026-12-25T12:58:11.000Z",
+      "image": "",
       "categories": [
         "guide",
         "sales"
@@ -357,6 +255,238 @@
       "viaGoogle": false,
       "sourceKind": "news",
       "isNew": false
+    },
+    {
+      "id": "2f4f56f75746",
+      "title": "【アウトランダーズ】シーズン0「双陽照らす輝きの島」【モンハンアウトランダーズ】",
+      "url": "https://gamewith.jp/mhoutlanders/586140",
+      "host": "gamewith.jp",
+      "source": "GameWith",
+      "summary": "",
+      "publishedAt": "2026-12-25T11:26:08.000Z",
+      "image": "https://img.gamewith.jp/article/thumbnail/rectangle/586140.png?date=1793352110",
+      "categories": [
+        "other"
+      ],
+      "series": [
+        "outlanders"
+      ],
+      "isOfficial": false,
+      "isPR": false,
+      "viaGoogle": false,
+      "sourceKind": "news",
+      "isNew": true
+    },
+    {
+      "id": "ca2be23de2a6",
+      "title": "【アウトランダーズ】融光種リオレイア亜種の解放条件(出し方)と弱点【モンハンアウトランダーズ】",
+      "url": "https://gamewith.jp/mhoutlanders/582910",
+      "host": "gamewith.jp",
+      "source": "GameWith",
+      "summary": "",
+      "publishedAt": "2026-12-25T10:47:09.000Z",
+      "image": "",
+      "categories": [
+        "other"
+      ],
+      "series": [
+        "outlanders"
+      ],
+      "isOfficial": false,
+      "isPR": false,
+      "viaGoogle": false,
+      "sourceKind": "news",
+      "isNew": false
+    },
+    {
+      "id": "c5a9ba790304",
+      "title": "【アウトランダーズ】ブリックスの評価とおすすめ最強装備・編成【モンハンアウトランダーズ】",
+      "url": "https://gamewith.jp/mhoutlanders/577456",
+      "host": "gamewith.jp",
+      "source": "GameWith",
+      "summary": "",
+      "publishedAt": "2026-12-25T10:03:08.000Z",
+      "image": "",
+      "categories": [
+        "guide"
+      ],
+      "series": [
+        "outlanders"
+      ],
+      "isOfficial": false,
+      "isPR": false,
+      "viaGoogle": false,
+      "sourceKind": "news",
+      "isNew": true
+    },
+    {
+      "id": "5e730152ce97",
+      "title": "【アウトランダーズ】狩猟への帰還の参加条件と報酬【モンハンアウトランダーズ】",
+      "url": "https://gamewith.jp/mhoutlanders/597018",
+      "host": "gamewith.jp",
+      "source": "GameWith",
+      "summary": "",
+      "publishedAt": "2026-12-25T09:23:31.000Z",
+      "image": "",
+      "categories": [
+        "other"
+      ],
+      "series": [
+        "outlanders"
+      ],
+      "isOfficial": false,
+      "isPR": false,
+      "viaGoogle": false,
+      "sourceKind": "news",
+      "isNew": true
+    },
+    {
+      "id": "5237695a97d4",
+      "title": "【アウトランダーズ】シーズンチャージの報酬とどこまでチャージするべきか【モンハンアウトランダーズ】",
+      "url": "https://gamewith.jp/mhoutlanders/597016",
+      "host": "gamewith.jp",
+      "source": "GameWith",
+      "summary": "",
+      "publishedAt": "2026-12-25T09:21:42.000Z",
+      "image": "",
+      "categories": [
+        "other"
+      ],
+      "series": [
+        "outlanders"
+      ],
+      "isOfficial": false,
+      "isPR": false,
+      "viaGoogle": false,
+      "sourceKind": "news",
+      "isNew": true
+    },
+    {
+      "id": "c2e889543125",
+      "title": "【アウトランダーズ】絵装の厳選方法とおすすめ効果【モンハンアウトランダーズ】",
+      "url": "https://gamewith.jp/mhoutlanders/575851",
+      "host": "gamewith.jp",
+      "source": "GameWith",
+      "summary": "",
+      "publishedAt": "2026-12-25T09:01:01.000Z",
+      "image": "",
+      "categories": [
+        "guide"
+      ],
+      "series": [
+        "outlanders"
+      ],
+      "isOfficial": false,
+      "isPR": false,
+      "viaGoogle": false,
+      "sourceKind": "news",
+      "isNew": false
+    },
+    {
+      "id": "794889872f1e",
+      "title": "【アセンダンス】ベータテストの開催期間と内容【モンハンワイルズ】",
+      "url": "https://gamewith.jp/mhwilds/595251",
+      "host": "gamewith.jp",
+      "source": "GameWith",
+      "summary": "",
+      "publishedAt": "2026-12-25T08:54:07.000Z",
+      "image": "https://img.gamewith.jp/article/thumbnail/rectangle/595251.png?date=1796954014",
+      "categories": [
+        "new"
+      ],
+      "series": [
+        "wilds"
+      ],
+      "isOfficial": false,
+      "isPR": false,
+      "viaGoogle": false,
+      "sourceKind": "news",
+      "isNew": false
+    },
+    {
+      "id": "0faedde303b7",
+      "title": "【アウトランダーズ】鋭精武器の入手方法とおすすめ武器種【モンハンアウトランダーズ】",
+      "url": "https://gamewith.jp/mhoutlanders/575991",
+      "host": "gamewith.jp",
+      "source": "GameWith",
+      "summary": "",
+      "publishedAt": "2026-12-25T08:34:07.000Z",
+      "image": "https://img.gamewith.jp/article/thumbnail/rectangle/575991.png?date=1794028151",
+      "categories": [
+        "guide"
+      ],
+      "series": [
+        "outlanders"
+      ],
+      "isOfficial": false,
+      "isPR": false,
+      "viaGoogle": false,
+      "sourceKind": "news",
+      "isNew": false
+    },
+    {
+      "id": "5cb07b2b0347",
+      "title": "【モンハンストーリーズ3】序盤の効率的な進め方｜押さえておきたいポイントまとめ【MHST3】",
+      "url": "https://appmedia.jp/mhst3/79832135",
+      "host": "appmedia.jp",
+      "source": "AppMedia",
+      "summary": "",
+      "publishedAt": "2026-12-25T06:20:47.000Z",
+      "image": "https://appmedia.jp/wp-content/uploads/2026/03/135446_cduob.webp",
+      "categories": [
+        "guide"
+      ],
+      "series": [
+        "stories"
+      ],
+      "isOfficial": false,
+      "isPR": false,
+      "viaGoogle": false,
+      "sourceKind": "news",
+      "isNew": true
+    },
+    {
+      "id": "4294fe796b0d",
+      "title": "【モンハンワイルズ参加型】怒りのヘビィクリスマス参加型 【MHWilds】",
+      "url": "https://t.co/ZcHAomSlAH",
+      "host": "t.co",
+      "source": "Howl.link",
+      "summary": "",
+      "publishedAt": "2026-12-25T06:03:24.000Z",
+      "image": "",
+      "categories": [
+        "other"
+      ],
+      "series": [
+        "wilds",
+        "world"
+      ],
+      "isOfficial": false,
+      "isPR": false,
+      "viaGoogle": false,
+      "sourceKind": "news",
+      "isNew": true
+    },
+    {
+      "id": "8dcd7cb0e74b",
+      "title": "【アウトランダーズ】主人公(大剣)の評価とおすすめ最強装備・編成【モンハンアウトランダーズ】",
+      "url": "https://gamewith.jp/mhoutlanders/577471",
+      "host": "gamewith.jp",
+      "source": "GameWith",
+      "summary": "",
+      "publishedAt": "2026-12-25T05:36:47.000Z",
+      "image": "https://img.gamewith.jp/article/thumbnail/rectangle/577471.png?date=1790214971",
+      "categories": [
+        "guide"
+      ],
+      "series": [
+        "outlanders"
+      ],
+      "isOfficial": false,
+      "isPR": false,
+      "viaGoogle": false,
+      "sourceKind": "news",
+      "isNew": true
     },
     {
       "id": "c45eead6efd1",
@@ -377,7 +507,7 @@
       "isPR": false,
       "viaGoogle": false,
       "sourceKind": "news",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "f4f222ac2e2d",
@@ -429,7 +559,7 @@
       "source": "GameWith",
       "summary": "",
       "publishedAt": "2026-12-24T20:12:16.000Z",
-      "image": "https://img.gamewith.jp/article/thumbnail/rectangle/559703.png?date=1793082381",
+      "image": "",
       "categories": [
         "guide"
       ],
@@ -507,48 +637,6 @@
       "isNew": false
     },
     {
-      "id": "c2e889543125",
-      "title": "【アウトランダーズ】絵装の厳選方法とおすすめ効果【モンハンアウトランダーズ】",
-      "url": "https://gamewith.jp/mhoutlanders/575851",
-      "host": "gamewith.jp",
-      "source": "GameWith",
-      "summary": "",
-      "publishedAt": "2026-12-24T14:13:16.000Z",
-      "image": "https://img.gamewith.jp/article/thumbnail/rectangle/575851.png?date=1789454673",
-      "categories": [
-        "guide"
-      ],
-      "series": [
-        "outlanders"
-      ],
-      "isOfficial": false,
-      "isPR": false,
-      "viaGoogle": false,
-      "sourceKind": "news",
-      "isNew": false
-    },
-    {
-      "id": "ca2be23de2a6",
-      "title": "【アウトランダーズ】融光種リオレイア亜種の解放条件(出し方)と弱点【モンハンアウトランダーズ】",
-      "url": "https://gamewith.jp/mhoutlanders/582910",
-      "host": "gamewith.jp",
-      "source": "GameWith",
-      "summary": "",
-      "publishedAt": "2026-12-24T13:48:32.000Z",
-      "image": "",
-      "categories": [
-        "other"
-      ],
-      "series": [
-        "outlanders"
-      ],
-      "isOfficial": false,
-      "isPR": false,
-      "viaGoogle": false,
-      "sourceKind": "news",
-      "isNew": true
-    },
-    {
       "id": "159226681a25",
       "title": "【ソフト＆ハード週間販売数】年末年始にみんなで遊べる『リズム天国 ミラクルスターズ』が首位に！ 『モンハンワイルズ』『レイトン教授』『ドラクエモンスターズ4』なども引き続きランクイン【12/14～12/20】",
       "url": "https://www.famitsu.com/article/202612/98457",
@@ -570,6 +658,27 @@
       "isNew": false
     },
     {
+      "id": "e169658f1aad",
+      "title": "【アウトランダーズ】クシャルダオラの弱点と攻略【モンハンアウトランダーズ】",
+      "url": "https://gamewith.jp/mhoutlanders/583139",
+      "host": "gamewith.jp",
+      "source": "GameWith",
+      "summary": "",
+      "publishedAt": "2026-12-24T12:43:05.000Z",
+      "image": "https://img.gamewith.jp/article/thumbnail/rectangle/583139.png?date=1794457592",
+      "categories": [
+        "guide"
+      ],
+      "series": [
+        "outlanders"
+      ],
+      "isOfficial": false,
+      "isPR": false,
+      "viaGoogle": false,
+      "sourceKind": "news",
+      "isNew": false
+    },
+    {
       "id": "3d8fafdaa025",
       "title": "『モンハンNow』新年最初の公式オフライン交流会決定!! 東京eスポーツフェスタ2027に参加しよう",
       "url": "https://getnews.jp/archives/3763445",
@@ -583,48 +692,6 @@
       ],
       "series": [
         "now"
-      ],
-      "isOfficial": false,
-      "isPR": false,
-      "viaGoogle": false,
-      "sourceKind": "news",
-      "isNew": false
-    },
-    {
-      "id": "0faedde303b7",
-      "title": "【アウトランダーズ】鋭精武器の入手方法とおすすめ武器種【モンハンアウトランダーズ】",
-      "url": "https://gamewith.jp/mhoutlanders/575991",
-      "host": "gamewith.jp",
-      "source": "GameWith",
-      "summary": "",
-      "publishedAt": "2026-12-24T11:13:14.000Z",
-      "image": "https://img.gamewith.jp/article/thumbnail/rectangle/575991.png?date=1794028151",
-      "categories": [
-        "guide"
-      ],
-      "series": [
-        "outlanders"
-      ],
-      "isOfficial": false,
-      "isPR": false,
-      "viaGoogle": false,
-      "sourceKind": "news",
-      "isNew": false
-    },
-    {
-      "id": "188cd518008b",
-      "title": "【アウトランダーズ】ガチャおすすめと一覧│引くべきガチャ【モンハンアウトランダーズ】",
-      "url": "https://gamewith.jp/mhoutlanders/531924",
-      "host": "gamewith.jp",
-      "source": "GameWith",
-      "summary": "",
-      "publishedAt": "2026-12-24T10:39:15.000Z",
-      "image": "https://img.gamewith.jp/article/thumbnail/rectangle/531924.png?date=1793225649",
-      "categories": [
-        "guide"
-      ],
-      "series": [
-        "outlanders"
       ],
       "isOfficial": false,
       "isPR": false,
@@ -715,7 +782,7 @@
       "isPR": false,
       "viaGoogle": false,
       "sourceKind": "news",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "59ea3be4216f",
@@ -736,7 +803,7 @@
       "isPR": false,
       "viaGoogle": false,
       "sourceKind": "news",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "e08e6c8ea2a8",
@@ -746,7 +813,7 @@
       "source": "GameWith",
       "summary": "",
       "publishedAt": "2026-12-24T08:26:10.000Z",
-      "image": "https://img.gamewith.jp/article/thumbnail/rectangle/563104.png?date=1789770630",
+      "image": "",
       "categories": [
         "other"
       ],
@@ -767,7 +834,7 @@
       "source": "GameWith",
       "summary": "",
       "publishedAt": "2026-12-24T06:58:46.000Z",
-      "image": "https://img.gamewith.jp/article/thumbnail/rectangle/485345.png?date=1789803823",
+      "image": "",
       "categories": [
         "other"
       ],
@@ -802,25 +869,25 @@
       "isNew": false
     },
     {
-      "id": "e169658f1aad",
-      "title": "【アウトランダーズ】クシャルダオラの弱点と攻略【モンハンアウトランダーズ】",
-      "url": "https://gamewith.jp/mhoutlanders/583139",
+      "id": "b5d6fe40ab2e",
+      "title": "【アセンダンス】護竜リオレイアの最新情報まとめ【モンハンワイルズ】",
+      "url": "https://gamewith.jp/mhwilds/575037",
       "host": "gamewith.jp",
       "source": "GameWith",
       "summary": "",
-      "publishedAt": "2026-12-24T03:01:40.000Z",
-      "image": "https://img.gamewith.jp/article/thumbnail/rectangle/583139.png?date=1794457592",
+      "publishedAt": "2026-12-24T05:47:17.000Z",
+      "image": "",
       "categories": [
-        "guide"
+        "other"
       ],
       "series": [
-        "outlanders"
+        "wilds"
       ],
       "isOfficial": false,
       "isPR": false,
       "viaGoogle": false,
       "sourceKind": "news",
-      "isNew": false
+      "isNew": true
     },
     {
       "id": "bbf07bdf3d9d",
@@ -844,58 +911,16 @@
     {
       "id": "7468bb1ea56f",
       "title": "『モンハン ライズ』11月配信のモバイル版が12月30日でサービス終了か？Netflix内ページに記載、App Storeにも「まもなく終了」表記",
-      "url": "http://www.gamespark.jp/article/2026/12/24/176475.html",
+      "url": "https://www.gamespark.jp/article/2026/12/24/176475.html",
       "host": "gamespark.jp",
       "source": "Game*Spark",
-      "summary": "Netflix会員向けモバイル版『モンハン ライズ』、約1か月の短命サ終か？",
+      "summary": "",
       "publishedAt": "2026-12-24T01:00:03.000Z",
-      "image": "http://www.gamespark.jp/imgs/rss/1234373.jpg",
+      "image": "https://www.gamespark.jp/imgs/ogp_f/1234373.webp",
       "categories": [
         "other"
       ],
       "series": [],
-      "isOfficial": false,
-      "isPR": false,
-      "viaGoogle": false,
-      "sourceKind": "news",
-      "isNew": false
-    },
-    {
-      "id": "794889872f1e",
-      "title": "【アセンダンス】ベータテストの開催期間と内容【モンハンワイルズ】",
-      "url": "https://gamewith.jp/mhwilds/595251",
-      "host": "gamewith.jp",
-      "source": "GameWith",
-      "summary": "",
-      "publishedAt": "2026-12-24T00:47:07.000Z",
-      "image": "https://img.gamewith.jp/article/thumbnail/rectangle/595251.png?date=1796954014",
-      "categories": [
-        "new"
-      ],
-      "series": [
-        "wilds"
-      ],
-      "isOfficial": false,
-      "isPR": false,
-      "viaGoogle": false,
-      "sourceKind": "news",
-      "isNew": false
-    },
-    {
-      "id": "189f9e68963a",
-      "title": "【アセンダンス】雲居の遺跡群の簡易キャンプの場所とマップ【モンハンワイルズ】",
-      "url": "https://gamewith.jp/mhwilds/575033",
-      "host": "gamewith.jp",
-      "source": "GameWith",
-      "summary": "",
-      "publishedAt": "2026-12-23T17:17:28.000Z",
-      "image": "https://img.gamewith.jp/article/thumbnail/rectangle/575033.png?date=1789769929",
-      "categories": [
-        "other"
-      ],
-      "series": [
-        "wilds"
-      ],
       "isOfficial": false,
       "isPR": false,
       "viaGoogle": false,
@@ -924,25 +949,6 @@
       "isNew": false
     },
     {
-      "id": "1f0bb3d23895",
-      "title": "『モンハン』リオレウスやジンオウガの尻尾が食玩チャームに。リアルで思わず剥ぎ取りたくなる。全8種が2027年5月発売",
-      "url": "https://www.famitsu.com/article/images/202612/97838/969070",
-      "host": "famitsu.com",
-      "source": "ファミ通",
-      "summary": "",
-      "publishedAt": "2026-12-23T12:50:00.000Z",
-      "image": "https://cimg.kgl-systems.io/camion/files/famitsu/97838/aac6544d01d4f04ce020d1afa2381cc9d.jpg?x=1280",
-      "categories": [
-        "other"
-      ],
-      "series": [],
-      "isOfficial": false,
-      "isPR": false,
-      "viaGoogle": false,
-      "sourceKind": "news",
-      "isNew": true
-    },
-    {
       "id": "7d7d2d16123b",
       "title": "画像ページ (4/8) 【MH3G】『モンスターハンター3（トライ）G』15周年。3DS初の『モンハン』は携帯機の機能をフル活用。ブラキディオスの爆破攻撃にも泣かされた思い出【今日は何の日？】",
       "url": "https://www.famitsu.com/article/images/202612/96521/956198",
@@ -955,27 +961,6 @@
         "other"
       ],
       "series": [],
-      "isOfficial": false,
-      "isPR": false,
-      "viaGoogle": false,
-      "sourceKind": "news",
-      "isNew": false
-    },
-    {
-      "id": "315cd02cb177",
-      "title": "【アウトランダーズ】武器と防具強化のやり方と上限【モンハンアウトランダーズ】",
-      "url": "https://gamewith.jp/mhoutlanders/560265",
-      "host": "gamewith.jp",
-      "source": "GameWith",
-      "summary": "",
-      "publishedAt": "2026-12-23T08:33:35.000Z",
-      "image": "https://img.gamewith.jp/article/thumbnail/rectangle/560265.png?date=1789017922",
-      "categories": [
-        "other"
-      ],
-      "series": [
-        "outlanders"
-      ],
       "isOfficial": false,
       "isPR": false,
       "viaGoogle": false,
@@ -1025,25 +1010,25 @@
       "isNew": false
     },
     {
-      "id": "0e0c5df7afa4",
-      "title": "【アウトランダーズ】サニャンの性能とおすすめキャラ【モンハンアウトランダーズ】",
-      "url": "https://gamewith.jp/mhoutlanders/577665",
+      "id": "78a80f9bd131",
+      "title": "【モンハンワイルズ】ニビイロの金屑の入手方法と使い道【モンスターハンターワイルズ】",
+      "url": "https://gamewith.jp/mhwilds/487743",
       "host": "gamewith.jp",
       "source": "GameWith",
       "summary": "",
-      "publishedAt": "2026-12-23T03:16:39.000Z",
-      "image": "https://img.gamewith.jp/article/thumbnail/rectangle/577665.png?date=1792755775",
+      "publishedAt": "2026-12-23T01:16:28.000Z",
+      "image": "",
       "categories": [
-        "guide"
+        "other"
       ],
       "series": [
-        "outlanders"
+        "wilds"
       ],
       "isOfficial": false,
       "isPR": false,
       "viaGoogle": false,
       "sourceKind": "news",
-      "isNew": false
+      "isNew": true
     },
     {
       "id": "e2bf7860ebd7",
@@ -1087,6 +1072,25 @@
       "isNew": false
     },
     {
+      "id": "4f9ad2181867",
+      "title": "【ラジオ番組】「モンハン部のラジオ -ゆるふわ集会所-」が12月23日(水)のよる7時から年末スペシャルとして配信！",
+      "url": "https://news.nicovideo.jp/watch/nw20164426?news_ref",
+      "host": "news.nicovideo.jp",
+      "source": "ニコニコニュース",
+      "summary": "",
+      "publishedAt": "2026-12-22T20:18:19.000Z",
+      "image": "",
+      "categories": [
+        "other"
+      ],
+      "series": [],
+      "isOfficial": false,
+      "isPR": false,
+      "viaGoogle": false,
+      "sourceKind": "news",
+      "isNew": false
+    },
+    {
       "id": "ea1ff9997424",
       "title": "【参加型ペア狩り】零式オメガでクリスマスデート♡ #モンハンワイルズ #MHWs #VTuber",
       "url": "https://t.co/vkEsjHEj6E",
@@ -1094,149 +1098,6 @@
       "source": "Howl.link",
       "summary": "",
       "publishedAt": "2026-12-22T15:41:53.000Z",
-      "image": "",
-      "categories": [
-        "other"
-      ],
-      "series": [
-        "wilds",
-        "world"
-      ],
-      "isOfficial": false,
-      "isPR": false,
-      "viaGoogle": false,
-      "sourceKind": "news",
-      "isNew": false
-    },
-    {
-      "id": "87f7605fb7fb",
-      "title": "モンハン部のラジオ 年末SP 12月23日よる7時配信!",
-      "url": "https://collabo-cafe.com/events/collabo/monhanbu-radio-yurufuwa-shukaijo-nenmatsu-sp-2026/",
-      "host": "collabo-cafe.com",
-      "source": "コラボカフェ",
-      "summary": "",
-      "publishedAt": "2026-12-22T10:37:12.000Z",
-      "image": "https://collabo-cafe.com/wp-content/uploads/monhanbu-radio-nenmatsu-sp-2026-01.jpg",
-      "categories": [
-        "other"
-      ],
-      "series": [],
-      "isOfficial": false,
-      "isPR": false,
-      "viaGoogle": false,
-      "sourceKind": "news",
-      "isNew": false
-    },
-    {
-      "id": "03ce61b98972",
-      "title": "【裏参加型】主は全武器王ベド『ソロ』クリアチャレンジ！フリチャレ基準で22分以内目指す！（捕獲は有りにさせて😭）【MHWilds/ワイルズ】",
-      "url": "https://t.co/8oAT9Ys9rg",
-      "host": "t.co",
-      "source": "Howl.link",
-      "summary": "",
-      "publishedAt": "2026-12-22T10:30:09.000Z",
-      "image": "",
-      "categories": [
-        "other"
-      ],
-      "series": [
-        "wilds",
-        "world"
-      ],
-      "isOfficial": false,
-      "isPR": false,
-      "viaGoogle": false,
-      "sourceKind": "news",
-      "isNew": false
-    },
-    {
-      "id": "d58d385356e8",
-      "title": "久々にワイルズやるよ！【モンハンワイルズ】",
-      "url": "https://t.co/zNr2wCdY1N",
-      "host": "t.co",
-      "source": "Howl.link",
-      "summary": "",
-      "publishedAt": "2026-12-22T09:00:37.000Z",
-      "image": "",
-      "categories": [
-        "other"
-      ],
-      "series": [
-        "wilds"
-      ],
-      "isOfficial": false,
-      "isPR": false,
-      "viaGoogle": false,
-      "sourceKind": "news",
-      "isNew": false
-    },
-    {
-      "id": "4f9ad2181867",
-      "title": "【ラジオ番組】「モンハン部のラジオ -ゆるふわ集会所-」が12月23日(水)のよる7時から年末スペシャルとして配信！",
-      "url": "https://news.infoseek.co.jp/article/prtimes_000006256_000013450/",
-      "host": "news.infoseek.co.jp",
-      "source": "Infoseek",
-      "summary": "",
-      "publishedAt": "2026-12-22T08:36:45.000Z",
-      "image": "https://media.image.infoseek.co.jp/isnews/pc/img/noimage_203x120_busi-econ-1.0.png",
-      "categories": [
-        "other"
-      ],
-      "series": [],
-      "isOfficial": false,
-      "isPR": false,
-      "viaGoogle": false,
-      "sourceKind": "news",
-      "isNew": false
-    },
-    {
-      "id": "44c39f3a5b62",
-      "title": "モンハン部のラジオ、モンハン酒場から12月23日配信",
-      "url": "https://news.dellows.jp/1801483/",
-      "host": "news.dellows.jp",
-      "source": "Dellows News",
-      "summary": "",
-      "publishedAt": "2026-12-22T08:36:45.000Z",
-      "image": "https://news.dellows.jp/wp-content/uploads/2026/12/1801483_1.jpg",
-      "categories": [
-        "other"
-      ],
-      "series": [],
-      "isOfficial": false,
-      "isPR": false,
-      "viaGoogle": false,
-      "sourceKind": "news",
-      "isNew": false
-    },
-    {
-      "id": "23a711fbef5c",
-      "title": "『モンハンアウトランダーズ』初月にDL数460万以上、収益4,500万ドル以上を達成して日本がトップ市場に",
-      "url": "https://dengekionline.com/article/202612/98256",
-      "host": "dengekionline.com",
-      "source": "電撃オンライン",
-      "summary": "",
-      "publishedAt": "2026-12-22T08:30:00.000Z",
-      "image": "https://cimg.kgl-systems.io/camion/files/98256/ogp_vuIB.jpg?x=1280",
-      "categories": [
-        "other"
-      ],
-      "series": [
-        "outlanders"
-      ],
-      "isOfficial": false,
-      "isPR": false,
-      "viaGoogle": false,
-      "sourceKind": "news",
-      "isNew": false
-    },
-    {
-      "id": "4f7248822521",
-      "title": "参加型！まったりモンハンワイルズ✨【MHWilds】#29",
-      "url": "https://t.co/nfU0hYwaFB",
-      "host": "t.co",
-      "source": "Howl.link",
-      "summary": "",
-      "publishedAt": "2026-12-22T07:52:53.000Z",
       "image": "",
       "categories": [
         "other"
